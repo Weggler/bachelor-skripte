@@ -26,28 +26,17 @@
 
 \subsection{Was ist eine algebraische Gleichung?}
 
-Eine Gleichung heißt \textbf{algebraische Gleichung} (\emph{algebraic equation}),
-wenn sie sich durch algebraische Umformungen auf eine Gleichung der Form
+Eine Gleichung heißt algebraische Gleichung (\emph{algebraic equation}), wenn sie sich durch algebraische Umformungen auf eine Gleichung der Form 
 \[
-p(x)=0
+	\underbrace{ a_n\cdot x^n+a_{n-1}\cdot x^{n-1}+\dots+a_1\cdot x+a_0}_{\displaystyle{ \textnormal{Polynom vom Grad } n} }=0,
+	\qquad a_n\neq0 \,.
 \]
-mit einem Polynom \(p\) zurückführen lässt.
-
-Im Folgenden stehen insbesondere solche Gleichungen im Mittelpunkt, die nach Berücksichtigung ihres Definitionsbereichs durch Äquivalenzumformungen auf eine Polynomgleichung zurückgeführt werden können.
-
-
-Eine algebraische Gleichung in Polynomform wird üblicherweise so dargestellt, dass alle Terme auf einer Seite stehen und nach fallenden Potenzen von \(x\) geordnet sind: 
-\[
-a_n\cdot x^n+a_{n-1}\cdot x^{n-1}+\dots+a_1\cdot x+a_0=0,
-\qquad a_n\neq0.
-\]
-Der höchste auftretende Exponent \(n\) heißt der \textbf{Grad} der Gleichung.  Durch Division durch den führenden \underline{Koeffizienten} \randverweis{MA1-polynome} \(a_n\) erhält man die
-\textbf{normierte Form}
+Die rechte Seite der algebraische Gleichung ist ein Polynom vom Grad \(n\) und aus diesem Grund spricht man von einer Gleichung vom Grad \(n\).  Durch Division durch den führenden \underline{Koeffizienten} \randverweis{MA1-polynome} \(a_n\) erhält man die normierte Form der algebraischen Gleichung
 \[
 x^n+\frac{a_{n-1}}{a_n}\cdot x^{n-1} +\dots+\frac{a_0}{a_n}=0.
 \]
 
-Das folgende Beispiel zeigt den Übergang von einer Bruchgleichung zu einer algebraischen Gleichung in normierter Form.
+Viele Gleichungen lassen sich durch Äquivalenzumformungen in algebraisch Form bringen. Hier ist ein Beispiel:
 
 \begin{exabox}{Algebraische Gleichung}{ }
 
@@ -93,8 +82,7 @@ Damit liegt eine algebraische Gleichung vierten Grades in normierter Form vor.
 
 \end{exabox}
 
-Eine algebraische Gleichung \(n\)-ten Grades zu lösen bedeutet damit, die Nullstellen des zugehörigen \underline{Polynoms}\randverweis{MA1-polynome}  \(n\)-ten Grades zu bestimmen und anschließend zu prüfen, welche dieser Nullstellen im ursprünglichen Definitionsbereich der Gleichung liegen.
-Ein Polynom \(n\)-ten Grades besitzt höchstens \(n\) verschiedene reelle Nullstellen. Ist sein Grad ungerade, so besitzt es mindestens eine reelle Nullstelle.
+Eine algebraische Gleichung \(n\)-ten Grades zu lösen heißt, die Nullstellen des zugehörigen \underline{Polynoms}\randverweis{MA1-polynome} zu bestimmen und anschließend zu prüfen, welche dieser Nullstellen im Definitionsbereich der Gleichung liegen. Ein Polynom \(n\)-ten Grades besitzt höchstens \(n\) verschiedene reelle Nullstellen. Ist sein Grad ungerade, so besitzt es mindestens eine reelle Nullstelle.
 
 %\subsection{Der Satz von Vieta}
 %
@@ -127,10 +115,9 @@ Ein Polynom \(n\)-ten Grades besitzt höchstens \(n\) verschiedene reelle Nullste
 %	\item Der Satz von Vieta führt zu einem System nicht-linearer Gleichungen, das im Allgemeinen schwer analytisch zu lösen ist. Eine Ausnahme sind quadratische Gleichungen.\marginpar{\small Aufgabe}
 %\end{itemize}
 
-\subsection{Quadratische Gleichungen}
+\subsection{Quadratische Gleichungen - die abc-Formel}
 
-Eine quadratische Gleichung kann durch quadratische Ergänzung auf eine bereits
-bekannte Gleichung mit einer zweiten Potenz zurückgeführt werden. Aus
+Eine quadratische Gleichung kann durch quadratische Ergänzung auf eine bereits bekannte Gleichung mit einer zweiten Potenz zurückgeführt werden. Aus
 \[
 a\cdot x^2+b\cdot x+c=0,
 \qquad a\neq0,
@@ -174,8 +161,7 @@ Daher schneidet die Parabel für \(\Delta>0\) die \(x\)-Achse in zwei Punkten, be
 
 \subsection{Gleichungen höherer Ordnung}
 
-Liebt eine Gleichung höheren Grades vor, dann ist für die Wahl einer Lösungsstrategie zunächst die Struktur der Gleichung
-entscheidend:
+Liegt eine Gleichung höheren Grades vor, dann ist für die Wahl einer Lösungsstrategie zunächst die Struktur der Gleichung entscheidend:
 
 \begin{itemize}
     \item Eine quadratische Gleichung kann durch quadratische Ergänzung oder mit der allgemeinen Lösungsformel gelöst werden.
@@ -195,19 +181,17 @@ x^3-2\cdot x^2-5\cdot x+6=0.
 \]
 Für das zugehörige Polynom
 \[
-p(x)=x^3-2x^2-5x+6
+p(x)=x^3-2\cdot x^2-5\cdot x+6
 \]
-sei die Nullstelle \(x_1=1\) bereits bekannt. 
-Damit ist \((x-1)\) ein Linearfaktor von \(p\), und die Polynomdivision durch
-\((x-1)\) geht ohne Rest auf:
+gilt \(p(1) = 0\).  Damit ist \((x-1)\) ein Linearfaktor von \(p\), und die Polynomdivision durch \((x-1)\) geht ohne Rest auf:
 \[
 \begin{array}{rcrcrcl}
-(x^3&-&2x^2&-&5x&+&6):(x-1)=x^2-x-6\\[1ex]
+(x^3&-&2\cdot x^2&-&5\cdot x&+&6):(x-1)=x^2-x-6\\[1ex]
 -(x^3&-&x^2)&&&&\\ \hline
-&&-x^2&-&5x&+&6\\[1ex]
+&&-x^2&-&5\dot x&+&6\\[1ex]
 &&-(-x^2&+&x)&&\\ \hline
-&&&&-6x&+&6\\[1ex]
-&&&&-(-6x&+&6)\\ \hline
+&&&&-6\cdot x&+&6\\[1ex]
+&&&&-(-6\cdot x&+&6)\\ \hline
 &&&&&&0
 \end{array}
 \]
@@ -217,7 +201,7 @@ p(x)=(x-1)\cdot (x^2-x-6).
 \]
 Die ursprüngliche Gleichung ist daher äquivalent zu
 \[
-(x-1)(x^2-x-6)=0.
+(x-1)\cdot (x^2-x-6)=0.
 \]
 Der verbleibende quadratische Faktor kann weiter zerlegt werden:
 \[
@@ -225,7 +209,7 @@ x^2-x-6=(x-3)\cdot (x+2).
 \]
 Somit gilt
 \[
-	p(x) = (x-1)(x-3)(x+2)
+	p(x) = (x-1)\cdot (x-3)\cdot (x+2)
 \]
 Ein Produkt ist genau dann null, wenn mindestens einer seiner Faktoren null
 ist. Daher ergeben sich die drei Lösungen
@@ -233,10 +217,7 @@ ist. Daher ergeben sich die drei Lösungen
 	p(x) = 0 \Leftrightarrow x\in \mathbb L=\{-2,1,3\}.
 \]
 
-Durch das Abspalten des bekannten Linearfaktors wurde die Gleichung dritten
-Grades auf eine quadratische Gleichung zurückgeführt. Allgemein kann eine
-bekannte Nullstelle einer Polynomgleichung höheren Grades auf diese Weise
-genutzt werden, um den Grad der noch zu lösenden Gleichung zu reduzieren.
+Durch das Abspalten des bekannten Linearfaktors wurde die Gleichung dritten Grades auf eine quadratische Gleichung zurückgeführt. Allgemein kann eine bekannte Nullstelle einer Polynomgleichung höheren Grades auf diese Weise genutzt werden, um den Grad der noch zu lösenden Gleichung zu reduzieren.
 
 \end{exabox}
 
@@ -248,28 +229,23 @@ Gegeben sei die algebraische Gleichung
 \[
 x^4-5\cdot x^2+4=0.
 \]
-Obwohl es sich um eine Gleichung vierten Grades handelt, besitzt sie eine
-besondere Struktur: Die Unbekannte \(x\) tritt nur in den Potenzen
-\(x^4\) und \(x^2\) auf. Da
+Obwohl es sich um eine Gleichung vierten Grades handelt, besitzt sie eine besondere Struktur: Die Unbekannte \(x\) tritt nur in den Potenzen \(x^4\) und \(x^2\) auf. Da
 \[
 x^4=(x^2)^2
 \]
-gilt, kann die Substitution \( z = x^2\) verwendet werden. Damit wird aus der Gleichung vierten Grades in \(x\) die
-quadratische Gleichung in \(z\)
+gilt, kann die Substitution \( z = x^2\) verwendet werden. Damit wird aus der Gleichung vierten Grades in \(x\) die quadratische Gleichung in \(z\)
 \[
 z^2-5\cdot z+4=0.
 \]
 Der quadratische Term lässt sich faktorisieren:
 \[
-(z-1)(z-4)=0 \Leftrightarrow 
+(z-1)\cdot (z-4)=0 \Leftrightarrow 
 z_1=1
 \qquad\text{und}\qquad
 z_2=4.
 \]
 
-Damit ist zunächst die Gleichung in der neuen Variablen \(z\) gelöst. Für
-die Lösungen der ursprünglichen Gleichung muss nun die Substitution \(z=x^2\)
-rückgängig gemacht werden.
+Damit ist zunächst die Gleichung in der neuen Variablen \(z\) gelöst. Für die Lösungen der ursprünglichen Gleichung muss nun die Substitution \(z=x^2\) rückgängig gemacht werden.
 
 \[
 	\left\{\begin{array}{rcl l} z_1&=&1 \Rightarrow x^2=1 \Longleftrightarrow & x=\pm1 \\
@@ -277,22 +253,11 @@ rückgängig gemacht werden.
 \]
 Damit besitzt die ursprüngliche Gleichung die vier Lösungen \(\mathbb L=\{-2,-1,1,2\}.\)
 
-Bei einer Substitution muss nach dem Lösen der vereinfachten Gleichung stets
-zur ursprünglichen Variablen zurückgekehrt werden. 
+Bei einer Substitution muss nach dem Lösen der vereinfachten Gleichung stets zur ursprünglichen Variablen zurückgekehrt werden. 
 \end{exabox}
 
-Nicht jede algebraische Gleichung lässt sich mit den hier genannten Ideen
-Verfahren analytisch lösen. Für allgemeine Gleichungen dritten und vierten
-Grades existieren zwar ebenfalls geschlossene Lösungsformeln, diese sind
-jedoch wesentlich aufwendiger und werden hier nicht behandelt.
+Nicht jede algebraische Gleichung lässt sich mit den hier genannten Ideen Verfahren analytisch lösen. Für allgemeine Gleichungen dritten und vierten Grades existieren zwar ebenfalls geschlossene Lösungsformeln, diese sind jedoch wesentlich aufwendiger und werden hier nicht behandelt.
 
-Für allgemeine algebraische Gleichungen fünften oder höheren Grades existiert
-keine Lösungsformel, die mit der allgemeinen Lösungsformel für
-quadratische Gleichungen vergleichbar wäre. Einzelne Gleichungen höheren
-Grades können aufgrund ihrer besonderen Struktur dennoch exakt lösbar sein.
+Für allgemeine algebraische Gleichungen fünften oder höheren Grades existiert keine Lösungsformel, die mit der allgemeinen Lösungsformel für quadratische Gleichungen vergleichbar wäre. Einzelne Gleichungen höheren Grades können aufgrund ihrer besonderen Struktur dennoch exakt lösbar sein.
 
-Ist eine exakte Lösung nicht zugänglich oder nicht zweckmäßig, können
-Nullstellen numerisch angenähert werden. Beispiele dafür sind das
-Bisektionsverfahren und das Newton-Verfahren. Solche Verfahren werden später
-im Abschnitt \underline{Numerische Näherung}\randverweis{MA1-lokale-linearitaet}
-behandelt.
+Ist eine exakte Lösung nicht zugänglich oder nicht zweckmäßig, können Nullstellen numerisch angenähert werden. Beispiele dafür sind das Bisektionsverfahren und das Newton-Verfahren. Solche Verfahren werden später im Abschnitt \underline{Numerische Näherung}\randverweis{MA1-lokale-linearitaet} behandelt.

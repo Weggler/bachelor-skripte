@@ -159,7 +159,7 @@ Bei der Bestimmung der linearen Regression werden \(m\) und \(b\) so gewählt, da
 
 \[ \sum\limits_{i=1}^N \left( \underbrace{ m \cdot x_i + b - y_i}_{\displaystyle{ = r_i }}  \right)^2 \stackrel{!}{=} \min \,.\]
 
-Sind die Messpunkte paarweise verschieden, dann ist diese Aufgabe eindeutig lösbar und es gibt expliziten Formeln für die optimalen Werte von $m$ und $b$:\marginpar{Aufgabe} 
+Sind die Messpunkte paarweise verschieden, dann ist diese Optimierungsaufgabe eindeutig lösbar und es gibt explizite Formeln für die Werte von $m$ und $b$:\marginpar{Aufgabe} 
 
 \begin{theorembox}{Ausgleichsgerade (lineare Regression oder Bestapproximation)}{ }
 	Die Ausgleichsgerade \[ f: x\mapsto m\cdot x + b \] für $N$ verschiedene Messpunkte $\{ (x_1, y_1), (x_2,y_2), \dots, (x_N, y_N)\}$ mit $x_1 < x_2 < \cdots < x_n$ besitzt die Steigung  
@@ -179,8 +179,8 @@ Sind die Messpunkte paarweise verschieden, dann ist diese Aufgabe eindeutig lösb
 \noindent{\textbf{Bemerkung:}}
 \begin{itemize}
 	\item Die Ausgleichsgerade verläuft damit durch den Punkt $ \big(\langle x\rangle,\langle y\rangle\big), $ also durch den Schwerpunkt der Messpunkte.
-	\item Die Ausgleichsgerade interpoliert alle Messpunkte, wenn die Messpunkte exakt auf einer Geraden liegen.
-	\item Die Ausgleichsgerade reagiert sensitiv auf \textbf{Ausreißer} in der Messreihe, weil die Abstände quadriert werden. 
+	\item Die Ausgleichsgerade interpoliert die Messpunkte dann und nur dann, wenn die Messpunkte exakt auf einer Geraden liegen.
+	\item Die Ausgleichsgerade reagiert stark (sentitiv) auf \textbf{Ausreißer} in der Messreihe, weil die Abstände quadriert werden. 
 \end{itemize}
 
 \begin{exabox}{Lineare Regression}{}

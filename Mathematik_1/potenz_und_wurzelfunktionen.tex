@@ -14,7 +14,7 @@
 \tabitem Wurzelfunktionen als Umkehrfunktionen geeigneter Potenzfunktionen vestehen &\\
 \tabitem Definitionsbereiche von Wurzelfunktionen bestimmen &\\
 \tabitem Gleichungen mit Potenzen und Wurzeln unter Beachtung des Definitionsbereichs lösen &\\
-\tabitem Potenzrechenregeln mit ganzzahligem und gebrochenzahligem Exponenten anwenden &\\
+\tabitem Potenzrechenregeln mit ganzzahligem und rationale Exponenten anwenden &\\
     \midrule
 	  \textbf{Voraussetzungen} \\[.5\normalbaselineskip]
 	  \tabitem Grundrechenarten & \abschnittsverweis{MA1-zahlenmengen}\\
@@ -154,7 +154,7 @@ Damit gilt \( \mathbb L=\{-2\} \).
 
 Für das Produkt positiver ganzzahliger Potenzen $a^n$ und $a^m$ derselben Zahl $a\in \mathbb R$ gilt offensichtlich: $$a^n \cdot a^m = a^{n+m}\,.$$
 
-Die bekannten Potenzrechenregeln sollen auch für allgemeinere Exponenten gelten. Dadurch ergibt sich auf natürliche Weise, wie Potenzen mit dem Exponenten \(0\), mit negativen ganzzahligen Exponenten und schließlich mit gebrochenzahligen Exponenten definiert werden müssen.
+Die bekannten Potenzrechenregeln sollen auch für allgemeinere Exponenten gelten. Dadurch ergibt sich auf natürliche Weise, wie Potenzen mit dem Exponenten \(0\), mit negativen ganzzahligen Exponenten und schließlich mit rationalen Exponenten definiert werden müssen.
 
 Damit die Potenzregel auch für den Exponenten \(0\) und für negative
 ganzzahlige Exponenten erhalten bleibt, definiert man für \(a\neq0\)
@@ -168,7 +168,7 @@ a^{-n}:=\frac{1}{a^n},
 Für eine positive ganzzahlige Potenz $(a^n)^m$ einer positiven ganzzahligen Potenz $a^n$ einer Zahl $a \in (0,\infty)$ gilt offensichtlich:
   $$(a^n)^m = a^{n\cdot m}\,.$$
 
-Um  diese  Regel  auf  gebrochenzahlige  Exponenten  zu  erweitern,  muss man definieren:
+Um diese Regel auf rationale Exponenten zu erweitern, muss man definieren:
 $$a^{\frac1n}: = \sqrt[n]{a}, \quad n\in\mathbb N^+\,.$$
 
 Fassen wir die Rechenregeln zusammen:\marginpar{Aufgaben}
@@ -178,7 +178,7 @@ Für \(a,b>0\) und rationale Exponenten \(r,s\in\mathbb Q\) gelten
 \begin{align*}
 (a\cdot b)^r &= a^r\cdot b^r,\\
 a^r\cdot a^s &= a^{r+s},\\
-(a^r)^s &= a^{rs},\\
+(a^r)^s &= a^{r\cdot s},\\
 a^{-r} &= \frac{1}{a^r}.
 \end{align*}
 
@@ -200,13 +200,12 @@ definiert.
 \end{theorembox}
 
 
-Bei der Basis \(0\) und insbesondere bei negativen Basen müssen die Voraussetzungen der Potenzrechenregeln sorgfältig beachtet werden.
+Eine unbedachte Anwendung der Potenzrechenregeln \((a^n)^m=a^{n\cdot m} \) 
+kann zu Fehlern führen. Das folgende Beispiel erklärt warum:
 
-\begin{exabox}{Vorsicht bei negativen Basen}{ }
+\begin{exabox}{Vorsicht!}{ }
 
-	Für \(x\geq0\) gilt \(\sqrt{x^2}=x\). Für beliebige \(x\in\mathbb R\) muss dagegen berücksichtigt werden, dass die Quadratwurzel stets nichtnegativ ist. Daher gilt allgemein \( \sqrt{x^2}=|x|\).
-
-Beispielsweise ist
+Für \(x \in \mathbb R\) gilt  \( \sqrt{x^2}=|x|\) und aus diesem Grund ist beispielsweise 
 \[
 \sqrt{(-3)^2}
 =
@@ -217,7 +216,5 @@ Beispielsweise ist
 |-3|
 \neq -3.
 \]
-
-Die Potenzregel \( (a^n)^m=a^{nm} \) kann daher bei negativen Basen und nichtganzzahligen Exponenten nicht ohne zusätzliche Voraussetzungen angewendet werden.
 
 \end{exabox}

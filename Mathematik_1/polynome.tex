@@ -8,11 +8,12 @@
     \midrule
 	  \textbf{Lernziele} &\\[.5\normalbaselineskip]
 	  \tabitem Polynome definieren und ihren Grad bestimmen &\\
-\tabitem das asymptotische Verhalten eines Polynoms aus Grad und führendem Koeffizienten beschreiben &\\
-\tabitem eine Polynomdivision durchführen &\\
-\tabitem den Zusammenhang zwischen Nullstellen und Linearfaktoren erklären und Polynome faktorisieren &\\
-\tabitem die Vielfachheit einer Nullstelle am Verhalten des Funktionsgraphen interpretieren &\\
-\tabitem quadratische Funktionen in Koeffizientenform, Scheitelpunktform und Linearfaktorzerlegung darstellen und die jeweils unmittelbar erkennbaren Eigenschaften interpretieren &\\
+\tabitem das asymptotische Verhalten eines Polynoms aus Grad und führendem Koeffizienten folgern &\\
+\tabitem Polynome mit Hilfe einer Polynomdivision faktorieiseren &\\
+\tabitem den Zusammenhang zwischen Nullstellen und Linearfaktoren erklären &\\
+\tabitem die Vielfachheit einer Nullstelle erklären und am Verhalten des Funktionsgraphen ablesen &\\
+\tabitem quadratische Funktionen in Koeffizientenform, Scheitelpunktform und Linearfaktorzerlegung darstellen &\\
+\tabitem Eigenschaften eines Polynoms aus der jeweiligen Darstellungsform erkennen und interpretieren &\\
 \tabitem die Abbildungsvorschrift eines Polynoms aus gegebenen Eigenschaften konstruieren &\\
     \midrule
 	  \textbf{Voraussetzungen} \\[.5\normalbaselineskip]
@@ -33,7 +34,7 @@ Eine Funktion
 \[
 p:\mathbb R\to\mathbb R
 \]
-heißt \textbf{Polynom} (\emph{polynomial}), wenn ihre Abbildungsvorschrift die Form
+heißt Polynom (\emph{polynomial}), wenn ihre Abbildungsvorschrift die Form
 \[
 p(x)
 =
@@ -45,23 +46,21 @@ a_0,\dots,a_n\in\mathbb R
 \]
 besitzt.
 
-Ist \(a_n\neq0\), so heißt \(n\) der \textbf{Grad} (\emph{degree}) des Polynoms. Die Zahlen
+Ist \(a_n\neq0\), so heißt \(n\) der Grad (\emph{degree}) des Polynoms. Die Zahlen
 \[
 a_0,\dots,a_n
 \]
-heißen seine \textbf{Koeffizienten} (\emph{coefficients}).
+heißen Koeffizienten (\emph{coefficients}).
 
-Neben dem Grad sind insbesondere das asymptotische Verhalten und die
-Nullstellen eines Polynoms von Bedeutung. Unter dem asymptotischen Verhalten
-wird der typische Verlauf des Funktionsgraphen für betragsmäßig große \(x\)
-verstanden. Die Nullstellen eines Polynoms sind diejenigen \(x\in\mathbb R\),
-für die \(p(x) = 0\) gilt.
+Neben dem Grad sind insbesondere das asymptotische Verhalten und die Nullstellen eines Polynoms von Bedeutung. Unter dem asymptotischen Verhalten wird der typische Verlauf des Funktionsgraphen für betragsmäßig große \(x\) verstanden. Die Nullstellen eines Polynoms sind diejenigen \(x\in\mathbb R\), für die \(p(x) = 0\) gilt.
 
-Ist \(p\) von ungeradem Grad, so besitzt \(p\) mindestens eine reelle
-Nullstelle. Anschaulich folgt dies daraus, dass die beiden Enden des
-Funktionsgraphen für \(x\to-\infty\) und \(x\to\infty\) in entgegengesetzte
-Richtungen verlaufen. Eine präzise Begründung dieser Aussage wird später
-mithilfe der Stetigkeit möglich.
+Im folgenden Beispiel sind Graphen von drei unterschiedlichen Polynomen abgebildet. Anhhand der Beispiele kann man schon einige generelle Eigenschaften feststellen: 
+\begin{itemize}
+	\item Hat \(p\) ungeraden Grad, so besitzt \(p\) mindestens eine reelle Nullstelle. Anschaulich folgt dies aus der Asymptotik: die Enden des Funktionsgraphen für \(x\to-\infty\) und \(x\to\infty\) verlaufen in entgegengesetzte Richtungen. 
+	\item Hat \(p\) geraden Grad, so kann der Graph Nullstellen besitzten, muss er aber nicht. 
+	\item Nullstellen von Polynomen können von unterschiedlicher Qualität sein: die Achse kann geschnitten oder berührt werden. 
+	\item Polynome weisen im Unterschied zu Potenzfuntionen im Allgemeine keine einfache Symmetrie auf.
+\end{itemize}
 
 \begin{exabox}{Verhalten von Polynomen}{ }
 	\begin{minipage}{0.4\textwidth}
@@ -115,7 +114,7 @@ mithilfe der Stetigkeit möglich.
 %  $
 %\end{exabox}
 
-	\item Die \underline{Laplace-Transformation}\randverweis{MA2-systemanalyse} transformiert komplexe Systeme in den sogenannten Bildbereich, in dem es schlussendlich um die Analyse von Polynomen geht.
+	\item Die \underline{Laplace-Transformation}\randverweis{MA2-systemanalyse} transformiert komplexe Systeme in den sogenannten Bildbereih, wo es schlussendlich um die Analyse von Polynomen geht.
 	\end{itemize}
 
 \subsection{Polynomdivision}
@@ -130,16 +129,13 @@ Polynome kann man addieren, subtrahieren und multiplizieren und erhält wieder Po
 
 Beim  Addieren  und  Subtrahieren  ist  der  Grad  des  Ergebnisses  maximal  so hoch  wie  der  größte  Grad  der  Polynome,  die  man  addiert bzw. subtrahiert. Beim Multiplizieren ist der Grad des Ergebnisses genau die Summe der Grade der beiden Polynome, die man miteinander multipliziert.
 
-Zwei Polynome können auch dividiert werden. Das Ergebnis ist jedoch im
-Allgemeinen kein Polynom. Beispielsweise ist
+Zwei Polynome können auch dividiert werden. Das Ergebnis ist jedoch im Allgemeinen \textbf{kein} Polynom mehr. Beispielsweise ist
 \[
 \frac{1}{x-2}
 \]
 kein Polynom, da die Variable \(x\) im Nenner auftritt.
 
-Genauso wie man aus Brüchen von natürlichen Zahlen einen ganzzahligen Anteil und einen \,"Rest"\, berechnet
-$$\displaystyle{\frac{37}{5}} = 6 + \displaystyle{\frac{2}{5}} \quad \Rightarrow 6 + \mathrm{Rest}\; 2\,, $$
-geht man bei der \textbf{Polynomdivision} vor. Hier ein Beispiel:
+Genauso wie man aus Brüchen von natürlichen Zahlen einen ganzzahligen Anteil und einen \,"Rest"\, berechnet $$\displaystyle{\frac{37}{5}} = 6 + \displaystyle{\frac{2}{5}} \quad \Rightarrow 6 + \mathrm{Rest}\; 2\,, $$ geht man bei der Polynomdivision (\emph{polynomial division}) vor. Hier ist ein Beispiel:
 
   \begin{exabox}{Polynomdivision}{ }
 $$
@@ -158,52 +154,51 @@ Die Polynomdivision liefert also
 
 \end{exabox}
 
-Ist der Grad von \(p\) mindestens so groß wie der Grad von \(q\), so besitzt das bei der Polynomdivision \(p/q\) entstehende Quotientenpolynom den Grad
+\noindent \textbf{Bemerkungen:} 
+\begin{itemize}
+	\item Ist der Grad von \(p\) mindestens so groß wie der Grad von \(q\), so besitzt der bei der Polynomdivision \(p/q\) entstehende polynomiale Anteil den Grad
 \[
 \operatorname{grad}(p)-\operatorname{grad}(q).
 \]
-Der Rest besitzt einen kleineren Grad als der Divisor.
+Im Beispiel ist der Grad des Zählerpolynoms \(3\) und der Grad des Nennerpolynoms \(2\). Die Polynomdivision ist sinnvoll liefert einen polynomialen Anteil von \(3-2 =1\), also eine lineare Funktion.
+
+\item Der Grad des Rests (\emph{remainder}) ist kleiner als der Grad des Nennerpolynoms.  Ist der Grad des Zählerpolynoms beispielsweise \(3\) und der Grad des Nennerpolynoms \(2\) und die Polynomdivision liefert einen Rest, dann besitzt der Rest maximal Polynomgrad \(1\): also entweder ist der Rest eine Konstante oder eine lineare Funktion. In dem vorigen Beispiel war der Rest eine lineare Funktion.
+\item Wir sagen, dass eine Polynomdivision ohne Rest aufgeht, wenn der Rest \(0\) ist. 
+	\end{itemize}
 
 \subsection{Linearfaktorzerlegung}
 
-Bereits bei linearen Funktionen wurde sichtbar, dass ein und dieselbe
-Funktion unterschiedliche Darstellungen besitzen kann. Je nach gegebener
-Information und Fragestellung kann dabei eine bestimmte Darstellung
-besonders hilfreich sein.
+Bereits bei linearen Funktionen wurde sichtbar, dass ein und dieselbe Funktion unterschiedliche Darstellungen besitzen kann. Je nach gegebener Information und Fragestellung kann dabei eine bestimmte Darstellung besonders hilfreich sein.
 
 Für ein Polynom
 \[
 p(x)=a_nx^n+a_{n-1}x^{n-1}+\dots+a_0
 \]
-sind für die Skizze des Funktionsgraphen insbesondere die Nullstellen von
-Interesse, da sie unmittelbar als Schnittpunkte mit der \(x\)-Achse
-eingetragen werden können. Daraus ergeben sich drei Fragen:
+sind für die Skizze des Funktionsgraphen insbesondere die Nullstellen von Interesse, da sie unmittelbar als Schnittpunkte mit der \(x\)-Achse eingetragen werden können. Daraus ergeben sich drei Fragen:
 \begin{enumerate}
     \item Wie viele reelle Nullstellen kann ein Polynom besitzen?
     \item Wie können diese Nullstellen bestimmt werden?
-    \item Gibt es eine Darstellung des Polynoms, aus der die Nullstellen
-          unmittelbar abgelesen werden können?
+    \item Gibt es eine Darstellung des Polynoms, aus der die Nullstellen unmittelbar abgelesen werden können?
 \end{enumerate}
 
 Auf die Fragen gehen wir in diesem Abschnitt ein -- hier die Kurzantworten:
 \begin{enumerate}
 	\item Ein Polynom \(p\) vom Grad $n$ kann höchstens $n$ verschiedene Nullstellen haben. Und zur Erinerung nochmal die Überlegungen zu Beginn des Abschnitts:
 \begin{itemize}
-	\item Hat \(p\) geraden Grad muss es gar keine reellen Nullstellen geben!
+	\item Hat \(p\) geraden Grad muss es gar keine reellen Nullstellen geben! 
 	\item Hat \(p\) ungeraden Grad, so gibt es mit Sicherheit zuminest eine Nullstelle!
 \end{itemize}
 \wennreferenzvorhanden{MA1-algebraische-gleichungen}{\item Tricks zur handschriftlichen Nullstellenbestimmung werden im Abschnitt \abschnittsverweis{MA1-algebraische-gleichungen} vorgestellt.}
-\item Ja! Es gibt eine Darstellung: ist \(p\) in seine \textbf{Linearfaktoren} zerlegt, so kann man alle reellen Nullstellen sofort ablesen!
+\item Ja! Es gibt eine Darstellung: ist \(p\) in seine Linearfaktoren (\emph{linear factors}) zerlegt, so kann man alle reellen Nullstellen sofort ablesen!
 \end{enumerate}
 
-Wie sieht die \textbf{Linearfaktorzerlegung} eines Polynoms aus? Angenommen wir kennen eine \textbf{Nullstelle} (\emph{root}) $x_1$ eines Polynoms \(p\), also $p(x_1)=0$, dann muss die Polynomdivision \( p(x) : (x-x_1)\) ohne Rest aufgehen! Angenommen, es gäbe einen Rest. Dann darf der höchstens den Grad $0$ haben, weil der Nenner den Grad $1$ hat. Ein Polynom vom Grad $0$ ist aber eine Konstante $c \in \mathbb R$. Also:
+Wie sieht die Linearfaktorzerlegung (\emph{linear factor decomposition}) eines Polynoms aus? Angenommen wir kennen eine Nullstelle (\emph{root}) $x_1$ eines Polynoms \(p\), also $p(x_1)=0$, dann muss die Polynomdivision \( p(x) : (x-x_1)\) ohne Rest aufgehen! Angenommen, es gäbe einen Rest. Dann darf der höchstens den Grad $0$ haben, weil der Nenner den Grad $1$ hat. Ein Polynom vom Grad $0$ ist aber eine Konstante $c \in \mathbb R$. Also:
   $$p(x) : (x-x_1) = q(x) + \frac{c}{x-x_1}\,,$$
 wobei $q$ ein Polynom ist, das einen Grad niedriger ist als $p$. Das Ausgangspolynom $p$ lässt sich damit aufspalten:
 $$p(x) = q(x)\cdot (x-x_1) + c \quad \land  \quad  0 \stackrel{!}{=} p(x_1) = q(x_1)\cdot \underbrace{(x_1-x_1)}_{\displaystyle{=0}} + c \; \Rightarrow \; c=0\,. $$
 
-Wir haben also eine neue Darstellung von \(p\) gefunden, aus der die Nullstelle \(x_1\) sofort abzulesen ist:  \[ p(x_1) = 0 \;\Leftrightarrow \; p(x) = q(x) \cdot (x-x_1)\,.\] Man nennt den Vorgang "\,Abspaltung des Linearfaktors \( (x-x_1)\)".
-Jede von \(x_1\) verschiedene weitere Nullstelle von \(p\) ist damit auch
-eine Nullstelle von \(q\). Angenommen \(p(x_2) = 0\), dann gilt
+Wir haben also eine äquivalente Darstellung von \(p\) gefunden, aus der die Nullstelle \(x_1\) sofort abzulesen ist:  \[ p(x_1) = 0 \;\Leftrightarrow \; p(x) = q(x) \cdot (x-x_1)\,.\] Man nennt den Vorgang "\,Abspaltung des Linearfaktors \( (x-x_1)\)".
+Jede von \(x_1\) verschiedene weitere Nullstelle von \(p\) ist damit auch eine Nullstelle von \(q\). Angenommen \(p(x_2) = 0\), dann gilt
 
 \[ 0 = p(x_2) = (x_2-x_1) \cdot q(x_2).\]
 Für \(x_2\not= x_1\) gilt \((x_2-x_1)\not= 0\), also muss \(q(x_2) = 0\) gelten.  Auf diese Weise kann man weitere Linearfaktoren abspalten. Taucht eine Nullstelle \(n\)-fach auf, dann taucht der entsprechende Linearfaktor in der Linearfaktorzerlegung \(n\)-fach auf.
@@ -217,11 +212,13 @@ gilt
 \[
 p(x)=3\cdot (x+2)^2.
 \]
-Damit ist \(x=-2\) eine Nullstelle. Da der zugehörige Linearfaktor
-\((x+2)\) zweimal auftritt, besitzt diese Nullstelle die Vielfachheit \(2\).
+\begin{itemize} 
+	\item Damit ist \(x=-2\) eine Nullstelle. 
+	\item Da der zugehörige Linearfaktor \((x+2)\) in der Linearfaktorzerlegung \textbf{zweimal} auftritt, besitzt diese Nullstelle die Vielfachheit \(2\).
+\end{itemize}
 \end{exabox}
 
-  Sind also \(n\) Nullstellen, $x_1$ bis $x_n$, samt ihrer \textbf{Vielfachheiten} (\emph{multiplicity}), $k_1$ bis $k_n$, bekannt, so gelingt es mit Hilfe von Polynomdivisionen die Linearfaktorzerlegung Stück für Stück zu bestimmen:
+  Sind also \(n\) Nullstellen, $x_1$ bis $x_n$, samt ihrer Vielfachheiten (\emph{multiplicity}), $k_1$ bis $k_n$, bekannt, so gelingt es mit Hilfe von Polynomdivisionen die Linearfaktorzerlegung Stück für Stück zu bestimmen:
 
 \begin{theorembox}{Abspalten von maximal vielen Linearfaktoren}{ }
   \begin{eqnarray*}
@@ -231,12 +228,13 @@ Damit ist \(x=-2\) eine Nullstelle. Da der zugehörige Linearfaktor
   \end{eqnarray*}
 \end{theorembox}
 
-Die Vielfachheit der Nullstellen bestimmt übrigens, ob der Funktionsgraph die $x$-Achse schneidet oder ob er sie berührt. Das folgende Beispiel zeigt das typische Verhalten des Funktionsgraphen Nullstellen unterschiedlicher Vielfachheit:
-
+Kennt man die Vielfachheit einer Nullstelle, dann weiß man ob der Funktionsgraph die $x$-Achse schneidet oder ob er sie berührt. 
 \begin{itemize}
 	\item \textbf{ungerade Vielfachheit}: Graph schneidet die \(x\)-Achse,
 	\item \textbf{gerade Vielfachheit}: Graph berührt die \(x\)-Achse, ohne das Vorzeichen zu wechseln.
 \end{itemize}
+
+Im folgenden Beispiel ist ein Polynom vom Grad \(6\) gezeigt. Das Polynom besitzt drei Nullstellen, die unterschiedliche Vielfachheit aufweisen:
 
   \begin{exabox}{Graph eines Polynoms}{ }
 	  \begin{minipage}{0.45\textwidth}
@@ -246,27 +244,27 @@ Die Vielfachheit der Nullstellen bestimmt übrigens, ob der Funktionsgraph die $x
 		  Für \( p: x\mapsto (x+2)\cdot (x+1)^2\cdot (x-1)^3 \) gilt:
 			  \begin{itemize}
 				  \item \(p\) ist in faktorisierter Form gegeben.
+				  \item \(p\) verhält sich asymptotisch wie die Funktion \(x\mapsto x^6\).
 				  \item \(p\) besitzt drei unterschiedliche Nullstellen: \(N_p = \{-2,-1,1\}\).
 				  \item \(x=-2\) ist eine \textbf{einfache Nullstelle} \(\Rightarrow\) Achse wird geschnitten.
 				  \item \(x=-1\) ist eine \textbf{doppelte Nullstelle} \(\Rightarrow\) Achse wird berührt.
 				  \item \(x=1\) ist eine \textbf{dreifache Nullstelle} \(\Rightarrow\) Achse wird geschnitten.
-				  \item \(p\) verhält sich asymptotisch wie die Funktion \(x\mapsto x^6\).
 			  \end{itemize}
 \end{minipage}
 \end{exabox}
 
 \subsection{Parabeln}
 
-In diesem Abschnitt geht es um Polynome zweiten Grades. Polynome zweiten Grades nennt man \textbf{quadratische Funktionen} (\emph{quadratic functions}). Ihre Funktionsgraphen sind \textbf{Parabeln}.
+In diesem Abschnitt geht es um Polynome zweiten Grades. Polynome zweiten Grades nennt man quadratische Funktionen (\emph{quadratic functions}). Ihre Funktionsgraphen sind Parabeln (\emph{parabola}).
 
 	\begin{itemize}
 		\item Es seien $a,b,c\in \mathbb R$ mit $a\not=0$. Eine Funktion der Form \[p:\mathbb R\to \mathbb R, \; x\mapsto a\cdot x^2+b\cdot x+c \] heißt quadratische Funktion oder Parabel in \textbf{Koeffizientenform}.
 
-		\item Eine Parabel muss keine reellen Nullstellen haben, beispielsweise \(p(x) = x^2+1\). Aber für den Fall, dass es reelle Nullstellen gibt, kann man die Parabel faktorisieren.  Eine Parabel mit den Nullstellen $x_1, x_2\in \mathbb R$ (\(x_1 = x_2\) auch erlaubt) besitzt die \textbf{Linearfaktorzerlegung}
-			\[p:\mathbb R\to \mathbb R, \; x\mapsto a\cdot (x-x_1) \cdot (x-x_2)\,. \]
-	Ausgehend von der Koeffizientenform gilt \[ x_{1,2} = \frac{-b \pm \sqrt{b^2 - 4\cdot a\cdot c}}{2\cdot a}\,.\]
+		\item Eine quadratische Funktion muss keine reellen Nullstellen haben\footnote{beispielsweise besitzt \(p: x\mapsto  x^2+1\) keine reelle Nullstellen.}. Aber für den Fall, dass es reelle Nullstellen \(x_1, x_2\in\mathbb R\) gibt, kann man die quadratische Funktione faktorisieren und die \textbf{Linearfaktorzerlegung} lautet 
+			\[p(x) = a\cdot (x-x_1) \cdot (x-x_2)\,. \]
+			Ausgehend von der Koeffizientenform lassen sich die Nullstellen - und damit die Linearfaktorzerlegung - bestimmen. Es gilt \[ x_{1,2} = \frac{-b \pm \sqrt{b^2 - 4\cdot a\cdot c}}{2\cdot a}\,.\]
 
-\item Die \textbf{Scheitelpunktform} macht eine andere geometrische Eigenschaft der Parabel unmittelbar sichtbar. Für
+		\item Die \textbf{Scheitelpunktform} macht eine geometrische Eigenschaft einer quadratischen Funktion unmittelbar sichtbar. Eine quadratische Funktion besitzt eine vertikale Symmetrieachse. Für
 \[
 p(x)=a\cdot (x-x_S)^2+y_S
 \]
@@ -274,62 +272,50 @@ ist
 \[
 S=(x_S,y_S)
 \]
-der \textbf{Scheitelpunkt} (\emph{vertex}) der Parabel. Gleichzeitig ist die vertikale Gerade
-\[
-x=x_S
-\]
-ihre Symmetrieachse.
-
-Für \(a>0\) ist der Scheitelpunkt das globale Minimum der Funktion, für \(a<0\) das globale Maximum.
+der \textbf{Scheitelpunkt} (\emph{vertex}) der Parabel und \(x=x_S\) ist ihre Symmetrieachse. Für \(a>0\) ist der Scheitelpunkt das globale Minimum der Funktion, für \(a<0\) das globale Maximum.
 \end{itemize}
 
 \begin{exabox}{Verschiedene Darstellungen derselben Parabel}{ }
 
-Die quadratische Funktion
+Gegeben ist eine quadratische Funktion in Koeffizientenform
 \[
 p:\mathbb R\to\mathbb R,
 \qquad
-x\mapsto x^2-4x-5
+x\mapsto x^2-4\cdot x-5\,.
 \]
-ist zunächst in Koeffizientenform gegeben:
-\[
-p(x)=x^2-4\cdot x-5.
-\]
-Aus dieser Darstellung lassen sich unmittelbar die Koeffizienten
-\[
-a=1,\qquad b=-4,\qquad c=-5
-\]
-ablesen. Insbesondere zeigt \(a>0\), dass die Parabel nach oben geöffnet ist.
 
-Die Nullstellen der Parabel sind
+%\begin{itemize} 
+%	\item Aus dieser Darstellung lassen sich unmittelbar die Koeffizienten ablesen:
+%\[
+%a=1,\qquad b=-4,\qquad c=-5
+%\]
+%\item[\(\Rightarrow\)] Da der führende Koeffizient \(a\) größer als Null ist, weiß man, dass die Parabel nach oben geöffnet. 
+%\item[\(\Rightarrow\)] Da der Koeffizient \(c\) definiert den \(y\)-Achsenabschnitt der Parabel. 
+%	\end{itemize}
+Die Nullstellen von \(p\) sind
 \[
 x_1=-1
 \qquad\text{und}\qquad
 x_2=5.
 \]
-Damit lässt sich dieselbe Funktion in Linearfaktoren zerlegen:
+Damit lautet die Linearfaktorzerlegung von \(p\):
 \[
 p(x)=(x+1)\cdot (x-5).
 \]
-In dieser Darstellung sind die beiden Nullstellen unmittelbar erkennbar, denn
-\[
-p(-1)=0
-\qquad\text{und}\qquad
-p(5)=0.
-\]
-Der Graph der Parabel schneidet die \(x\)-Achse daher in den Punkten
-\[
-(-1,0)
-\qquad\text{und}\qquad
-(5,0).
-\]
+%\begin{itemize}
+%\item[\(\Rightarrow\)] In der faktorisierten Darstellung sind die beiden Nullstellen unmittelbar erkennbar, denn
+%\[
+%p(-1)=0
+%\qquad\text{und}\qquad
+%p(5)=0.
+%\]
 
-Durch quadratische Ergänzung erhält man eine dritte Darstellung:
+Ausgehend von der Koeffizientenform erhält man durch eine quadratische Ergänzung die Scheitelpunktform
 \[
 \begin{aligned}
 p(x)
-&=x^2-4x-5\\
-&=x^2-4x+4-4-5\\
+&=x^2-4\cdot x-5\\
+&= (x^2-4\cdot x+4)-4-5\\
 &=(x-2)^2-9.
 \end{aligned}
 \]
@@ -337,25 +323,23 @@ Damit liegt die Scheitelpunktform
 \[
 p(x)=(x-2)^2-9
 \]
-vor. Aus ihr können der Scheitelpunkt
-\[
-S=(2,-9)
-\]
-und die Symmetrieachse
-\[
-x=2
-\]
-unmittelbar abgelesen werden.
+vor. 
+%\begin{itemize}
+%\item[\(\Rightarrow\)] Aus der Scheitelpunktform folgt der Scheitelpunkt
+%\[
+%S=(2,-9)
+%\]
+%und die Symmetrieachse
+%\[
+%x=2
+%\]
+%unmittelbar abgelesen werden.
+%\end{itemize}
 
-Die drei Ausdrücke
+Alle drei Darstellungsvarianten beschreiben dieselbe Funktion: 
 \[
-x^2-4\cdot x-5
-=
-(x+1)\cdot (x-5)
-=
-(x-2)^2-9
+	p(x) = x^2-4\cdot x-5 = (x+1)\cdot (x-5) = (x-2)^2-9
 \]
-beschreiben also dieselbe quadratische Funktion. Je nach Fragestellung ist jedoch eine andere Darstellung besonders hilfreich:
-
-\[ \begin{array}{lll} \text{Koeffizientenform} &\longrightarrow& \text{Koeffizienten und Öffnung},\\[1mm] \text{Linearfaktorzerlegung} &\longrightarrow& \text{Nullstellen},\\[1mm] \text{Scheitelpunktform} &\longrightarrow& \text{Scheitelpunkt und Symmetrieachse}. \end{array} \]
+Je nach Fragestellung ist jedoch eine andere Darstellung besonders hilfreich:
+\[ \begin{array}{lll} \text{Koeffizientenform} &\longrightarrow& y-\text{Achsenabschnitt und Öffnung},\\[1mm] \text{Linearfaktorzerlegung} &\longrightarrow& \text{Nullstellen},\\[1mm] \text{Scheitelpunktform} &\longrightarrow& \text{Scheitelpunkt und Symmetrieachse}. \end{array} \]
 \end{exabox}

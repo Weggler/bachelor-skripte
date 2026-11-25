@@ -29,15 +29,13 @@
 
 \subsection{Was ist eine rationale Funktion?}
 
-Eine Funktion \(f\) heißt \textbf{rationale Funktion}
-(\emph{rational function}), wenn ihre Abbildungsvorschrift in der Form
+Eine Funktion \(f\) heißt rationale Funktion (\emph{rational function}), wenn ihre Abbildungsvorschrift in der Form
 \[
 f(x)=\frac{p(x)}{q(x)}
 \]
 mit \underline{Polynome}\randverweis{MA1-polynome} \(p\) und \(q\) und \(q\not\equiv0\) dargestellt werden kann.
 
-Der maximale \underline{Definitionsbereich}\randverweis{MA1-funktionen} besteht aus allen reellen Zahlen, für die
-das Nennerpolynom nicht null ist:
+Der maximale \underline{Definitionsbereich}\randverweis{MA1-funktionen} besteht aus allen reellen Zahlen, für die das Nennerpolynom \textbf{nicht} null ist:
 \[
 D_f
 =
@@ -45,61 +43,22 @@ D_f
 =
 \mathbb R\setminus\{x\in\mathbb R:q(x)=0\}.
 \]
-Die Nullstellen des Nennerpolynoms sind die \textbf{Definitionslücken} der rationalen Funktion. Um Definitionslücken zu finden ist also eine \underline{algebraische} \underline{Gleichung}\randverweis{MA1-algebraische-gleichungen} zu lösen.
+Die Nullstellen des Nennerpolynoms sind die Definitionslücken der rationalen Funktion. Um Definitionslücken zu finden ist also eine \underline{algebraische} \underline{Gleichung}\randverweis{MA1-algebraische-gleichungen} zu lösen.
+\vspace{0.2cm}
 
 \noindent \textbf{Bemerkungen:}
 	\begin{itemize}
-\item Polynome sind besonders einfache rationale Funktionen. Bei ihnen ist das Nennerpolynom eine Konstante $(\not=0)$,
-\item Ist nach vollständigem Kürzen der Funktion das Nennerpolynom nicht konstant, so heißt die Funktion \textbf{gebrochenrational}.\marginpar{Aufgabe}
+		\item Polynome sind besonders einfache rationale Funktionen. Anstatt Polynom sagt man auch \textbf{ganzrationale} Funktion.  
+\item Ist das Nennerpolynom nach vollständigem Kürzen nicht konstant, so nennt man die Funktion \textbf{gebrochenrational}.\marginpar{Aufgabe}
 	\end{itemize}
 
-Die Definitionslücken einer gebrochenrationalen Funktion können zu \textbf{Polstellen} führen.  
-
-Eine Definitionslücke muss nicht notwendigerweise eine Polstelle sein.  Entscheidend ist, ob sie beim Kürzen gemeinsamer Faktoren von Zähler und Nenner verschwindet.
-
-\noindent{\textbf{Merke:}} Bleibt der entsprechende Linearfaktor nach vollständigem Kürzen im Nenner erhalten, liegt eine \textbf{Polstelle} (\emph{pole}) vor. Verschwindet der Faktor vollständig aus dem Nenner, liegt eine \textbf{hebbare Definitionslücke} (\emph{removable singularity}) vor.	
-
-In der Nähe einer Polstelle wachsen die Funktionswerte betragsmäßig unbeschränkt. Je nach \textbf{Vielfachheit} und Vorzeichen können dabei unterschiedliche Verläufe auftreten.  Ist nach vollständigem Kürzen der Faktor
-\[
-(x-x_0)^k
+Eine Definitionslücke einer gebrochenrationalen Funktion ist eine Polstelle (\emph{pole}), wenn sie sich nicht wegkürzen lässt. Betrachten wir beispielsweise die Funktion
+\[f:\mathbb R\setminus \{ -1, 2, 3\} \to \mathbb R, x\mapsto \dfrac{ (x - 2)\cdot (x + 1) }{ ( x - 2) \cdot (x - 3)\cdot (x + 1)}\,.\]
+\(f\) besitzt offensichtlich drei Definitionslücken, allerdings können zwei davon weggekürzt werden und die Abbildungsvorschrift lässt sich entsprechend vereinfachen zu
+		\[
+			f(x) = \dfrac{1}{x-3}\,. 
 \]
-im Nenner enthalten, während der Zähler bei \(x_0\) von null verschieden ist,
-so besitzt \(f\) bei \(x_0\) eine Polstelle der Vielfachheit \(k\). Für das Verhalten beim Überschreiten der Polstelle gilt:\marginpar{Aufgaben}
-\begin{itemize}
-    \item Ist \(k\) ungerade, wechselt die Funktion an der Polstelle ihr Vorzeichen.
-    \item Ist \(k\) gerade, findet kein Vorzeichenwechsel statt.
-\end{itemize}
 
-%\subsection{Anwendung: $z$-Transformation}
-%
-%Rationale Funktionen treten vor allem auf, wenn man Filter oder Regelungsanlagen beschreibt, die Rückkopplungen enthalten. Eines der einfachsten Beispiele dafür sind digitale Filter (genauer gesagt, kausale lineare Filter). Hier arbeitet man mit Signalen, die mit einer festen Frequenz abgetastet werden. Sie können zueinander addiert, mit Konstanten multipliziert und um eine feste Anzahl von Abtastzyklen verzögert werden - zum Beispiel so:
-%\begin{tcolorbox}
-%  Bild
-%\end{tcolorbox}
-%
-%Jedes  Signal,  das  hier  vorkommt,  lässt  sich  in  eine  rationale  Funktion  einer künstlichen Variablen $z$ übersetzen: 
-%\begin{tcolorbox}
-%  Bild
-%  $ x\mathrm{-Achsenabschnitt} \, z ^{-\mathrm{Nummer des Samples}} $
-%  $ \mathrm{diskretes Signal} \to 1 - 1x^{-1} z^{-1} + 2 z^{-2} - 2 z^{-3} + z^{-4} $
-%\end{tcolorbox}
-%
-%Die Funktion auf der rechten Seite nennt sich die $z$-Transformierte des Signals. Die Summe zweier Signale hat die Summe der beiden $z$-Transformierten; ein festes Vielfaches eines Signals hat das Vielfache seiner $z$-Transformierten. Verzögert man ein Signal um $n$ Abtastzyklen, wird seine $z$-Transformierte mit $z^{-n}$ multipliziert. Ist $x(z)$ die $z$-Transformierte des Eingangssignals des Filters aus dem Beispiel und $y(z)$ die $z$-Transformierte des Ausgangssignals, findet man:
-%\begin{tcolorbox}
-%  $ x(z) \to  x(z) z^{-n}\,. $
-%\end{tcolorbox}
-%
-%Die Wirkung des Filters wird also durch eine rationale Funktion beschrieben. Digitale Filter zu entwerfen, heißt vor allem, sich solche rationalen Funktionen passend aus zu denken. Man kann nun sagen, wie das Filter auf einen Impuls Nummer des Samples 
-%\begin{tcolorbox}
-%\end{tcolorbox}
-%
-%reagiert (die sogenannte Impulsantwort):
-%\begin{tcolorbox}
-%\end{tcolorbox}
-
-Es kann vorkommen, dass Nullstellen der Zählerfunktion auch gleichzeitig Nullstellen der Nennerfunktion sind, zum Beispiel hier:
-\[f:x\mapsto \dfrac{ (x - 2)\cdot (x + 1) }{ ( x - 2) \cdot (x - 3)\cdot (x + 1)}\,.\]
-Können wir so eine Funktion kürzen? Ja, aber nur unter Beibehaltung des Definitionsbereichs:
 \begin{exabox}{Hebbare Definitionslücke und Polstelle}{ }
 	\hspace{-0.3cm}\begin{minipage}{0.4\textwidth}
 	\includegraphics[width=\textwidth]{../Mathematik_1/Bilder/rationale_funktionen_hebbare_luecken_polstelle.png}
@@ -118,10 +77,7 @@ Können wir so eine Funktion kürzen? Ja, aber nur unter Beibehaltung des Definiti
 		\end{itemize}
 \end{minipage}
 \end{exabox}
-Die gebrochenrationale Funktion \(f\) besitzt drei Definitionslücken, von denen eine eine Polstelle mit Vorzeichenwechsel ist. Der Bruch ist nicht vollständig gekürzt -- die Funktionsabbildung kann noch vereinfacht werden:
-		\[
-			f: \mathbb R\setminus \{ -1, 2, 3\} \to \mathbb R\,, \dfrac{ (x-2)\cdot (x+1) }{(x-2)\cdot (x-3)\cdot (x+1)} = \dfrac{1}{x-3}\,. 
-\]
+
 
 Das Beispiel zeigt: eine Nullstelle des Zählerpolynoms ist nur dann eine Nullstelle der rationalen Funktion, wenn sie zum Definitionsbereich der Funktion gehört. Ist sie gleichzeitig eine Nullstelle des Nennerpolynoms, liegt dort zunächst eine Definitionslücke vor.
 
@@ -177,11 +133,23 @@ Und noch ein Beispiel
 \]
 
 \noindent\textbf{Bemerkung:}
-Beim Kürzen einer rationalen Funktion bleibt der ursprüngliche Definitionsbereich erhalten. Eine durch Kürzen verschwundene Definitionslücke wird dadurch nicht zu einem Element des Definitionsbereichs.  
+\begin{itemize}
+\item Beim Kürzen einer rationalen Funktion bleibt der ursprüngliche Definitionsbereich erhalten. Eine durch Kürzen verschwundene Definitionslücke wird dadurch nicht zu einem Element des Definitionsbereichs.  
+	\item Wenn Zählerpolynom und Nennerpolynom eine gemeinsame Nullstelle haben, dann lässt sich der zugehörige Linearfaktor kürzen. Verschwindet dadurch die Nullstelle im Nennerpolynom komplett, so hat der Graph an der Stelle keine Probleme: die Definitionslücke ist quasi unbegründet. Man spricht von einer hebbaren Definitionslücke (\emph{removable singularity}). Verbleibt die Nullstelle selbst nach Kürzen noch im Nenner, dann liegt eine Polstelle. 
+	\item In der Nähe einer Polstelle wachsen die Funktionswerte betragsmäßig unbeschränkt. Je nach \textbf{Vielfachheit} und Vorzeichen können dabei unterschiedliche Verläufe auftreten. Ist nach vollständigem Kürzen der Faktor 
+		\[
+(x-x_0)^k
+\]
+im Nenner enthalten, so besitzt \(f\) an der Stelle \(x_0\) einen Pol der Vielfachheit \(k\). Für das Verhalten beim Überschreiten der Polstelle gilt:\marginpar{Aufgaben}
+\begin{itemize}
+    \item Ist \(k\) ungerade, wechselt die Funktion an der Polstelle ihr Vorzeichen.
+    \item Ist \(k\) gerade, findet kein Vorzeichenwechsel statt.
+\end{itemize}
+\end{itemize}
 
 \subsection{Asymptoten für \(|x|\to\infty\)}
 
-Das Verhalten einer rationalen Funktion für $x\to \pm\infty$ folgt grob aus dem Grad des Zählerpolynoms und dem Grad des Nennerpolynoms:
+Das Verhalten einer rationalen Funktion für $x\to \pm\infty$ folgt aus dem Grad des Zählerpolynoms und dem Grad des Nennerpolynoms:
 
 \begin{theorembox}{Asymptotisches Verhalten rationaler Funktionen}{ }
 
@@ -270,9 +238,7 @@ a=3.
 
 Damit ergibt sich die gebrochenrationale Funktion
 \[
-	f:\mathbb R\setminus\{2\} \to \mathbb R, x \mapsto  
-=
-3\cdot\frac{(x+1)^2}{(x-2)^2}
+	f:\mathbb R\setminus\{2\} \to \mathbb R, x \mapsto  3\cdot\frac{(x+1)^2}{(x-2)^2}
 \]
 
 \end{exabox}
