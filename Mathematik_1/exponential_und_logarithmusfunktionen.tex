@@ -42,13 +42,9 @@ mit
 \[
 b>0,\qquad b\neq1,
 \]
-heißt \textbf{Exponentialfunktion} (\emph{exponential function}).  Die Zahl \(b\) heißt \textbf{Basis} (\emph{base}) der Exponentialfunktion.
+heißt Exponentialfunktion (\emph{exponential function}).  Die Zahl \(b\) heißt Basis (\emph{base}) der Exponentialfunktion.
 
-Charakteristisch ist, dass die Variable \(x\) im Exponenten steht. Darin unterscheiden sich Exponentialfunktionen beispielsweise von Potenzfunktionen der Form 
-\[
-x\mapsto x^n,
-\]
-bei denen die Variable die Basis bildet.
+Charakteristisch ist, dass die Variable \(x\) im Exponenten steht. Darin unterscheiden sich Exponentialfunktionen beispielsweise von \underline{Potenzfunktionen}\randverweis{MA1-potenz_und_wurzelfunktionen}, bei denen die Variable die Basis bildet.
 
 Die Bedingung \(b>0\) stellt sicher, dass \(b^x\) für alle reellen Exponenten \(x\) definiert werden kann. Für \(b=1\) entsteht die konstante Funktion
 \[
@@ -77,9 +73,8 @@ Im vorigen Bild sieht man die Graphen der Funktionen
 	f: x &\mapsto &\textcolor{darkgreen}{2}^{\displaystyle x}\,,\\[2ex]
 g: x&\mapsto &\left(\textcolor{blue}{\dfrac12}\right)^{\displaystyle x}\,.
 \end{eqnarray*}
-Die Graphen der Funktionen spiegeln sich an der \(y\)-Achse und das ist nicht überraschend, denn 
-$$ g(x) = \left(\frac1b\right)^x= b^{-x} = f(-x)\,.$$
-Für das Umformen von Gleichungen mit Exponentialfunktionen sind insbesondere die bereits bekannten Potenzregeln von Bedeutung.\marginpar{Aufgaben} 
+Die Graphen der Funktionen spiegeln sich an der \(y\)-Achse und das ist nicht überraschend, denn $$ g(x) = \left(\frac1b\right)^x= b^{-x} = f(-x)\,.$$
+Für das Umformen von Gleichungen mit Exponentialfunktionen brauchen wir die \underline{Potenzregeln}\randverweis{MA1-potenz-und-wurzelfunktionen}.
 
 \begin{theorembox}{Rechenregeln Exponentialfunktionen}{ }
 	Es sei $b\in (0,1)\cup (1,\infty)$ und $x, y \in\mathbb R$. Betrachte die Funktion $x\mapsto b^x\,.$ Es gilt:
@@ -93,7 +88,7 @@ Für das Umformen von Gleichungen mit Exponentialfunktionen sind insbesondere die
 
 \subsection{Die Exponentialfunktion $\exp: x\to e^x$}
 
-Unter allen Exponentialfunktionen gibt es eine von besonderer Wichtigkeit. Es ist "\,die Exponentialfunktion"\, mit der Basis \(e\). \(e\) ist eine \textbf{irrationale Zahl} und das heißt, dass wir Sie nie exakt als Dezimalzahl angeben können. Aber wir können sie approxmieren und hierfür dient das folgende Experiment. Berechnen wir den Ausdruck
+Unter allen Exponentialfunktionen gibt es eine, die besonders wichtig ist. Es ist \textbf{die} Exponentialfunktion -- sie besitzt die Basis \(e\). \(e\) ist eine \textbf{irrationale Zahl} und das heißt, dass wir Sie nie exakt als Dezimalzahl angeben können. Aber wir können sie approxmieren und hierfür dient das folgende Experiment. Berechnen wir den Ausdruck
 \begin{eqnarray*}
 	(*) \quad a_n:= \left( 1+\frac1n\right)^n\,, 
 \end{eqnarray*}
@@ -110,21 +105,18 @@ Die Werte legen nahe, dass sich die Zahlen
 \[
 a_n=\left(1+\frac1n\right)^n
 \]
-für immer größere \(n\) einer festen Zahl annähern. Diese Zahl heißt \textbf{Eulersche Zahl} (\emph{Euler's number}) und wird mit \(e\) bezeichnet.
+für immer größere \(n\) einer festen Zahl annähern. Diese Zahl heißt Eulersche Zahl (\emph{Euler's number}) und wird mit \(e\) bezeichnet.
 
-Mit dem später eingeführten Begriff des Grenzwerts lässt sich dies schreiben als
+Mit dem später eingeführten Begriff des Grenzwerts lässt sich das schreiben als
 \[
-e
-=
-\lim_{n\to\infty}
-\left(1+\frac1n\right)^n.
+e = \lim_{n\to\infty} \left(1+\frac1n\right)^n.
 \]
 Numerisch gilt
 \[
 e\approx2{,}718281828459\ldots
 \]
 
-Das Verhalten, das wir hier beobachtet haben, werden wir in Abschnitt \abschnittsverweis{MA1-lineare-gleichungssysteme} unter dem Begriff Folgenkonvergenz definieren.  Interessanterweise erhalten wir eine Darstellung für jedes Folgenglied \(a_n\) in \( (*)\) mit Hilfe des \underline{Binomischen Satzes}\randverweis{MA1-zahlenmengen}:
+Das Verhalten, das wir hier beobachtet haben, werden wir später mit dem Begriff \underline{Folgenkonvergenz}\randverweis{MA1-grenzwerte-von-folgen-und-funktionen} beschreiben. Interessanterweise erhalten wir eine Darstellung für jedes Folgenglied \(a_n\) in \( (*)\) mit Hilfe des \underline{Binomischen Satzes}\randverweis{MA1-zahlenmengen}:
 \[  
 	\left( 1 + \displaystyle{\frac1n} \right)^n = \displaystyle{ \sum\limits_{k=0}^n} \binom{n}{k} \cdot \left( \displaystyle{\frac1n}\right)^k \cdot \left( 1\right)^{n-k} \,.
 \]
@@ -144,29 +136,20 @@ Dies liefert eine alternative Approximation für die Eulersche Zahl, zum Beispiel
 
 Dasselbe Prinzip legt für die Exponentialfunktion die Approximation
 \[
-e^x
-\approx
-\left(1+\frac{x}{n}\right)^n
+e^x \approx \left(1+\frac{x}{n}\right)^n
 \]
-für große \(n\) nahe. Mit dem \underline{binomischen Satz}\randverweis{MA1-zahlenmengen} ergibt sich
+für große \(n\) nahe. Mit dem \underline{Binomischen Satz}\randverweis{MA1-zahlenmengen} ergibt sich
 \[
-\left(1+\frac{x}{n}\right)^n
-=
-\sum\limits_{k=0}^n
-\binom nk\frac{x^k}{n^k}.
+\left(1+\frac{x}{n}\right)^n = \sum\limits_{k=0}^n \binom nk\frac{x^k}{n^k}.
 \]
 
 Für große \(n\) nähern sich die ersten Koeffizienten den Werten
 \[
 1,\quad 1,\quad \frac1{2!},\quad\frac1{3!},\quad\dots
 \]
-an. Dies deutet auf die später exakt zu begründende Darstellung
+an. Dies wird später auf die Potenzreihendarstellung der Exponentialfunktion führen: 
 \[
-e^x
-=
-\sum\limits_{k=0}^{\infty}\frac{x^k}{k!}
-=
-1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\dots
+e^x = \sum\limits_{k=0}^{\infty}\frac{x^k}{k!} = 1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\dots
 \]
 hin.
 
@@ -204,24 +187,16 @@ Die Exponentialfunktionen beschreiben Wachstums- oder Zerfallsprozesse.
 
 Da die Exponentialfunktion
 \[
-f:\mathbb R\to(0,\infty),
-\qquad
-x\mapsto b^x,
+f:\mathbb R\to(0,\infty), \qquad x\mapsto b^x,
 \]
-für \(b>0\) und \(b\neq1\) streng monoton und damit bijektiv ist, besitzt sie
-eine \underline{Umkehrfunktion}\randverweis{MA1-eigenschaften-von-funktionen}.
-
-Diese Umkehrfunktion heißt \textbf{Logarithmusfunktion}
-(\emph{logarithmic function}) zur Basis \(b\):
+für \(b>0\) und \(b\neq1\) streng monoton und damit bijektiv ist, besitzt sie eine \underline{Umkehrfunktion}\randverweis{MA1-eigenschaften-von-funktionen}.  Diese Umkehrfunktion heißt Logarithmusfunktion (\emph{logarithmic function}) zur Basis \(b\):
 \[
 \log_b:(0,\infty)\to\mathbb R.
 \]
 
 Dabei gilt
 \[
-y=b^x
-\qquad\Longleftrightarrow\qquad
-x=\log_b(y).
+y=b^x \qquad\Longleftrightarrow\qquad x=\log_b(y).
 \]
 
 \noindent{\textbf{Merke:}} 
@@ -318,6 +293,7 @@ Potenzen derselben Basis darstellen lassen, wird die Gleichung logarithmiert:
 \]
 Damit lautet die Lösungsmenge \( \mathbb L = \left\{ \frac12\left(1+\frac{\ln(7)}{\ln(3)}\right) \right\}\).
 
+	\vspace{0.2cm}
 \noindent{\textbf{Fazit:}} Das Logarithmieren ermöglicht hier, den Exponenten mithilfe der Regel \( \ln(a^z)=z\ln(a) \) aus der Potenz herauszulösen. Die Exponentialgleichung wird dadurch auf eine lineare Gleichung zurückgeführt.
 
 \bigskip
@@ -350,6 +326,7 @@ werden:
 
 Die algebraische Gleichung besitzt damit zunächst die beiden Lösungen \(x=-3\) und \(x=3\).  Für die ursprüngliche Logarithmusgleichung muss jedoch zusätzlich der Definitionsbereich \( x>1\) berücksichtigt werden. Daher entfällt \(x=-3\), und es bleibt \(\mathbb L=\{3\}\).
 
+	\vspace{0.2cm}
 \noindent{\textbf{Fazit:}} Eine Logarithmusgleichung kann durch die Logarithmusregeln auf eine algebraische Gleichung zurückgeführt werden.  Die Lösungen der algebraischen Gleichung sind anschließend mit dem Definitionsbereich der ursprünglichen Gleichung abzugleichen.
 
 \end{exabox}
@@ -357,25 +334,15 @@ Die algebraische Gleichung besitzt damit zunächst die beiden Lösungen \(x=-3\) u
 
 \subsection{Logarithmische Darstellung}
 
-Exponentialfunktionen und Potenzfunktionen können sich über große Wertebereiche
-erstrecken. In einer gewöhnlichen linearen Darstellung sind kleine
-Funktionswerte dann häufig kaum noch zu erkennen, während große Funktionswerte
-den Graphen dominieren.
+Exponentialfunktionen und Potenzfunktionen können sich über große Wertebereiche erstrecken. In einem Koordinatensystem mit linearen Achsen sind kleine Funktionswerte dann häufig kaum noch zu erkennen, während große Funktionswerte den Graphen dominieren.
 
-Eine logarithmische Skalierung der Achsen ermöglicht nicht nur eine
-übersichtlichere Darstellung solcher Wertebereiche. Sie besitzt außerdem eine
-wichtige mathematische Eigenschaft: Bestimmte nichtlineare Zusammenhänge
-erscheinen bei geeigneter logarithmischer Darstellung als Geraden. Dadurch
-können exponentielle Zusammenhänge und Potenzgesetze in Messdaten leichter
-erkannt und untersucht werden.
+Eine logarithmische Skalierung der Achsen ermöglicht eine übersichtlichere Darstellung solcher Wertebereiche und außerdem besitzt sie eine wichtige mathematische Eigenschaft: Bestimmte nichtlineare Zusammenhänge erscheinen in logarithmischer Darstellung linear. Dadurch können exponentielle Zusammenhänge und Potenzgesetze in Messdaten leichter erkannt und untersucht werden.
 
 \subsubsection*{Exponentielle Zusammenhänge}
 
 Es sei ein exponentieller Zusammenhang der Form
 \[
-y=C\cdot b^x,
-\qquad
-C>0,\quad b>0,\quad b\neq1,
+y=C\cdot b^x, \qquad C>0,\quad b>0,\quad b\neq1, 
 \]
 gegeben. Durch Logarithmieren folgt
 \[
@@ -385,7 +352,7 @@ y&=C\cdot b^x\\
 \ln(y)
 &=\ln\left(C\cdot b^x\right)\\
 &=\ln(C)+\ln\left(b^x\right)\\
-&=\ln(C)+x\ln(b).
+&=\ln(C)+x \cdot \ln(b).
 \end{aligned}
 \]
 
@@ -394,14 +361,7 @@ Damit besteht zwischen \(x\) und \(\ln(y)\) ein linearer Zusammenhang:
 \ln(y)=\ln(C)+\ln(b)\cdot x.
 \]
 
-Wird also die \(x\)-Achse linear und die \(y\)-Achse logarithmisch skaliert,
-erscheint der Graph eines exponentiellen Zusammenhangs als Gerade. Eine solche
-Darstellung heißt \textbf{halblogarithmische Darstellung}
-(\emph{semi-logarithmic plot}).
-
-Aus der Geraden lassen sich die Parameter der Exponentialfunktion ablesen:
-Der Achsenabschnitt entspricht \(\ln(C)\), die Steigung entspricht
-\(\ln(b)\).
+Wird also die \(x\)-Achse linear und die \(y\)-Achse logarithmisch skaliert, erscheint der Graph eines exponentiellen Zusammenhangs als lineare Funktion. Eine solche Darstellung heißt halblogarithmische Darstellung (\emph{semi-logarithmic plot}). Aus der Geraden lassen sich die Parameter der Exponentialfunktion ablesen: Der Achsenabschnitt entspricht \(\ln(C)\), die Steigung entspricht \(\ln(b)\).
 
 \begin{exabox}{Exponentieller Zusammenhang in halblogarithmischer Darstellung}{ }
 
@@ -417,19 +377,9 @@ ergibt das Logarithmieren
 &=\ln(5)+x\ln(2).
 \end{aligned}
 \]
-In einer Darstellung von \(\ln(y)\) gegen \(x\) entsteht daher eine Gerade
-mit dem Achsenabschnitt
-\[
-\ln(5)
-\]
-und der Steigung
-\[
-\ln(2).
-\]
+	In einer Darstellung von \(\ln(y)\) gegen \(x\) entsteht daher eine lineare Funktion mit dem Achsenabschnitt \( \ln(5) \) und der Steigung \( \ln(2) \).
 
-Ein exponentieller Zusammenhang, der in einer gewöhnlichen Darstellung
-gekrümmt erscheint, wird durch das Logarithmieren der \(y\)-Werte also
-linearisiert.
+Ein exponentieller Zusammenhang, der in einer gewöhnlichen Darstellung gekrümmt erscheint, wird durch das Logarithmieren der \(y\)-Werte also linearisiert.
 
 \end{exabox}
 
@@ -449,45 +399,34 @@ y&=C\cdot x^\alpha\\
 \ln(y)
 &=\ln\left(C\cdot x^\alpha\right)\\
 &=\ln(C)+\ln\left(x^\alpha\right)\\
-&=\ln(C)+\alpha\ln(x).
+&=\ln(C)+\alpha\cdot \ln(x).
 \end{aligned}
 \]
 
-Damit besteht zwischen \(\ln(x)\) und \(\ln(y)\) wiederum ein linearer
-Zusammenhang:
+Damit besteht zwischen \(\ln(x)\) und \(\ln(y)\) wiederum ein linearer Zusammenhang:
 \[
-\ln(y)=\ln(C)+\alpha\ln(x).
+\ln(y)=\ln(C)+\alpha\cdot \ln(x).
 \]
 
-Werden sowohl die \(x\)-Achse als auch die \(y\)-Achse logarithmisch skaliert,
-erscheint ein Potenzgesetz als Gerade. Eine solche Darstellung heißt
-\textbf{doppelt logarithmische Darstellung}
-(\emph{log-log plot}).
-
-Die Steigung dieser Geraden entspricht unmittelbar dem Exponenten
-\(\alpha\). Der Achsenabschnitt entspricht \(\ln(C)\).
+Werden sowohl die \(x\)-Achse als auch die \(y\)-Achse logarithmisch skaliert, erscheint ein Potenzgesetz als Gerade. Eine solche Darstellung heißt doppelt logarithmische Darstellung (\emph{log-log plot}). Die Steigung dieser Geraden entspricht unmittelbar dem Exponenten \(\alpha\). Der Achsenabschnitt entspricht \(\ln(C)\).
 
 \begin{exabox}{Doppelt logarithmische Darstellung}{ }
 
 Für den Zusammenhang
 \[
-y=2x^2
+y=2\cdot x^2
 \]
 gilt
 \[
 \begin{aligned}
 \ln(y)
-&=\ln(2x^2)\\
-&=\ln(2)+2\ln(x).
+&=\ln(2x^2) 
+	&=\ln(2)+2\cdot \ln(x).
 \end{aligned}
 \]
-In einer doppelt logarithmischen Darstellung entsteht daher eine Gerade mit
-der Steigung
-\[
-2.
-\]
-Der Exponent des Potenzgesetzes kann somit unmittelbar aus der Steigung der
-Geraden bestimmt werden.
+	In einer doppelt logarithmischen Darstellung entsteht daher eine lineare Funktion mit der Steigung \(2\).
+
+Der Exponent des Potenzgesetzes kann somit unmittelbar aus der Steigung der Geraden bestimmt werden.
 
 \medskip
 \centering

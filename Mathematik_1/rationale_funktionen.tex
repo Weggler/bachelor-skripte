@@ -12,7 +12,7 @@
 \tabitem hebbare Definitionslücken von Polstellen unterscheiden &\\
 \tabitem das Verhalten für \(x\to\pm\infty\) und in der Nähe von Polstellen untersuchen &\\
 \tabitem Asymptoten gebrochenrationaler Funktionen bestimmen &\\
-\tabitem gebrochenrationale Funktionen anhand ihrer charakteristischen Eigenschaften qualitativ skizzieren &\\
+\tabitem rationale Funktionen anhand ihrer charakteristischen Eigenschaften qualitativ skizzieren &\\
 \tabitem eine gebrochenrationale Funktion aus gegebenen Eigenschaften konstruieren &\\[.5\normalbaselineskip]
     \midrule
 	  \textbf{Voraussetzungen}& \\[.5\normalbaselineskip]
@@ -43,7 +43,7 @@ D_f
 =
 \mathbb R\setminus\{x\in\mathbb R:q(x)=0\}.
 \]
-Die Nullstellen des Nennerpolynoms sind die Definitionslücken der rationalen Funktion. Um Definitionslücken zu finden ist also eine \underline{algebraische} \underline{Gleichung}\randverweis{MA1-algebraische-gleichungen} zu lösen.
+Die Nullstellen des Nennerpolynoms sind die Definitionslücken der rationalen Funktion. Um Definitionslücken zu finden ist also die \underline{algebraische} \underline{Gleichung}\randverweis{MA1-algebraische-gleichungen} \(g(x) = 0\) zu lösen.
 \vspace{0.2cm}
 
 \noindent \textbf{Bemerkungen:}
@@ -54,9 +54,9 @@ Die Nullstellen des Nennerpolynoms sind die Definitionslücken der rationalen Fun
 
 Eine Definitionslücke einer gebrochenrationalen Funktion ist eine Polstelle (\emph{pole}), wenn sie sich nicht wegkürzen lässt. Betrachten wir beispielsweise die Funktion
 \[f:\mathbb R\setminus \{ -1, 2, 3\} \to \mathbb R, x\mapsto \dfrac{ (x - 2)\cdot (x + 1) }{ ( x - 2) \cdot (x - 3)\cdot (x + 1)}\,.\]
-\(f\) besitzt offensichtlich drei Definitionslücken, allerdings können zwei davon weggekürzt werden und die Abbildungsvorschrift lässt sich entsprechend vereinfachen zu
+\(f\) besitzt offensichtlich drei Definitionslücken \(x_1 = 2, x_2 = 3, x_3=-1\), allerdings können zwei davon weggekürzt werden und die Abbildungsvorschrift lässt sich vereinfachen zu
 		\[
-			f(x) = \dfrac{1}{x-3}\,. 
+			\dfrac{ (x - 2)\cdot (x + 1) }{ ( x - 2) \cdot (x - 3)\cdot (x + 1)} = \dfrac{1}{x-3}\,. 
 \]
 
 \begin{exabox}{Hebbare Definitionslücke und Polstelle}{ }
@@ -79,11 +79,17 @@ Eine Definitionslücke einer gebrochenrationalen Funktion ist eine Polstelle (\em
 \end{exabox}
 
 
-Das Beispiel zeigt: eine Nullstelle des Zählerpolynoms ist nur dann eine Nullstelle der rationalen Funktion, wenn sie zum Definitionsbereich der Funktion gehört. Ist sie gleichzeitig eine Nullstelle des Nennerpolynoms, liegt dort zunächst eine Definitionslücke vor.
+Ist die Definitionslücke bei $x_0$ mehrmals vorhanden, d.h. auch nach vollständigem Kürzen der Funktion ist ein \underline{Linearfaktor}\randverweis{MA1-polynome} $(x-x_0)$ im Nenner enthalten, so findet man bei $x_0$ nach wie vor eine Polstelle und kein "\,Loch"\, im Graphen\marginpar{Aufgaben}. Betrachten wir beispielsweise die Funktion 
+		\[
+			f: \mathbb R\setminus \{ -2\} \to \mathbb R\,, x\to \dfrac{ (x+1)\cdot (x+2) }{(x+2)^2} = \dfrac{x+1}{x+2}\,. 
+\]
+Obwohl ein gemeinsamer Linearfaktor kann gekürzt werden kann,
+		\[
+		 \dfrac{ (x+1)\cdot (x+2) }{(x+2)^2} = \dfrac{x+1}{x+2}\,. 
+\]
 
-Die Definitionslücken, die man in der gekürzten Variante nicht mehr erkennen kann, erzeugen keine Polstellen, sondern "\,Löcher"\, im Graphen. In einer Zeichnung markiert man diese Löcher normalerweise mit einem kleinen, unausgefüllten Kringel auf dem Funktionsgraphen. 
+bleibt der Faktor \((x+2)\) einmal im Nenner erhalten. Die Definitionslücke ist daher eine Polstelle mit Vorzeichenwechsel. 
 
-Ist die Definitionslücke bei $x_0$ mehrmals vorhanden, d.h. auch nach vollständigem Kürzen der Funktion ist ein \underline{Linearfaktor}\randverweis{MA1-polynome} $(x-x_0)$ im Nenner enthalten, so findet man bei $x_0$ nach wie vor eine Polstelle und kein "\,Loch"\, im Graphen. Ein Beispiel:\marginpar{Aufgaben}
 \begin{exabox}{Kürzen bei einer Polstelle}{ }
 	\hspace{-0.3cm}\begin{minipage}{0.4\textwidth}
 	\includegraphics[width=\textwidth]{../Mathematik_1/Bilder/rationale_funktionen_polstelle_nach_kuerzen.png}
@@ -103,18 +109,13 @@ Ist die Definitionslücke bei $x_0$ mehrmals vorhanden, d.h. auch nach vollständi
 	\end{minipage}	
 \end{exabox}
 
-Die gebrochenrationale Funktion \(f\) besitzt bei \(x=-2\) eine Definitionslücke. Obwohl ein gemeinsamer Linearfaktor gekürzt werden kann, bleibt der Faktor \((x+2)\) einmal im Nenner erhalten. Die Definitionslücke ist daher eine Polstelle mit Vorzeichenwechsel.  Der Bruch ist nicht vollständig gekürzt -- die Funktionsabbildung kann noch vereinfacht werden:
-		\[
-			f: \mathbb R\setminus \{ -2\} \to \mathbb R\,, x\to \dfrac{ (x+1)\cdot (x+2) }{(x+2)^2} = \dfrac{x+1}{x+2}\,. 
-\]
-
-Und noch ein Beispiel
+Und noch ein Beispiel für eine vermeintlich lineare Funktion mit Definitionslücke: 
 \begin{exabox}{Hebbare Definitionslücke ohne Polstelle}{ }
 	\hspace{-0.3cm}\begin{minipage}{0.4\textwidth}
 	\includegraphics[width=\textwidth]{../Mathematik_1/Bilder/rationale_funktionen_gerade_hebbare_luecke.png}
 \end{minipage}
 	\begin{minipage}{0.6\textwidth}
-		Das Bild zeigt den Graph der Funktion \[ f: x \mapsto \dfrac{p(x)}{q(x)}= \dfrac{ (x-1)^2}{(x-1)}\,.\]
+		Das Bild zeigt den Graph der Funktion \[ f: x \mapsto \dfrac{p(x)}{q(x)}= \dfrac{ (x-1)^2}{(x-1)} = x-1\,.\]
 
 		Den Funktionsverlauf von \(f\) analysieren wir wie folgt:
 		\begin{itemize}
@@ -127,15 +128,12 @@ Und noch ein Beispiel
 		
 \end{minipage}
 \end{exabox}
-		Die gebrochenrationale Funktion \(f\) besitzt eine Definitionslücke, keinen Pol und keine Nullstelle. Der Bruch ist nicht vollständig gekürzt -- die Funktionsabbildung kann noch vereinfacht werden:
-		\[
-			f: \mathbb R\setminus \{ 1\} \to \mathbb R\,, \dfrac{ (x-1)^2}{(x-1)} = x-1\,. 
-\]
 
 \noindent\textbf{Bemerkung:}
 \begin{itemize}
+	\item Eine Nullstelle des Zählerpolynoms ist nur dann eine Nullstelle der rationalen Funktion, wenn sie zum Definitionsbereich der Funktion gehört. 
 \item Beim Kürzen einer rationalen Funktion bleibt der ursprüngliche Definitionsbereich erhalten. Eine durch Kürzen verschwundene Definitionslücke wird dadurch nicht zu einem Element des Definitionsbereichs.  
-	\item Wenn Zählerpolynom und Nennerpolynom eine gemeinsame Nullstelle haben, dann lässt sich der zugehörige Linearfaktor kürzen. Verschwindet dadurch die Nullstelle im Nennerpolynom komplett, so hat der Graph an der Stelle keine Probleme: die Definitionslücke ist quasi unbegründet. Man spricht von einer hebbaren Definitionslücke (\emph{removable singularity}). Verbleibt die Nullstelle selbst nach Kürzen noch im Nenner, dann liegt eine Polstelle. 
+	\item eine Definitionslücke, die man in der gekürzten Variante nicht mehr erkennen kann, erzeugt keine Polstelle, sondern "\,Löcher"\, im Graphen. In einer Zeichnung markiert man diese Löcher mit einem kleinen, unausgefüllten Kringel auf dem Funktionsgraphen. Man spricht von einer hebbaren Definitionslücke (\emph{removable singularity}). 
 	\item In der Nähe einer Polstelle wachsen die Funktionswerte betragsmäßig unbeschränkt. Je nach \textbf{Vielfachheit} und Vorzeichen können dabei unterschiedliche Verläufe auftreten. Ist nach vollständigem Kürzen der Faktor 
 		\[
 (x-x_0)^k
@@ -159,9 +157,7 @@ f(x)=\frac{p(x)}{q(x)}
 \]
 mit
 \[
-\deg(p)=n,
-\qquad
-\deg(q)=m.
+	\operatorname{grad}(p)=n, \qquad \operatorname{grad}(q)=m.
 \]
 
 Dann gilt für \(|x|\to\infty\):
@@ -171,9 +167,7 @@ Dann gilt für \(|x|\to\infty\):
 	\item Für \(n=m\) nähert sich \(f(x)\) der horizontalen Asymptote \( y=\frac{a_n}{b_m}\), wobei \(a_n\) und \(b_m\) die führenden Koeffizienten von Zähler und Nenner sind.
     \item Für \(n>m\) liefert die Polynomdivision
     \[
-    f(x)=s(x)+\frac{r(x)}{q(x)},
-    \qquad
-    \deg(r)<\deg(q).
+    f(x)=s(x)+\frac{r(x)}{q(x)}, \qquad \operatorname{grad}(r)<\operatorname{grad}(q).
     \]
     Da
     \[
@@ -186,6 +180,7 @@ Dann gilt für \(|x|\to\infty\):
 \end{theorembox}
 
 Im letzteren Fall kann man sogar noch genauer feststellen, wie die rationale Funktion gegen Unendlich geht: Sie schmiegt sich an die sogenannte Asymptote an, das ist der ganzrationale Anteil der \underline{Polynomdivision}\randverweis{MA1-polynome}.
+
 \begin{exabox}{Asymptote für $x\to \pm\infty$}{ }\label{exa:asymptote}
 	$\dfrac{x^3+4\cdot x^2 - 3\cdot x + 2}{ 2\cdot x-1} = \underbrace{ \frac12 \cdot x^2 + \frac94 \cdot x - \frac38}_{\displaystyle{\textnormal{Asymptote}}} + \underbrace{\displaystyle{\frac{\frac{13}{8}}{2\cdot x-1}}}_{ \displaystyle{\to 0}}\,. $
 \end{exabox}
@@ -193,7 +188,7 @@ Im letzteren Fall kann man sogar noch genauer feststellen, wie die rationale Fun
 \noindent  \textbf{Bemerkungen:}\marginpar{Aufgaben}
 \begin{itemize}
 	\item Wenn das Zählerpolynom und das Nennerpolynom denselben Grad haben, dann schmiegt sich die Funktion an eine horizontale Gerade an. Man spricht auch von \textbf{horizontaler Asymptote}. 
-	\item Wenn der Grad des Zählerpolynoms um eins größer ist als der des Nennerpolynoms, ergibt sich also eine \textbf{schräge Asymptotengerade}. Ist der Grad des Zählerpolynoms um zwei größer als der des Nennerpolynoms, ergibt sich eine quadratische Funktion wie in Beispiel \ref{exa:asymptote}.
+	\item Wenn der Grad des Zählerpolynoms um eins größer ist als der des Nennerpolynoms, ergibt sich also eine \textbf{schräge Asymptotengerade}. Ist der Grad des Zählerpolynoms um zwei größer als der des Nennerpolynoms, ergibt sich eine quadratische Funktion.
 	\item Hat eine gebrochenrationale Funktion eine Polstelle, so spricht man von einer \textbf{vertikalen Asymptote}. 
 \end{itemize}
 
@@ -207,34 +202,17 @@ Gesucht ist eine gebrochenrationale Funktion \(f\) mit folgenden Eigenschaften:
           Asymptote \(y=3\).
 \end{itemize}
 
-Die doppelte Nullstelle bei \(x=-1\) führt auf den Linearfaktor
-\[
-(x+1)^2
+	{\noindent \textbf{Lösungsvorschlag}:}
+\begin{itemize}
+	\item[\(\Rightarrow\)] Die doppelte Nullstelle bei \(x=-1\) erzeugen wir im Zähler durch den quadratischen Term \( (x+1)^2 \).
+	\item[\(\Rightarrow\)] Die doppelte Polstelle bei \(x=2\) erzeugen wir im Nenner durch den quadratischen Term \( (x-2)^2 \).
+	\item[\(\Rightarrow\)] Was noch fehlt ist die Asymptote. Genau dann wenn Polynomgrad von Zähler und Nenner gleich sind, ist die Asymptote horizontal, also ändern wir nichts mehr an dem Polyomgrade zwei in Zähler und Nenner, sondern machen den Ansatz 
+		\[
+			f(x) = a\cdot\frac{(x+1)^2}{(x-2)^2} \longrightarrow a \quad \text{für}\quad |x| \to \infty.  
 \]
-im Zähler. Damit ergibt sich zunächst der Ansatz
-\[
-f(x)
-=
-a\cdot\frac{(x+1)^2}{(x-2)^2}.
-\]
+		Genau dann, wenn \(a = 3\) ist erfüllen wir die geforderte horizontale Asymptote \(y=3\).
 
-Der Faktor
-\[
-(x-2)^2
-\]
-im Nenner erzeugt bei \(x=2\) eine doppelte Polstelle. Da Zähler und Nenner
-denselben Grad besitzen, wird die horizontale Asymptote durch das Verhältnis
-der führenden Koeffizienten bestimmt. Es gilt
-\[
-\lim_{|x|\to\infty}
-a\cdot\frac{(x+1)^2}{(x-2)^2}
-=
-a.
-\]
-Aus der geforderten horizontalen Asymptote \(y=3\) folgt daher
-\[
-a=3.
-\]
+\end{itemize}
 
 Damit ergibt sich die gebrochenrationale Funktion
 \[
