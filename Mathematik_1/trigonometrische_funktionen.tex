@@ -11,7 +11,7 @@
 \tabitem Winkel zwischen Gradmaß und Bogenmaß umrechnen &\\
 \tabitem Sinus, Kosinus, Tangens und Kotangens am Einheitskreis interpretieren &\\
 \tabitem trigonometrische Funktionen beschreiben und skizzieren &\\
-\tabitem Arkusfunktionen als Umkehrfunktionen eingeschränkter trigonometrischer Funktionen interpretieren &\\
+\tabitem Arkusfunktionen als Umkehrfunktionen eingeschränkter trigonometrischer Funktionen verstehen &\\
 \tabitem trigonometrische Gleichungen unter Berücksichtigung von Symmetrie und Periodizität lösen &\\
 \tabitem kartesische Koordinaten und Polarkoordinaten ineinander umrechnen &\\[.5\normalbaselineskip]
     \midrule
@@ -28,8 +28,7 @@
 
 \subsection{Rechtwinklige Dreiecke}
 
-Zur Einführung der trigonometrischen Beziehungen werden zunächst \textbf{rechtwinklige Dreiecke} (\emph{right triangles}) betrachtet.
-Per Konvention werden die Seiten, Eckpunkte und Winkel eines rechtwinkligen Dreiecks wie folgt bezeichnet:
+Zur Einführung der trigonometrischen Beziehungen werden rechtwinklige Dreiecke (\emph{right triangles}) betrachtet. Per Konvention werden die Seiten, Eckpunkte und Winkel eines rechtwinkligen Dreiecks wie folgt bezeichnet:
 \begin{exabox}{Übliche Bezeichnungen im Rechtwinkligen Dreieck}{ }
 	\begin{minipage}{0.4\textwidth}
 	\includegraphics[width=\textwidth]{../Mathematik_1/Bilder/trigonometrie_rechtwinkliges_dreieck_bezeichnungen.png}
@@ -42,14 +41,14 @@ Gegenkathete und \(b\) die Ankathete.
 \end{minipage}
 \end{exabox}
 
-Der \textbf{Satz des Pythagoras} setzt die Seitenlängen im rechtwinkligen Dreieck in Beziehung zueinander. Er lautet:
+Der Satz des Pythagoras setzt die Seitenlängen im rechtwinkligen Dreieck in Beziehung zueinander. Er lautet:
 \begin{theorembox}{Satz des Pythagoras}{ }
   Das Quadrat der Hypotenuse ist die Summe aus den Quadraten der Katheten, also $$c^2 = a^2 + b^2\,.$$
 \end{theorembox}
 
 Rechtwinklige Dreiecke mit demselben Winkel \(\alpha\) sind ähnlich.  Ihre absoluten Seitenlängen können daher unterschiedlich sein, die Verhältnisse entsprechender Seiten sind jedoch gleich.
 
-Diese vom betrachteten Winkel abhängigen Seitenverhältnisse werden durch \textbf{Sinus} (\emph{sine}) und \textbf{Kosinus} (\emph{cosine}) beschrieben:
+Diese vom betrachteten Winkel abhängigen Seitenverhältnisse werden durch Sinus (\emph{sine}) und Kosinus (\emph{cosine}) beschrieben:
 
 \begin{theorembox}{Geometrische Bedeutung von $\sin$ und $\cos$}{ }
   \begin{eqnarray*}
@@ -63,7 +62,7 @@ Wegen des Satzes des Pythagoras gilt:
 	\[  (\sin(\alpha))^2 + (\cos(\alpha))^2 = \dfrac{a^2}{c^2} + \dfrac{b^2}{c^2} = \dfrac{a^2+b^2}{c^2}  = 1\,.\]
 \end{theorembox}
 
-Das Verhältnis der Katheten zueinander heißt \textbf{Tangens} (\emph{tangent}) bzw. \textbf{Kotangens} (\emph{cotangent}). Das kann man auch mit Sinus und Kosinus ausdrücken:
+Das Verhältnis der Katheten zueinander heißt Tangens (\emph{tangent}) bzw. Kotangens (\emph{cotangent}). Das kann man auch mit Sinus und Kosinus ausdrücken:
 \begin{theorembox}{geometrische Bedeutung von $\tan$ und $\cot$}{ }
   \begin{eqnarray*}
     \tan(\alpha) &=&  \frac{\textnormal{Gegenkathete}}{\textnormal{Ankathete}} = \frac{a}{b}\,,\\
@@ -71,18 +70,24 @@ Das Verhältnis der Katheten zueinander heißt \textbf{Tangens} (\emph{tangent}) b
   \end{eqnarray*}
 \end{theorembox}
 
-Für die Winkel $0^\circ$, $30^\circ$, $45^\circ$, $60^\circ$, $90^\circ$ lassen sich Sinus, Kosinus, Tangens und Kotangents gemetrisch bestimmen:
+Für die Winkel $0^\circ$, $30^\circ$, $45^\circ$, $60^\circ$, $90^\circ$ lassen sich Sinus, Kosinus, Tangens und Kotangents geometrisch bestimmen. Beispielsweise folgt die Identität 
+\[ \sin\left(45^\circ\right) = \cos\left(45^\circ\right) = \dfrac{1}{\sqrt{2}}\]
+aus dem Satz des Pythagoras, wie in der folgenden Grafik veranschaulicht.  
 \begin{center}
-  \begin{tabular}{c | c | c | c | c}
-    $\alpha$ & $\sin(\alpha)$ & $\cos(\alpha)$ & $\tan(\alpha) $ & $\cot(\alpha)$ \\
-    \hline
-    $0^\circ$ & $0$ & $1$ & $0$ & -- \\ 
-    $30^\circ$ & $1/2$ & $\sqrt{3}/2$ & $1/\sqrt{3}$ & $\sqrt{3}$ \\ 
-    $45^\circ$ & $1/\sqrt{2}$ & $1/\sqrt{2}$ & $1$ & $1$ \\ 
-    $60^\circ$ & $\sqrt{3}/2$ & $1/2$ & $\sqrt{3}$ & $1/\sqrt{3}$ \\ 
-    $90^\circ$ & $1$ & $0$ & -- & $0$ 
-  \end{tabular}
+	\includegraphics[width=0.7\textwidth]{../Mathematik_1/Bilder/trigonometrische_funktionen_fuer_spezielle_winkel.png}
 \end{center}
+
+%\begin{center}
+%  \begin{tabular}{c | c | c | c | c}
+%    $\alpha$ & $\sin(\alpha)$ & $\cos(\alpha)$ & $\tan(\alpha) $ & $\cot(\alpha)$ \\
+%    \hline
+%    $0^\circ$ & $0$ & $1$ & $0$ & -- \\ 
+%    $30^\circ$ & $1/2$ & $\sqrt{3}/2$ & $1/\sqrt{3}$ & $\sqrt{3}$ \\ 
+%    $45^\circ$ & $1/\sqrt{2}$ & $1/\sqrt{2}$ & $1$ & $1$ \\ 
+%    $60^\circ$ & $\sqrt{3}/2$ & $1/2$ & $\sqrt{3}$ & $1/\sqrt{3}$ \\ 
+%    $90^\circ$ & $1$ & $0$ & -- & $0$ 
+%  \end{tabular}
+%\end{center}
 
 \subsection{Allgemeine Dreiecke (+)}
 
