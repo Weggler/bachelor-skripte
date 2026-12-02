@@ -91,7 +91,7 @@ aus dem Satz des Pythagoras, wie in der folgenden Grafik veranschaulicht.
 
 \subsection{Allgemeine Dreiecke (+)}
 
-Betrachtet man allgemeine, ebene Dreiecke, so lassen gilt der \textbf{Sinussatz}: die Höhe in einem allgemeinen, ebenen Dreieck läßt sich auf zwei Arten berechnen:
+Betrachtet man allgemeine, ebene Dreiecke, so lassen gilt der Sinussatz: die Höhe in einem allgemeinen, ebenen Dreieck läßt sich auf zwei Arten berechnen:
 $$
     h = b \cdot \sin(\alpha) = a \cdot \sin(\beta) \quad \Rightarrow \frac{\sin(\alpha)}{a} =  \frac{\sin(\beta)}{b}\,.
 $$
@@ -103,9 +103,8 @@ Weil im allgemeinen Dreieck keine der drei Seiten eine Sonderrolle hat, muss ins
   \Leftrightarrow \displaystyle{\frac{a}{\sin(\alpha)}} = \displaystyle{\frac{b}{\sin(\beta)}} = \displaystyle{\frac{c}{\sin(\gamma)}}\,.
   $
 \end{theorembox}
-Der Sinussatz dient dazu eine unbekannte Größe eines allgemeinen Dreiecks zu bestimmen.
 
-Eine Verallgemeinerung des Satzes von Pythagoras auf allgemeine, ebene Dreiecke ist der \textbf{Kosinussatz}. Er beschreibt, wie die Quadrate der Seiten eines allgemeinen Dreiecks zueinander in Beziehung stehen. 
+Eine Verallgemeinerung des Satzes von Pythagoras auf allgemeine, ebene Dreiecke ist der Kosinussatz. Er beschreibt, wie die Quadrate der Seiten eines allgemeinen Dreiecks zueinander in Beziehung stehen:
 \vspace{0.2cm}
 
 	\begin{minipage}{0.4\textwidth}
@@ -119,7 +118,7 @@ Eine Verallgemeinerung des Satzes von Pythagoras auf allgemeine, ebene Dreiecke 
 \end{minipage}
 \vspace{0.2cm}
 
-Das muss für alle Seiten gleichermaßen gelten. Der Kosinussatz verallgemeinert den Satz des Pythagoras auf allgemeine Dreiecke. In diesen Situationen kann man damit eine unbekannte Größe eines allgemeinen Dreiecks bestimmen:
+Weil im allgemeinen Dreieck keine der drei Seiten eine Sonderrolle übernimmt, muss insgesamt gelten: 
 \begin{theorembox}{Kosinussatz}{ }
   \begin{eqnarray*}
     b^2 &=& a^2 + c^2 - 2\cdot a\cdot c \cos\beta\,, \\
@@ -128,11 +127,11 @@ Das muss für alle Seiten gleichermaßen gelten. Der Kosinussatz verallgemeinert d
   \end{eqnarray*}
 \end{theorembox}
 
+Sinussatz und Kosinus verwendet man, um unbekannte geometrische Größen in einem allgemeinen Dreieck zu bestimmen.
+
 \subsection{Was ist das Bogenmaß?}
 
-%Dass eine volle Umdrehung als $360^\circ$ bezeichnet wird, ist ein Erbstück von den Babyloniern mit ihrem $60$er-Zahlensystem (Einstellung $\mathrm{Deg}$ auf dem Taschenrechner). Man könnte zum Beispiel auch $400\mathrm{gon}$ für eine Umdrehung nehmen, so dass ein rechter Winkel $100\mathrm{gon}$ oder Neugrad hat (Einstellung $\mathrm{Grad}$ auf dem Taschenrechner). 
-
-Die  natürliche  Art,  Winkel  anzugeben,  ist das \textbf{Bogenmaß} (\emph{radian}) (Einstellung $\mathrm{Rad}$ auf dem Taschenrechner). Das Bogenmaß gibt an, welchen Bogen der Winkel aus dem Einheitskreis abschneidet:\marginpar{\small Aufgaben}
+Die  natürliche  Art,  Winkel  anzugeben,  ist das Bogenmaß (\emph{radian}) (Einstellung $\mathrm{Rad}$ auf dem Taschenrechner). Das Bogenmaß ist die Länge des Bogens, den der Winkel aus dem Einheitskreis beschreibt:\marginpar{\small Aufgaben}
 \begin{exabox}{Bogenmaß}{ }
 	\begin{minipage}{0.4\textwidth}
 	\includegraphics[width=\textwidth]{../Mathematik_1/Bilder/trigonometrie_gradmass_bogenmass.png}
@@ -151,38 +150,41 @@ Die  natürliche  Art,  Winkel  anzugeben,  ist das \textbf{Bogenmaß} (\emph{radi
 \end{exabox}
 \noindent\textbf{Bemerkungen:}
 \begin{itemize}
-	\item Mit Hilfe des Dreisatzes kann man leicht jeden Winkel in Bogenmaß umrechnen. Es gilt 
+	\item Mit Hilfe des Dreisatzes kann man Gradmaß in Bogenmaß umrechnen. Es gilt 
 		\[ \varphi_{\mathrm{rad}} = \varphi_{\mathrm{deg}} \cdot \dfrac{\pi}{180^\circ} \] und umgekehrt 
 		\[ \varphi_{\mathrm{deg}} = \varphi_{\mathrm{rad}} \cdot \dfrac{180^\circ}{\pi}. \] 
 
-\item Bis auf wenige Ausnahmen %(zum Beispiel einige Teile der 3D-Programmierschnittstelle  OpenGL)  
-gibt  man  beim  Programmieren  und  in mathematischer Software Winkel im Bogenmaß an. Viele Formeln vereinfachen sich drastisch im Bogenmaß und insbesondere gilt $\sin'=\cos$ nur im Bogenmaß.
-%\begin{center}
-%	\includegraphics[width=0.8\textwidth]{../Mathematik_1/Bilder/14_Ableitung_sinus.png}
-%\end{center}
+\item Bis auf wenige Ausnahmen gibt man beim Programmieren und in mathematischer Software Winkel im Bogenmaß an. Viele Formeln vereinfachen sich drastisch im Bogenmaß und insbesondere gilt $\sin'=\cos$ nur im Bogenmaß.
 \end{itemize}
 
 \subsection{Trigonometrische Funktionen}
 
-Die Definition mithilfe rechtwinkliger Dreiecke beschreibt Sinus und Kosinus zunächst nur für Winkel zwischen \(0\) und \(\pi/2\). Mithilfe des Einheitskreises lassen sich beide Funktionen auf beliebige reelle Winkel erweitern.
-
-Zu einem Winkel \(\varphi\in\mathbb R\) gehört auf dem Einheitskreis der Punkt
+Die Geometrie im rechtwinkligen Dreieck, beschreibt Sinus und Kosinus nur für Winkel zwischen \(0\) und \(\pi/2\). Mithilfe des Einheitskreises lassen sich Sinus und Kosinus für beliebige Winkel defineren und zwar so: 
+Man betrachtet einen Punkt \(P\), der sich auf dem Einheitskreis bewegt. Seine kartesischen Koordinaten kartesische Koordinaten lauten für jeden Winkel \(\varphi\in \mathbb R\)  
 \[
-P(\varphi)
-=
-\bigl(\cos(\varphi),\sin(\varphi)\bigr).
+	P = \left( x \,|\, y\right) = \left(\cos(\varphi) \, | \,\sin(\varphi)\right).
 \]
-Der Kosinus ist damit die \(x\)-Koordinate und der Sinus die \(y\)-Koordinate des zugehörigen Punktes auf dem Einheitskreis.
 
-\begin{defbox}{Winkelfunktionen für \(\varphi \in \mathbb R\)}{ }
-	\centering
-	\includegraphics[width=0.6\textwidth]{../Mathematik_1/Bilder/trigonometrie_einheitskreis_sinus_kosinus.png}
-\end{defbox}
-Und so werden trigonometrische Funktionen zu periodischen Funktionen:
+\begin{center}
+	\includegraphics[width=0.6\textwidth]{../Mathematik_1/Bilder/trigonometrie_kartesische_koordinaten_einheitskreis.png}
+\end{center}
+
 \begin{defbox}{Periodische Funktion}{ }
-	\centering
-	\includegraphics[width=0.6\textwidth]{../Mathematik_1/Bilder/trigonometrie_einheitskreis_sinusverlauf.png}
+Die trigonometrischen Funktionen entstehen, in dem die Koordinaten eines Punktes auf dem Einheitskreis systematisch verfolgt: 
+\begin{itemize}
+	\item Bewegt sich unser Punkt entgegen des Uhrzeigersinns, ist der Bogen positiv. 
+	\item Bewegt sich unser Punkt in Uhrzeigersinn, ist der Bogen negativ. 
+	\item Da unser Punkt den Einheitskreis beliebig oft durchlaufen kann und es egal ist in welcher Drehrichtung er unterwegs ist, kann sein Bogen beliebige Zahlen \(\varphi \in \mathbb R\) annehmen.
+	\item Da sich die Bewegung des Punktes in der Ebene nach einem Bogen von der Länge \(2\pi\) wiederholt, entsteht eine \(2\pi\)-periodische Funktion.  
+	\item Notiert man die \(y\)-Koordinate des Punktes \(P\) in Abhängigkeit des Bogens \(\varphi\), so erhält man die Sinusfunktion
+		\begin{center}
+	\includegraphics[width=0.6\textwidth]{../Mathematik_1/Bilder/trigonometrische_funktion_definition_sinus.png}
+		\end{center}
+	\item Notiert man die \(x\)-Koordinate des Punktes \(P\) in Abhängigkeit des Bogens \(\varphi\), so erhält man die Kosinusfunktion.
+
+\end{itemize}
 \end{defbox}
+
 
 In der folgenden Box sind Eigenschaften der trigonometrischen Funktionen zusammengefasst:
 
@@ -199,20 +201,6 @@ In der folgenden Box sind Eigenschaften der trigonometrischen Funktionen zusamme
 		\end{tabular}
 	\end{center}
 \end{theorembox}
-
-% Den Sinus und den Kosinus braucht man in den Naturwissenschaften zur Beschreibung von harmonischen Schwingungen und deren Überlagerungen. Eine Schwingung ist eine sich zeitlich wiederholende Veränderung einer Zustandsgröße. 
-% \begin{defbox}{Harmonische Schwingung}{ }
-% 	Eine harmonische Schwingung wird durch 
-% 	$$ s(t) = A\cdot \sin(\omega\cdot t + \varphi_0)\quad \textnormal{bzw.}\quad c(t) = A\cdot \cos(\omega\cdot t+ \varphi_0) $$
-% 	beschrieben, wobei
-% 	\begin{itemize}
-% 		\item \(A\) die Amplitude,
-% 		\item $\varphi_0$ die Nullphase und 
-% 		\item \(\omega\) die Kreisfrequenz der Schwingung ist.
-% 	\end{itemize}
-% 	Das zeitabhängige Argument einer harmonischen Schwingung, $\varphi(t) = \omega\cdot t + \varphi_0$, bezeichnet man als Phase. 
-% 	Die Schwingungsdauer oder Periode $T$ und die Frequenz $f$ betragen $$ T = \frac{2\pi}{\omega}, \quad f= \frac{1}{T} = \frac{\omega}{2\pi}\,. $$
-% \end{defbox}
 
 \subsection{Arkusfunktionen}\label{MA1-trigonometrische-funktionen-arkusfunktionen}
 
@@ -242,27 +230,24 @@ Werte aus \([-1,1]\) an. Die Einschränkung
 \[
 \sin:[-\pi/2,\pi/2]\to[-1,1]
 \]
-ist daher bijektiv und besitzt eine Umkehrfunktion. Die Umkehrfunktion, die den Sinus auf \(I\) umkehrt, nennt sich \textbf{Arkussinus}.  
+ist daher bijektiv und besitzt eine Umkehrfunktion. Die Umkehrfunktion, die den Sinus auf \(I\) umkehrt, ist der Arkussinus.  
 
-	\item Dass die  Arkussinus Funktion  keine  Winkel  über  $90^\circ$ liefert, ist  dann  gefährlich, wenn man mit dem Sinussatz arbeitet: Bei der Anwendung des Sinussatzes kann aus
+	\item Dass die  Arkussinus Funktion  keine  Winkel  über  $\pi/2$ liefert, ist  dann  gefährlich, wenn man mit dem Sinussatz arbeitet: Bei der Anwendung des Sinussatzes kann aus
 \[
-\sin(\beta)=s
+\sin(\varphi)=c
 \]
-nicht unmittelbar auf einen eindeutigen Winkel geschlossen werden. Für
-\(0<s<1\) besitzen im Intervall \((0,\pi)\) im Allgemeinen die beiden Winkel
+nicht unmittelbar auf einen eindeutigen Winkel geschlossen werden. Für \(0<c<1\) besitzen im Intervall \((0,\pi)\) im Allgemeinen die beiden Winkel
 \[
-\beta
-\qquad\text{und}\qquad
-\pi-\beta
+\varphi \qquad\text{und}\qquad \pi-\varphi
 \]
 denselben Sinuswert. Je nach den übrigen gegebenen Größen können daher zwei verschiedene Dreiecke möglich sein.	
-	\item Der Arkustangens liefert also nur Werte von $-90^\circ \widehat= -\pi/2$ bis $90^\circ \widehat =\pi/2$ und keine gesamte Umdrehung von $-180^\circ=-\pi$ bis $180^\circ =\pi$. Das Problem ist, dass der Tangens nicht unterscheiden kann, ob ein Punkt \( (x|y)\) im ersten oder dritten bzw. im zweiten oder vierten Quadranten liegt, denn die Vorzeicheninformation geht bei der Division verloren:
+	\item Der Arkustangens liefert Werte von $-\pi/2$ bis $\pi/2$ und \textbf{nur} Winkel von Punkten im ersten und vierten Quadranten. Das Problem ist, dass der Tangens kann Punkte im ersten und dritten Quadranten und Punkte im zweiten und vierten Quadranten nicht unterscheiden und das liegt daran, dass durch die Operation \(y/x\) die Vorzeicheninformation verloren geht:
 $$\tan(\varphi) = \frac{y_1}{x_1} =\frac{y_2}{x_2} = \tan(\varphi +\pi), \quad \mathrm{mit} \; y_2=-y_1, \quad x_2=-x_1\,.$$ 
 \end{itemize}
 
-Das zuletzt genannte Problem kann behoben werden, wenn man die Vorzeicheninformation der Koordinaten \(x\) und \(y\) weiß und genau das wird in der Praxis auch getan: in fast allen Programmiersprachen gibt es eine Funktion namens $\verb-atan2-$. Diese Funktion liefert Werte aus $(-\pi,\pi]$ zurück, also eine komplette Umdrehung. Die getrennte Übergabe der Koordinaten \(x\) und \(y\) erhält die Vorzeicheninformation: \footnote{Normalerweise ist die Reihenfolge $y$ dann $x$,  entsprechend $"\dfrac{y}{x}"$, aber man muss aufpassen, denn manchmal ist die Reihenfolge auch "$x,y$".}
+Das zuletzt genannte Problem kann behoben werden, wenn man die Vorzeicheninformation der Koordinaten \(x\) und \(y\) weiß und genau das wird in der Praxis auch getan: in fast allen Programmiersprachen gibt es eine Funktion namens $\verb-atan2-$. Diese Funktion liefert Winkel in $(-\pi,\pi]$ zurück, also eine komplette Umdrehung. Die getrennte Übergabe der Koordinaten \(x\) und \(y\) erhält die Vorzeicheninformation: \footnote{Normalerweise ist die Reihenfolge $y$ dann $x$,  entsprechend $"\dfrac{y}{x}"$, aber man muss aufpassen, denn manchmal ist die Reihenfolge auch "$x,y$".}
 
-\begin{exabox}{\(\mathrm{atan2}\)}{ }
+\begin{exabox}{Ausweg \(\mathrm{atan2}\)}{ }
 	\begin{minipage}{0.4\textwidth}
 	\includegraphics[width=\textwidth]{../Mathematik_1/Bilder/trigonometrie_atan2_quadranten_winkel.png}
 \end{minipage}
@@ -284,16 +269,10 @@ Das zuletzt genannte Problem kann behoben werden, wenn man die Vorzeicheninforma
 	\end{minipage}
 \end{exabox}
 
-Der Arkustangens kommt dann zum Einsatz, wenn man von kartesischen Koordinaten in Polarkoordinaten umrechnen möchte. 
-\begin{defbox}{Polarkoordinaten mit Hilfe von \(\mathrm{atan2}\) }{ }
-	Jeder Punkt $(x,y) \in \mathbb R^2$ kann in der Form 
-	$$ 
-	x= r\cdot \cos(\varphi), \quad y=r\cdot \sin(\varphi)
-	$$ 
-	mit $r\in \mathbb R^+_0$ und $\varphi \in (-\pi, \pi]$ dargestellt werden. Es gilt 
+	Die Funktion \(\operatorname{atan2}\) empfängt die kartesischen Koordinaten separat und je nach dem wo der Punkt sich befindet, wird der Winkel definiert:
+\begin{defbox}{Funktion \(\mathrm{atan2}\)}{ }
 	$$
-	r=\sqrt{x^2+y^2}, \quad 
-\varphi=\operatorname{atan2}(y,x):=
+	\operatorname{atan2}: \mathbb R^2\to (-\pi, \pi], (y|x) \mapsto 
 \begin{cases}
 \arctan(y/x), & x>0,\\[1ex]
 \arctan(y/x)+\pi, & x<0,\;y\geq0,\\[1ex]
@@ -302,14 +281,21 @@ Der Arkustangens kommt dann zum Einsatz, wenn man von kartesischen Koordinaten i
 -\pi/2, & x=0,\;y<0.
 \end{cases}
 	$$
-	\noindent{\textbf{Bemerkungen}}
-	\begin{itemize}
-		\item Die Werte $(r,\varphi)$ heißen Polarkoordinaten von $(x,y)$.
-		\item Für den Ursprung \( (0,0)\) ist der Winkel \(\varphi \) nicht definiert.
-		\item Die Funktion \(\operatorname{atan2}\) besitzt damit die folgende Signatur: \[ \operatorname{atan2}: \mathbb R^2 \setminus \{ (0, 0 )\} \to (-\pi, \pi]\].
-	\end{itemize}
 \end{defbox}
 
+Betrachten wir einen Punkt \(P\) in der Ebene mit kartesischen Koordinaten \((x,y)\). Die kartesischen Koordinaten sind nicht die einzige Möglichkeit den Punkt zu beschreiben. Ist $(x,y) \not= (0,0)$\footnote{Der Ursprung \( (0,0)\) selbst ist in der Darstellung problematisch, weil der Winkel \(\varphi \) nicht eindeutig definiert ist.} dann gibt es eindeutige Zahlen \(r>0\) und \(\varphi \in (-\pi, \pi]\) mit  
+	$$ 
+	x= r\cdot \cos(\varphi), \quad y=r\cdot \sin(\varphi).
+	$$ 
+Den Tupel  \( (r, \varphi)\) nennen wir Polarkoordinaten. Der Übergang von kartesischen zu Polarkoordinaten gelingt mit der Funktion \(\operatorname{atan2}\).  
+
+\begin{defbox}{Kartesische Koordinaten und Polarkoordinaten }{ }
+	\begin{center}
+	\includegraphics[width=0.7\textwidth]{../Mathematik_1/Bilder/trigonometrie_polarkoordinaten_kartesische_koordinaten.png}
+	\end{center}
+\end{defbox}
+
+Bei der Lösung einer Gleichung, in der trigonometrische Funktionen auftauchen, beinhaltet die Lösungsmenge unendlich viele Zahlen. Um diese systematisch zu finden, sind Periodizität und Symmetrie auszunutzen. Das folgende Beispiel zeigt, wie das geht. 
 
 \begin{exabox}{Lösen einer trigonometrischen Gleichung}{ }
 
@@ -324,7 +310,7 @@ Aus den bekannten Werten der Sinusfunktion folgt zunächst
 \]
 Damit ist
 \[
-x_1=\frac{\pi}{6}
+	x_1=\arcsin(\frac12) = \frac{\pi}{6}
 \]
 \emph{eine} Lösung der Gleichung.
 
@@ -339,47 +325,24 @@ x_1=\frac{\pi}{6}
 ergibt sich daher als zweite Lösung innerhalb des Intervalls
 \([0,2\pi)\)
 \[
-x_2
-=
-\pi-\frac{\pi}{6}
-=
-\frac{5\pi}{6}.
+x_2 = \pi-\frac{\pi}{6} = \frac{5\pi}{6}.
 \]
 
 Damit besitzt die Gleichung innerhalb einer vollständigen Periode zwei Lösungen, \( x_1 = \frac{\pi}{6}\) und \(x_2 = \frac{5\pi}{6}\).
 
-Da die Sinusfunktion die Periode \(2\pi\) besitzt, wiederholen sich diese
-Lösungen nach jeder vollständigen Umdrehung:
+Da die Sinusfunktion die Periode \(2\pi\) besitzt, wiederholen sich diese Lösungen nach jeder vollständigen Umdrehung:
 \[
-\sin(x+2k\pi)=\sin(x),
-\qquad k\in\mathbb Z.
+\sin(x+2k\pi)=\sin(x), \qquad k\in\mathbb Z.
 \]
 Damit ergeben sich alle reellen Lösungen zu
 \[
-x=\frac{\pi}{6}+2k\pi
-\quad\text{oder}\quad
-x=\frac{5\pi}{6}+2k\pi,
-\qquad k\in\mathbb Z.
+x=\frac{\pi}{6}+2k\pi \quad\text{oder}\quad x=\frac{5\pi}{6}+2k\pi, \qquad k\in\mathbb Z.
 \]
 
 Die Lösungsmenge kann entsprechend geschrieben werden als
 \[
-\mathbb L
-=
-\left\{
-\frac{\pi}{6}+2k\pi:k\in\mathbb Z
-\right\}
-\cup
-\left\{
-\frac{5\pi}{6}+2k\pi:k\in\mathbb Z
-\right\}.
+\mathbb L = \left\{ \frac{\pi}{6}+2k\pi:k\in\mathbb Z \right\} \cup \left\{ \frac{5\pi}{6}+2k\pi:k\in\mathbb Z \right\}.
 \]
 
-Das Beispiel zeigt einen wesentlichen Unterschied zu vielen bisher
-betrachteten Gleichungen: Aufgrund der Periodizität einer trigonometrischen
-Funktion können aus einer Lösung unendlich viele weitere Lösungen entstehen.
-Für die vollständige Lösungsmenge müssen daher sowohl die verschiedenen
-Lösungen innerhalb einer Periode als auch die periodischen Wiederholungen
-berücksichtigt werden.
 
 \end{exabox}

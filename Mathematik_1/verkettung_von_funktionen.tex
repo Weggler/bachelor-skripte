@@ -11,13 +11,12 @@
 \tabitem die Abbildungsvorschrift einer Verkettung bestimmen &\\
 \tabitem Definitionsbereich und Bildmenge einer Verkettung bestimmen &\\
 \tabitem Verschiebung, Skalierung und Spiegelung von Funktionsgraphen als Verkettungen darstellen &\\
-\tabitem Funktionsgraphen durch Kompositionen systematisch verändern &\\
-\tabitem harmonische Schwingungen aus der Sinusfunktion systematisch konstruieren und die Bedeutung ihrer Parameter erklären &\\[.5\normalbaselineskip]
+\tabitem harmonische Schwingungen aus der Sinusfunktion ableiten und die Bedeutung ihrer Parameter erklären &\\[.5\normalbaselineskip]
 \midrule
 \textbf{Voraussetzungen} &\\[.5\normalbaselineskip]
 \tabitem Funktionsbegriff, Definitionsbereich und Bildmenge & \abschnittsverweis{MA1-funktionen}\\
 \tabitem Eigenschaften von Funktionen & \abschnittsverweis{MA1-eigenschaften-von-funktionen}\\
-\tabitem grundlegende Funktionsklassen & \abschnittsverweis{MA1-lineare-funktionen}-\abschnittsverweis{MA1-trigonometrische-funktionen}\\
+\tabitem Standardfunktionen & \abschnittsverweis{MA1-lineare-funktionen}-\abschnittsverweis{MA1-trigonometrische-funktionen}\\
     \bottomrule
   \end{tabularx}
 \end{table}
@@ -29,24 +28,19 @@
 
 \subsection{Was ist eine Verkettung?}
 
-Funktionen können nicht nur miteinander addiert oder multipliziert werden.
-Der Funktionswert einer Funktion kann auch als Eingabe einer weiteren
-Funktion verwendet werden.
+Funktionen können nicht nur miteinander addiert oder multipliziert werden.  Der Funktionswert einer Funktion kann auch als Eingabe einer weiteren Funktion verwendet werden.
 
 Es seien beispielsweise zwei Funktionen \(g\) und \(f\) gegeben. Zunächst
 wird \(g\) auf \(x\) angewendet:
 \[
 x\mapsto g(x).
 \]
-Das Ergebnis \(g(x)\) wird anschließend als Eingabe der Funktion \(f\)
-verwendet:
+Das Ergebnis \(g(x)\) wird anschließend als Eingabe in die Funktion \(f\) hineingegeben:
 \[
-g(x)\mapsto f(g(x)).
+g(x)\mapsto f\left(g(x)\right).
 \]
 
-Diese Hintereinanderausführung heißt \textbf{Verkettung} oder
-\textbf{Komposition} (\emph{composition}) der Funktionen \(f\) und \(g\).
-Sie wird mit
+Diese Hintereinanderausführung heißt Verkettung oder Komposition (\emph{composition}) der Funktionen \(f\) und \(g\). Sie wird mit
 \[
 f\circ g
 \]
@@ -55,16 +49,18 @@ bezeichnet und ist selbst wieder eine Funktion:
 (f\circ g)(x)=f(g(x)).
 \]
 
-Die Schreibweise \(f\circ g\) wird dabei von rechts nach links gelesen:
-Zuerst wird \(g\), anschließend \(f\) angewendet. Daher wird
-\(f\circ g\) auch als „\(f\) nach \(g\)“ bezeichnet.
+Die Schreibweise \(f\circ g\) wird dabei von rechts nach links gelesen: Zuerst wird \(g\), anschließend \(f\) angewendet. Daher wird \(f\circ g\) neben „\(f\) Kringel \(g\)“ auch mit „\(f\) nach \(g\)“ übersetzt.
 
 \begin{exabox}{Verkettung als Maschine}{ }
 	\centering
 	\includegraphics[width=0.7\textwidth]{../Mathematik_1/Bilder/funktionen_verkettung_maschinenmodell.png}
 \end{exabox}
 
-Die Reihenfolge ist wichtig: Verkettung ist im Allgemeinen \emph{nicht} kommutativ.
+Die Reihenfolge ist wichtig, denn die Verkettung ist im Allgemeinen \emph{nicht} kommutativ
+\[
+f\circ g\neq g\circ f.
+\]
+Die folgenden Beispiele machen das deutlich.
 
 \begin{exabox}{Reihenfolge ist entscheidend}{ }
 
@@ -91,13 +87,6 @@ e^{\sin(x)},
 \qquad
 g\circ f:\mathbb R\to[e^{-1},e].
 \]
-
-Damit gilt im Allgemeinen
-\[
-f\circ g\neq g\circ f.
-\]
-Die Verkettung von Funktionen ist also im Allgemeinen nicht kommutativ.
-
 \end{exabox}
 
 Die unterschiedliche Reihenfolge verändert damit nicht nur die Abbildungsvorschrift, sondern auch das Verhalten und die Bildmenge der entstehenden Funktion.
@@ -207,39 +196,36 @@ innerste Rechenoperation zur zuerst ausgeführten Funktion \(h\).
 \begin{itemize}
 	\item Das Erkennen solcher Verkettungen wird später bei der Differentialrechnung erneut wichtig. Die Kettenregel beschreibt, wie die Ableitung einer verketteten Funktion aus den Ableitungen ihrer Teilfunktionen bestimmt werden
 kann.
-\item Wird eine Funktion mehrfach mit sich selbst verkettet, spricht man von einer \textbf{Iteration}. 
-Für die dreifache Iteration findet sich daher auch die Schreibweise
+\item Wird eine Funktion mehrfach mit sich selbst verkettet, spricht man von einer Iteration (\emph{iteration}). Für die dreifache Iteration findet sich daher auch die Schreibweise
 \[
 f^3:=f\circ f\circ f.
 \]
-Diese Notation ist allerdings kontextabhängig und darf nicht mit der dritten Potenz des Funktionswertes, also der Zahl \( (f(x))^3 \) verwechselt werden.	
+Diese Notation darf nicht mit der dritten Potenz eines Funktionswertes, also der Zahl \( (f(x))^3 \) verwechselt werden.	
 \item Die Schreibweise \(f^{-1}\) bezeichnet die Umkehrfunktion von \(f\), sofern diese existiert.
 \end{itemize}
 
 \subsection{Systematische Veränderung von Funktionsgraphen}
 
-Viele typische Veränderungen von Funktionsgraphen lassen sich als
-Verkettungen mit linearen Funktionen verstehen. Dabei ist entscheidend, an
-welcher Stelle der Verkettung die lineare Funktion steht.
+Viele typische Veränderungen von Funktionsgraphen lassen sich als \textbf{Verkettungen mit linearen Funktionen} verstehen. Dabei ist entscheidend, an welcher Stelle der Verkettung die lineare Funktion steht.
 
 Wird eine Funktion
 \[
-g(y)=my+b
+g(y)=m\cdot y+b
 \]
 \textbf{nach} \(f\) angewendet, so gilt
 \[
-(g\circ f)(x)=m\,f(x)+b.
+(g\circ f)(x)=m\cdot f(x)+b.
 \]
 Die Veränderung betrifft unmittelbar die Funktionswerte und wirkt daher in
 \textbf{vertikaler Richtung}.
 
 Wird dagegen eine lineare Funktion
 \[
-g(x)=k(x+a)
+g(x)=k\cdot (x+a)
 \]
 \textbf{vor} \(f\) angewendet, so gilt
 \[
-(f\circ g)(x)=f\!\bigl(k(x+a)\bigr).
+(f\circ g)(x)=f\!\bigl(k\cdot (x+a)\bigr).
 \]
 In diesem Fall wird das Argument von \(f\) verändert. Die Veränderung wirkt
 daher in \textbf{horizontaler Richtung}.
@@ -309,7 +295,7 @@ entsteht die konstante Nullfunktion.
 
             \item Streckung in \(y\)-Richtung:
             \[
-            \textcolor{darkgreen}{f_1:x\mapsto3\sin(x)}
+            \textcolor{darkgreen}{f_1:x\mapsto3\cdot \sin(x)}
             =
             3\cdot\textcolor{blue}{f}(x)
             \]
@@ -317,7 +303,7 @@ entsteht die konstante Nullfunktion.
             \item Stauchung in \(y\)-Richtung und Spiegelung an der
             \(x\)-Achse:
             \[
-            \textcolor{red}{f_2:x\mapsto-\frac12\sin(x)}
+            \textcolor{red}{f_2:x\mapsto-\frac12\cdot \sin(x)}
             =
             -\frac12\cdot\textcolor{blue}{f}(x)
             \]
@@ -327,11 +313,11 @@ entsteht die konstante Nullfunktion.
 
 Beide vertikalen Veränderungen lassen sich miteinander kombinieren. Für
 \[
-g(y)=my+b
+g(y)=m\cdot y+b
 \]
 gilt
 \[
-(g\circ f)(x)=m\,f(x)+b.
+(g\circ f)(x)=m\cdot f(x)+b.
 \]
 Dabei werden die Funktionswerte zunächst mit \(m\) skaliert und anschließend
 um \(b\) verschoben.
@@ -398,12 +384,12 @@ Damit gilt:
 Auch eine Multiplikation innerhalb des Arguments wirkt horizontal.
 Bei
 \[
-x\mapsto f(kx)
+x\mapsto f(k\cdot x)
 \]
 muss für einen ursprünglich an der Stelle \(x_0\) angenommenen Funktionswert
 nun
 \[
-kx=x_0
+k\cdot x=x_0
 \]
 gelten. Daraus folgt
 \[
@@ -433,7 +419,7 @@ Die \(x\)-Koordinaten werden also mit dem Faktor \(1/k\) skaliert. Daher gilt:
             f_1:x\mapsto
             \left(\frac12x\right)^3}
             =
-            \textcolor{darkgreen}{f}\left(\frac12x\right)
+            \textcolor{darkgreen}{f}\left(\frac12\cdot x\right)
             \]
 
             \item Streckung in \(x\)-Richtung und Spiegelung an der
@@ -441,46 +427,40 @@ Die \(x\)-Koordinaten werden also mit dem Faktor \(1/k\) skaliert. Daher gilt:
             \[
             \textcolor{red}{
             f_2:x\mapsto
-            \left(-\frac12x\right)^3}
+            \left(-\frac12\cdot x\right)^3}
             =
-            \textcolor{darkgreen}{f}\left(-\frac12x\right)
+            \textcolor{darkgreen}{f}\left(-\frac12\cdot x\right)
             \]
 
             \item Stauchung in \(x\)-Richtung und Spiegelung an der
             \(y\)-Achse:
             \[
             \textcolor{brown}{
-            f_3:x\mapsto(-2x)^3}
+            f_3:x\mapsto(-2\cdot x)^3}
             =
-            \textcolor{darkgreen}{f}(-2x)
+            \textcolor{darkgreen}{f}(-2\cdot x)
             \]
         \end{itemize}
     \end{minipage}
 \end{exabox}
 
-Horizontale Veränderungen wirken damit in gewisser Weise umgekehrt zu
-vertikalen Veränderungen: Ein Faktor mit Betrag größer als \(1\) führt
-horizontal zu einer Stauchung, ein Faktor mit Betrag kleiner als \(1\) zu
-einer Streckung. Auch bei Verschiebungen erscheint das Vorzeichen innerhalb
-des Funktionsarguments entgegengesetzt zur geometrischen
-Verschiebungsrichtung.
+Horizontale Veränderungen wirken damit in gewisser Weise umgekehrt zu vertikalen Veränderungen: Ein Faktor mit Betrag größer als \(1\) führt horizontal zu einer Stauchung, ein Faktor mit Betrag kleiner als \(1\) zu einer Streckung. Auch bei Verschiebungen erscheint das Vorzeichen innerhalb des Funktionsarguments entgegengesetzt zur geometrischen Verschiebungsrichtung.
 
 Beide horizontalen Veränderungen lassen sich wiederum kombinieren. Für
 \[
-g(x)=k(x+a),
+g(x)=k\cdot (x+a),
 \qquad k\neq0,
 \]
 gilt
 \[
-(f\circ g)(x)=f\!\bigl(k(x+a)\bigr).
+(f\circ g)(x)=f\!\bigl(k\cdot (x+a)\bigr).
 \]
 
 \subsubsection*{Transformationsbaukasten}
 
-Vertikale und horizontale Veränderungen können gleichzeitig auftreten.
-Ausgehend von einer Funktion \(f\) lassen sie sich in der Form
+Vertikale und horizontale Veränderungen können gleichzeitig auftreten.  Ausgehend von einer Funktion \(f\) lassen sie sich in der Form
 \[
-F(x)=m\cdot f\!\bigl(k(x+a)\bigr)+b
+F(x)=m\cdot f\!\bigl(k\cdot (x+a)\bigr)+b
 \]
 zusammenfassen.
 
@@ -488,9 +468,7 @@ zusammenfassen.
 
 Für
 \[
-F(x)=m\cdot f\!\bigl(k(x+a)\bigr)+b,
-\qquad
-m,a,b,k\in\mathbb R,\quad k\neq0,
+F(x)=m\cdot f\!\bigl(k\cdot (x+a)\bigr)+b, \qquad m,a,b,k\in\mathbb R,\quad k\neq0,
 \]
 haben die Parameter folgende geometrische Bedeutung:
 
@@ -525,17 +503,15 @@ haben die Parameter folgende geometrische Bedeutung:
 
 Die äußere Veränderung
 \[
-y\mapsto my+b
+y\mapsto m\cdot y+b
 \]
-wirkt auf die Funktionswerte und damit in vertikaler Richtung. Die innere
-Veränderung
+wirkt auf die Funktionswerte und damit in vertikaler Richtung. Die innere Veränderung
 \[
-x\mapsto k(x+a)
+x\mapsto k\cdot (x+a)
 \]
 wirkt auf das Argument der Funktion und damit in horizontaler Richtung.
 
 \end{theorembox}
-
 
 \subsection{Harmonische Schwingungen als Verknüpfungen}
 
@@ -559,9 +535,9 @@ Die Verkettung dieser drei Funktionen führt auf eine \emph{harmonische Schwingun
 Harmonische Schwingungen treten häufig auf und die Parameter besitzten eine klare Bedeutung:
 
 \begin{itemize}
-  \item \(A\not=0\) ist die \textbf{Amplitude}. Für \(A<0\) kommt eine Spiegelung an der horizontalen Mittellinie hinzu.
-  \item \(\omega>0\) ist die \textbf{Kreisfrequenz}. Sie bestimmt die \textbf{Periodendauer} \( T=\frac{2\pi}{|\omega|}\).
-  \item \(\varphi_0\) ist die \textbf{Nullsphase}. Da \(\omega\neq0\) kann \( \omega t+\varphi_0 = \omega\left(t+\frac{\varphi_0}{\omega}\right) \) geschrieben werden. Dies entspricht einer horizontalen Verschiebung um \( -\frac{\varphi_0}{\omega}\).
+  \item \(A\not=0\) ist die Amplitude. Für \(A<0\) kommt eine Spiegelung an der horizontalen Mittellinie hinzu.
+  \item \(\omega>0\) ist die Kreisfrequenz. Sie bestimmt die Periodendauer \( T=\frac{2\pi}{|\omega|}\).
+  \item \(\varphi_0\) ist die Nullsphase. Da \(\omega\neq0\) kann \( \omega t+\varphi_0 = \omega\cdot \left(t+\dfrac{\varphi_0}{\omega}\right) \) geschrieben werden. Dies entspricht einer horizontalen Verschiebung um \( -\dfrac{\varphi_0}{\omega}\).
   \item \(d\) verschiebt die Schwingung vertikal. Die Gerade \(y=d\) bildet die Mittellinie der Schwingung.
 \end{itemize}
 
@@ -569,109 +545,32 @@ Harmonische Schwingungen treten häufig auf und die Parameter besitzten eine klar
 
 Betrachtet wird die harmonische Schwingung
 \[
-s(t)
-=
-2\sin\left(3t-\frac{\pi}{2}\right)+1.
+s(t) = 2\cdot \sin\left(3\cdot t-\frac{\pi}{2}\right)+1.
 \]
 
-Um die geometrische Bedeutung der einzelnen Parameter zu erkennen, wird die
-Funktion mit der allgemeinen Form
+Um die geometrische Bedeutung der einzelnen Parameter zu erkennen, wird die Funktion mit der allgemeinen Form
 \[
-s(t)
-=
-A\sin(\omega t+\varphi_0)+d
+s(t) = A\cdot \sin(\omega\cdot t+\varphi_0)+d
 \]
-verglichen.
+verglichen. Unmittelbar lässt sich die Amplitude \(A=2\), die Kreisfrequenz \(\omega=3\) und die Symmetrieachse \(d=1\) ablesen. Um die horizontale Verschiebung von \(s\) gegenüber der Sinusfunktion zu bestimmen, formen wir das Argument um
+\[ 3\cdot t - \frac{\pi}{2} = 3\cdot \left( t - \frac{\pi}{6}\right)\]
+und damit ist \(s\) \(\pi/6\) nach rechts verschoben. 
 
-Für die Amplitude gilt
-\[
-A=2.
-\]
-Die Schwingung besitzt daher die \textbf{Amplitude}
-\[
-|A|=2.
-\]
-Ausgehend von der Mittellinie liegen die größten und kleinsten Funktionswerte
-somit jeweils \(2\) Einheiten entfernt.
-
-Die Kreisfrequenz beträgt
-\[
-\omega=3.
-\]
-Damit ergibt sich die Periodendauer zu
-\[
-T
-=
-\frac{2\pi}{\omega}
-=
-\frac{2\pi}{3}.
-\]
-Nach einer Zeitspanne von \(2\pi/3\) wiederholt sich die Schwingung.
-
-Für die horizontale Verschiebung wird das Argument der Sinusfunktion
-umgeformt:
-\[
-3t-\frac{\pi}{2}
-=
-3\left(t-\frac{\pi}{6}\right).
-\]
-Die Funktion kann daher auch in der Form
-\[
-s(t)
-=
-2\sin\left(
-3\left(t-\frac{\pi}{6}\right)
-\right)+1
-\]
-geschrieben werden. Der Graph der Sinusfunktion ist somit um
-\[
-\frac{\pi}{6}
-\]
-nach rechts verschoben.
-
-Schließlich gilt
-\[
-d=1.
-\]
-Die gesamte Schwingung ist daher um eine Einheit nach oben verschoben. Ihre
-Mittellinie ist
-\[
-y=1.
-\]
-
-Damit lassen sich die charakteristischen Eigenschaften der Schwingung
-zusammenfassen:
+Die charakteristischen Eigenschaften der Schwingung sind:
 \[
 \begin{aligned}
 \text{Amplitude:}\qquad &2,\\
 \text{Periodendauer:}\qquad &\frac{2\pi}{3},\\
-\text{horizontale Verschiebung:}\qquad &\frac{\pi}{6}\text{ nach rechts},\\
-\text{Mittellinie:}\qquad &y=1.
+\text{Symmetrieachse:}\qquad &d=1,\\
+\text{Horizontale Verschiebung:}\qquad &\frac{\pi}{6}\text{ nach rechts}.
 \end{aligned}
 \]
 
-Aus der Mittellinie \(y=1\) und der Amplitude \(2\) folgen außerdem unmittelbar
-der maximale und der minimale Funktionswert:
-\[
-s_{\max}=1+2=3,
-\qquad
-s_{\min}=1-2=-1.
-\]
-
-Das Beispiel zeigt, wie die Parameter einer harmonischen Schwingung
-systematisch aus ihrer Funktionsgleichung gelesen und als Veränderungen der
-Grundfunktion \(t\mapsto \sin(t)\) interpretiert werden können.
+Aus der Symmetrieachse \(y=1\) und der Amplitude \(2\) folgen außerdem unmittelbar der maximale und der minimale Funktionswert zu \(s_{\max}=1+2=3, \qquad s_{\min}=1-2=-1\).
 
 \end{exabox}
 
-\noindent \textbf{Merke:} 
-Das Beispiel der harmonischen Schwingung zeigt, wie aus einer einfachen
-Grundfunktion durch Verkettungen eine andere Funktion entsteht.
+Das Beispiel der harmonischen Schwingung zeigt, wie aus einer einfachen Grundfunktion durch Verkettungen eine andere Funktion entsteht.
 
-Die Verkettung von Funktionen ist damit nicht nur eine formale Operation.
-Sie ermöglicht, komplexere Funktionen aus einfachen Grundfunktionen
-systematisch aufzubauen und die Wirkung einzelner Parameter auf den
-Funktionsgraphen zu verstehen. Diese Sichtweise wird später insbesondere bei
-der Differentialrechnung wieder wichtig, wenn verkettete Funktionen mithilfe
-der Kettenregel abgeleitet werden.
+Die Verkettung von Funktionen ist damit nicht nur eine formale Operation.  Sie ermöglicht, komplexere Funktionen aus einfachen Grundfunktionen systematisch aufzubauen und die Wirkung einzelner Parameter auf den Funktionsgraphen zu verstehen. Diese Sichtweise wird später insbesondere bei der Differentialrechnung wieder wichtig, wenn verkettete Funktionen mithilfe der Kettenregel abgeleitet werden.
 
