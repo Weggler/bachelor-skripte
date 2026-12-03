@@ -16,7 +16,7 @@
 
 
 \vspace{0.3cm}
-\noindent\textbf{Lösung:}\newline
+\noindent{}\textbf{Lösung:}\newline
 	\begin{itemize}
 		\item[(a)] Die Aussage definert die Unstetigkeit der Funktion $f$ an der Stelle $x_0$. Es ist die Negation der Stetigkeits-Definition und lautet: Es existiert ein $\epsilon > 0$, so dass es für alle $\delta > 0$ ein $x\in D$ mit $|x-x_0| < \delta $ und $|f(x) - f(x_0)| \geq \varepsilon$ gibt. 
 		\item[(b)] Es kann keine Stelle geben, an der die Bedingung erfüllt ist, weil $f: \mathbb R \to \mathbb R, x\mapsto \frac13 x$ stetig ist: 
@@ -33,7 +33,7 @@
 	Untersuchen Sie die Funktion $f$ mit \[f: x \mapsto \begin{cases} 1, &\quad x \in \mathbb Q\,, \\ 0, &\quad x \in \mathbb R\setminus \mathbb Q\,,\end{cases}\] auf Stetigkeit an einer beliebigen Stelle $x_0$.
 
 \vspace{0.3cm}
-\noindent\textbf{Lösung:}\newline
+\noindent{}\textbf{Lösung:}\newline
 $f$ ist in jeder Stelle unstetig und das zeigen wir mit dem Folgenkriterium. Wäre $f$ stetig, dann müßte $f(x_n)$ für jede Folge $(x_n)$, die gegen $x_0$ konvergiert, einen eindeutigen Grenzwert haben. Wir wählen beispielsweise die Stelle $x_0 = 2$ und betrachten eine Folge mit echt irrationalen Werten und eine mit rationalen Werten, dann nimmt $f$ zwei unterschiedliche Grenzwerte an:  
 \begin{eqnarray*}
 	\begin{cases}
@@ -55,7 +55,7 @@ $f$ kann also nicht stetig sein. Anders gesagt: in jeder noch so kleinen Umgebun
   \end{eqnarray*}
 
 \vspace{0.3cm}
-\noindent\textbf{Lösung:}\newline
+\noindent{}\textbf{Lösung:}\newline
   \begin{eqnarray*}
 	  \lim\limits_{x\downarrow 1} f(x) &=& 1 = f(1) = \frac{1}{|1|} \\
 	  \lim\limits_{x\downarrow 0} f(x) &=& \lim\limits_{x\downarrow 0} \frac{1}{|x|} = \infty \not= f(0) = 0 
@@ -83,7 +83,7 @@ $f$ kann also nicht stetig sein. Anders gesagt: in jeder noch so kleinen Umgebun
   \end{enumerate}
 
 \vspace{0.3cm}
-\noindent\textbf{Lösung:}\newline
+\noindent{}\textbf{Lösung:}\newline
 \begin{itemize}
 	\item[(a)] Für $t=1$ ist $f$ stetig auf $\mathbb R$. Das folgt aus 
   \begin{eqnarray*}
@@ -100,7 +100,7 @@ $f$ kann also nicht stetig sein. Anders gesagt: in jeder noch so kleinen Umgebun
 	\[ f: x\mapsto \begin{cases} \frac12 x, &\quad x\geq 1 \\2\cdot \exp(a\cdot x), &\quad x< 1 \,. \end{cases} \]
 
 \vspace{0.3cm}
-\noindent\textbf{Lösung:} $a= -\ln(4)\,.$
+\noindent{}\textbf{Lösung:} $a= -\ln(4)\,.$
 
 \end{exercisebox}
 
@@ -111,7 +111,7 @@ $f$ kann also nicht stetig sein. Anders gesagt: in jeder noch so kleinen Umgebun
 
 
 \vspace{0.3cm}
-\noindent\textbf{Lösung:}\newline
+\noindent{}\textbf{Lösung:}\newline
 Um die Funnktion auf eine auf ganz $\mathbb R$ stetige Funktion zu erweitern, muss für das Intervall $(1,2]$ eine Funktion $g$ gefunden werden mit 
 \[ \lim\limits_{x\downarrow 1} g(x) = f(1), \quad \lim\limits_{x\uparrow 2} g(x) = \lim\limits_{x\downarrow 2} f(x) \,.\] 
 Als Ansatz wird $g$ als lineare Funktion gewählt, die stetig ist. Da auch $f$ auf den jeweiligen Intervallen stetig ist, muss gelten \[ g(1) = 2, \quad g(2) = 4\,. \] Die lineare Funktion $ g: x\mapsto 2\cdot (x-1) + 2 = 2x $ erfüllt diese Bedingungen. Eine stetige Fortsetzung von $f$ auf ganz $\mathbb R$ ist damit  \[ \tilde f(x) = \begin{cases} x+1, &\quad x\leq 1 \\ 2x, &\quad 1< x \leq 2\\ x^2, &\quad x> 2 \,. \end{cases}\]

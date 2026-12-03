@@ -42,7 +42,7 @@ definieren und damit
 		\[ f,g\in\mathbb V\setminus\{0\}\,,\quad   \cos(\alpha) : = \dfrac{ \langle f, g\rangle }{\|f\| \|g\|} \,.\]
 \end{itemize}
 
-Das klingt ohne konkrete Anwendung natürlich ziemlich abstrakt, aber wird so nicht bleiben. Anhand eines konkreten Beispiels wird im nächsten Abschnitt gezeigt, dass man mit der Vektorraumstruktur und einem Skalarprodukt eine Aufgabenstellung lösen kann, die in der Praxis von größter Relevanz ist, nämlich die Bestimmung einer Bestapproximation eines Vektors in einem Untervektorraum. Bevor wir uns dieser Aufgabe widmen, nennen wir die Vektor- und Untervektorräume, die wir schon kennen, beim Namen.
+Das klingt ohne konkrete Anwendung natürlich ziemlich abstrakt, aber wird so nicht bleiben. Anhand eines konkreten Beispiels wird im nächsten Abschnitt gezeigt, dass man mit der Vektorraumstruktur und einem Skalarprodukt eine Aufgabenstellung lösen kann, die in der Praxis von größter Relevanz ist, nämlich die Bestimmung einer Bestapproximation (\emph{best approximation}) eines Vektors in einem Untervektorraum. Bevor wir uns dieser Aufgabe widmen, nennen wir die Vektor- und Untervektorräume, die wir schon kennen, beim Namen.
 
 \underline{Integrierbare Funktionen}\randverweis{MA2-integration} kann man addieren und mit Skalaren multiplizieren und erhält wieder eine integrierbare Funktion. Die integrierbaren Funktionen bilden also einen \underline{Vektorraum}\randverweis{MA1-vektorraum}.
 
@@ -139,7 +139,7 @@ Die Zerlegung eines Vektors in einer Orthonormalbasis ist immer sehr einfach, we
 
 
 \vspace{0.2cm}
-\noindent\textbf{Beobachtungen:}
+\noindent{}Beobachtungen:
 
 \begin{itemize}
 	\item In der Zerlegung \( (*)\) minimiert jeder Summand den Abstand zwischen \(\boldsymbol v\) und allen zu ihm parallelen Vektoren. Dasselbe gilt für jede Teilsumme in der Zerlegung. Der Anteil \(v_1\hat{\boldsymbol e}_1 + v_2\hat{\boldsymbol e}_2\) ist derjenige in \(\mathrm{LH}\{\hat{\boldsymbol e}_1, \hat{\boldsymbol e}_2\}\), der den kürzesten Euklidischen Abstand zu \(\boldsymbol v\) besitzt.\footnote{Warum? Naja, weil der Abstandsvektor, also die Differenz \[ \left( v_1\hat{\boldsymbol e}_1 + v_2\hat{\boldsymbol e}_2\right) - \boldsymbol v = v_3\hat{\boldsymbol e}_3  \in \mathrm{LH}\{\hat{\boldsymbol e}_3\}\,, \] senkrecht auf dem Untervektorraum \(\mathrm{LH}\{\hat{\boldsymbol e}_1, \hat{\boldsymbol e}_2\}\) steht!}
@@ -228,7 +228,9 @@ Die Bestapproximation entwickeln wir nun straight-forward gemäß der vorigen Defi
 \end{enumerate}
 \end{exabox}
 
-\noindent \textbf{Bemerkungen: }
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 	\item Der Funktionsgraph von \(v\) wird vom Graphen von \(v_0\) in keinem einzigen Punkt tangiert. Die Steigung stimmt in keinem einzigen Punkt überein.
 	\item Die Bestapproximation besitzt minimialen Abstand zwischen \(v\) und \(\mathbb U\), wobei das Abstandsmaß eine Fläche ist. Es gilt
@@ -261,7 +263,9 @@ Die Bestapproximation hängt davon ab, wie diese zwei Striche definiert sind und 
 	\item[(d)] Oder vielleicht die Fläche des Abstandsquadrats $|v-v_0|^2$?  Also \[ || v - u|| = \int\limits_{-1}^1 |v(x) - u(x)|^2\,\mathrm{d}x\,.\]
 	\end{itemize}
 
-	\noindent \textbf{Bemerkungen:}
+	\vspace{0.2cm}
+
+	\textbf{Bemerkungen:}
 	\begin{itemize}
 		\item All die genannten Maßbegriffe sind gültig und können für einen speziellen Anwendungsfall sinnvoll sein.
 		\item Eine Lösung der Minimierungsaufgabe für (a) könnte eine lineare Näherung sein: vorausgesetzt \(v\) ist auf \( (-1,1)\) \underline{differenzierbar}\randverweis{MA1-stetigkeit-und-differenzierbarkeit}, dann läßt sich \(v\) auf dem Intervall \([-1,1]\) linearisieren, etwa so

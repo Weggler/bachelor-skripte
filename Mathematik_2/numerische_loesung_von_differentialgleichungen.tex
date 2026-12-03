@@ -31,7 +31,7 @@
 Die Differentialgleichungen der meisten interessanten Modelle können nicht mit Bleistift und Papier gelöst werden (etwa mittels Variation der Konstanten oder mittels Trennung der Variablen). Die Lösungs\-funktionen von Differentialgleichungen lassen sich typischerweise nicht einmal mit Standardfunktionen wie $\sin$ und $\exp$ hinschreiben. Also versucht man, die Lösungs\-funktionen numerisch zu bestimmen, also Wertetabellen aufzustellen. Das geht immer nur mehr oder weniger genau!
 % Demo für eine Physik-Simulation mit Maxon Cinema 4D.
 
-Die Differentialgleichung wird in einen numerischen Löser (\emph{numerical integrator}) hineingegeben, der dann eine Wertetabelle bestimmt. Typischerweise erwarten numerische Löser Anfangswertprobleme in der Form
+Die Differentialgleichung wird in einen numerischen Löser hineingegeben, der dann eine Wertetabelle bestimmt. Typischerweise erwarten numerische Löser Anfangswertprobleme in der Form
 \[ \begin{cases}
 		y(x_0) = y_0\,,\quad & x=x_0\,,\\
 		y'(x) =  f(y(x),x)\,, \quad & x>x_0\,.
@@ -153,9 +153,11 @@ Neben  der  Genauigkeit  von $y(x)$ zu  einem  vorgegeben $x$ kann  man  auch  d
 \]
 Anders als beim expliziten Verfahren, ist ein Gleichungssystem zu lösen\randverweis{MA1-determinante-und-inverse} - das ist der Preis den man für numerische Stabilität zu zahlen hat.\marginpar{\small Aufgabe}
 
-	\noindent Bemerkungen:
+	\vspace{0.2cm}
+
+	\textbf{Bemerkungen:}
 	\begin{itemize}
-		\item Implizite Löser sind hilfreich beim Umgang mit steifen (\emph{stiff}) Systemen. So heißen Systeme von Differentialgleichungen, in denen sehr verschieden schnelle Abklingverhalten gemischt werden. Die Anteile mit dem schnellen Abklingverhalten erzwingen gegebenenfalls eine entsprechend kleine Schrittweite.
+		\item Implizite Löser sind hilfreich beim Umgang mit steifen Systemen. So heißen Systeme von Differentialgleichungen, in denen sehr verschieden schnelle Abklingverhalten gemischt werden. Die Anteile mit dem schnellen Abklingverhalten erzwingen gegebenenfalls eine entsprechend kleine Schrittweite.
 	\end{itemize}
 
 \subsection{Symplektische Verfahren für Differentialgleichungen zweiter Ordnung}

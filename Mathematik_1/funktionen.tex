@@ -28,7 +28,7 @@
 
 \subsection{Was ist eine Funktion?}
 
-Eine Abbildung (\emph{mapping}) namens $f$ ordnet jedem Element $x$ eines Definitionsbereichs $D$ (\emph{domain}) genau ein Element $y$ einer Zielmenge  $Z$ (\emph{codomain}) zu. In mathematischer Kurzschreibweise sieht das so aus:
+Eine Abbildung (\emph{mapping}) namens $f$ ordnet jedem Element $x$ eines Definitionsbereichs (\emph{domain}) $D$ genau ein Element $y$ einer Zielmenge (\emph{codomain}) $Z$ zu. In mathematischer Kurzschreibweise sieht das so aus:
 	\[ f: D \to Z, x\mapsto y\,.\]
 	Dieser Ausdruck sagt aber noch nichts darüber, wie die Abbildung im Detail funktioniert. Was fehlt ist die Zuordnungsvorschrift oder Abbildungsvorschrift. Anstatt eine "\,Gleichung $y=f(x)$"\, wie in der Schule anzugeben, führen wir einen Abbildungspfeil ein: 
 	\[  x\mapsto f(x)\,.\]
@@ -36,7 +36,9 @@ Eine Abbildung (\emph{mapping}) namens $f$ ordnet jedem Element $x$ eines Defini
 \begin{defbox}{Abbildung von \(D\) nach \(Z\) mit Abbildungsvorschrift}{ }
 	$ f: D\to Z, x\mapsto f(x)\,.$
 \end{defbox}
-\noindent{\textbf{ Bemerkungen:}}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 	\item Statt $f(x)$ wird typischerweise eine Formel angegeben, beispielsweise $ x\mapsto \sin(x)$ oder \( x\mapsto 10\cdot x^3-2\cdot\sqrt{x}\).
 	\item Wenn der Definitionsbereich und die Zielmenge fixierte Mengen von Zahlen, von geometrischen Objekten oder von Funktionen (!) \dots  sind, nennt man eine Abbildung meist eine Funktion (\emph{function}). Mathematisch sind Abbildungen und Funktionen dasselbe. 
@@ -126,7 +128,7 @@ Hinter den meisten üblichen Operationen mit Zahlen stecken Funktionen -- auch we
   \item Binomialkoeffizient: $ \displaystyle{{\cdot}\choose{\cdot}}:\, \big\{ (n,k)\in\mathbb N_0^2: k\leq n\big\} \to \mathbb N_0,\; (n,k) \mapsto \displaystyle{ \frac{n!}{k!\cdot (n-k)!} }\,.$ 
 \end{itemize}
 
-Die Menge der tatsächlich angenommenen Funktionswerte heißt Bildbereich oder Wertemenge\marginpar{\small{Aufgabe}} (\emph{image}) und wird mit \(W\) bezeichnet. Die unterschiedlichen Rollen von Definitionsbereich $D$, Zielmenge $Z$ und Bildbereich $W$ einer Funktion $f$ sind in der folgenden Skizze dargestellt. Wichtig ist zu wissen, dass die Zielmenge eine unspezifische Obermenge der Bildmenge ist:
+Die Menge der tatsächlich angenommenen Funktionswerte heißt Bildbereich oder Wertemenge (\emph{image})\marginpar{\small{Aufgabe}} und wird mit \(W\) bezeichnet. Die unterschiedlichen Rollen von Definitionsbereich $D$, Zielmenge $Z$ und Bildbereich $W$ einer Funktion $f$ sind in der folgenden Skizze dargestellt. Wichtig ist zu wissen, dass die Zielmenge eine unspezifische Obermenge der Bildmenge ist:
 
 \begin{center}
 \includegraphics[width=0.8\textwidth]{../Mathematik_1/Bilder/funktionen_definitionsbereich_zielmenge_bildmenge.png}
@@ -146,7 +148,9 @@ Die Menge $S$, die in einem der folgenden Beispiele auftaucht, bezeichne die Men
 \item $f_4: \mathbb R \to \mathbb R^2,\; t\mapsto \left(e^t \cdot \cos(2 \pi\cdot t), e^t \cdot \sin(2 \pi\cdot t)\right)$ Die Bildmenge bildet geometrisch eine logarithmische Spirale.  \end{itemize}
 \end{exabox}
 
-\noindent{\textbf{ Bemerkungen:}}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 	\item Der Name der Funktion ist $f$. Der Ausdruck $f(x)$ bezeichnet den Funktionswert von \(f\) an der Stelle \(x\) und ist ein Element der Zielmenge $Z$. 
 	\item Fiese (pathologische) Funktionen bilden keine anschaulichen Graphen. Die Dirichlet Funktion ist eine von ihnen: 
@@ -164,7 +168,7 @@ Die Menge $S$, die in einem der folgenden Beispiele auftaucht, bezeichne die Men
 
 \subsection{Funktionsgraphen und Relationen}
 
-Für eine Funktion $ f:D\to Z $ liefert jede einzelne Zuordnung \(x\mapsto f(x)\) genau ein geornetes Paar (einen Tupel) $ (x,f(x))\in D\times Z $.  Der Graph einer Funktion (\emph{graph}) ist die Menge all dieser Paare:
+Für eine Funktion $ f:D\to Z $ liefert jede einzelne Zuordnung \(x\mapsto f(x)\) genau ein geornetes Paar (einen Tupel) $ (x,f(x))\in D\times Z $.  Der Graph einer Funktion ist die Menge all dieser Paare:
 
 $$
 G_f = \{(x,f(x)):x\in D\} \subseteq D\times Z.
@@ -232,7 +236,7 @@ Das zweite Beispiel deutet auf die Bedeutung von Relationen in der Informatik hi
 Es gibt mehrere übliche Vorstellungen von Relationen. Hier sind drei davon. 
 
 \begin{enumerate}
-  \item {\textbf{Tabelle:}} Fast alle aktuell üblichen  Datenbanksysteme verwalten Tabellen. Mathematische Relationen sind nichts anderes als Tabellen mit  ein  paar  Besonderheiten.  Deshalb  heißen  diese  Datenbanksysteme auch relational.
+  \item {Tabelle:} Fast alle aktuell üblichen  Datenbanksysteme verwalten Tabellen. Mathematische Relationen sind nichts anderes als Tabellen mit  ein  paar  Besonderheiten.  Deshalb  heißen  diese  Datenbanksysteme auch relational.
 
 \begin{center}
   \begin{tabular}{c|c|c}
@@ -253,7 +257,7 @@ Es gibt mehrere übliche Vorstellungen von Relationen. Hier sind drei davon.
 Bei Abbildungen bzw. Funktionen gibt es im Unterschied zur Relation nur zwei Spalten. Außerdem \textbf{muss} in der linken Spalte jedes Elemente des Definitionsbereichs vorkommen - und das \textbf{genau einmal}. %Frage
 
 
-\item {\textbf{Liniendiagramm:}}
+\item {Liniendiagramm:}
   \begin{itemize}
     \item Elemente  der  Mengen  aus  dem  Produkt  sind  durch  Linien  verbunden.  
     \item Jede Linie geht durch genau ein Element aus jeder Menge des kartesischen Produkts. 
@@ -264,7 +268,7 @@ Bei Abbildungen bzw. Funktionen gibt es im Unterschied zur Relation nur zwei Spa
 Bei Abbildungen bzw. Funktionen malt man typischerweise Pfeile statt Linien. Außerdem sind nur zwei Mengen beteiligt und es muss von jedem Element des Definitionsbereichs genau ein Pfeil ausgehen. 
 
 
-\item {\textbf{Geometrische Objekte im $\mathbb R^n$:}}
+\item {Geometrische Objekte im $\mathbb R^n$:}
 
 Eine $n$-stellige Relation zwischen reellen Zahlen ist eine Teilmenge des $\mathbb R^n$, also eine Menge von Punkten. Umgekehrt ist jedes auch noch so komische geometrische Objekt eine Relation! 
 

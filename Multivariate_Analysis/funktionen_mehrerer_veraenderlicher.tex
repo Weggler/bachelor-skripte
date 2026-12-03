@@ -27,7 +27,7 @@ Funktionen mehrerer Veränderlicher beschreiben Zusammenhänge, bei denen ein Erge
 
 Die entscheidende neue Frage lautet:
 \begin{center}
-\textbf{Wie ändert sich eine Funktion, wenn man sich von einem Punkt aus in verschiedene Richtungen bewegt?}
+Wie ändert sich eine Funktion, wenn man sich von einem Punkt aus in verschiedene Richtungen bewegt?
 \end{center}
 
 Bei Funktionen einer Veränderlichen gibt es nur eine unabhängige Richtung. Bei Funktionen mehrerer Veränderlicher gibt es dagegen unendlich viele mögliche Bewegungsrichtungen. Deshalb muss man genauer unterscheiden:
@@ -51,8 +51,8 @@ Die übliche Vorstellung, die man von einer (reellwertigen) Funktion zwei reeller
 \begin{center}
 \begin{tabular}{p{0.45\textwidth}|p{0.45\textwidth}}
 
-\textbf{Matlab} &
-\textbf{Python} \\
+Matlab &
+Python \\
 
 \begin{lstlisting}[language=Matlab]
 x = -3:0.1:3;
@@ -83,7 +83,7 @@ plt.show()
 \end{tabular}
 \end{center}
 
-Möchte man ein Gebirge auf einem Blatt Papier zeichnen, dann übersetzt man oft die \(z\)-Koordinate in eine Farbe (Matlab \verb-imagesc-) oder man zeichnet \textbf{ Höhenlinien } (Isolinien, Äquipotentialinien):
+Möchte man ein Gebirge auf einem Blatt Papier zeichnen, dann übersetzt man oft die \(z\)-Koordinate in eine Farbe (Matlab \verb-imagesc-) oder man zeichnet Höhenlinien (Isolinien, Äquipotentialinien):
 
 \begin{figure}[h]
 \centering
@@ -96,8 +96,8 @@ Möchte man ein Gebirge auf einem Blatt Papier zeichnen, dann übersetzt man oft d
 \begin{center}
 \begin{tabular}{p{0.45\textwidth}|p{0.45\textwidth}}
 
-\textbf{Matlab} &
-\textbf{Python} \\
+Matlab &
+Python \\
 
 \begin{lstlisting}[language=Matlab]
 x = -3:0.1:3;
@@ -148,7 +148,7 @@ Die Menge der tatsächlich vorkommenden Werte $f(\vec x)$ heißt, wie im Falle \(n
 
 \section{Gradient und Jacobi-Matrix}
 
-Die Ableitung einer Funktion $f$ an einer Stelle $x$ gibt an, wie sich die Funktion ändert, wenn man einen unendlich kleinen Schritt von $x$ vorwärts oder rückwärts macht. Bei einer Funktion, die von mehreren Variablen abhängt, kann man diesen Schritt aber auch sozusagen quer machen. Das Einfachste ist, entlang einer der Achsen zu schreiten. Das ergibt die jeweilige \textbf{ partielle Ableitung } (\emph{partial derivative}): Man behandelt alle Variablen bis auf eine einzige als Konstanten und leitet ganz normal nach dieser einen ab. Für die Funktion \[f:\mathbb R^2 \to \mathbb R, (x,y) \mapsto x^2+y^2\] ist die partielle Ableitung nach $x$ also
+Die Ableitung einer Funktion $f$ an einer Stelle $x$ gibt an, wie sich die Funktion ändert, wenn man einen unendlich kleinen Schritt von $x$ vorwärts oder rückwärts macht. Bei einer Funktion, die von mehreren Variablen abhängt, kann man diesen Schritt aber auch sozusagen quer machen. Das Einfachste ist, entlang einer der Achsen zu schreiten. Das ergibt die jeweilige partielle Ableitung (\emph{partial derivative}): Man behandelt alle Variablen bis auf eine einzige als Konstanten und leitet ganz normal nach dieser einen ab. Für die Funktion \[f:\mathbb R^2 \to \mathbb R, (x,y) \mapsto x^2+y^2\] ist die partielle Ableitung nach $x$ also
 \[ \frac{\partial f}{\partial x} (\textcolor{blue}{ x}, y) = \lim\limits_{h\to 0} \frac{ f(\textcolor{blue}{x+h},y) - f(\textcolor{blue}{x},y)}{\textcolor{blue}{h}} =  \lim\limits_{h\to 0} \frac{ (\textcolor{blue}{x+h})^2 + y^2 - (\textcolor{blue}{x}^2 + y^2 )}{\textcolor{blue}{h}} = 2x\,.\]
 
 Das Symbol für eine partielle Ableitung ist ein Differenzenquotient, wobei man anstatt $\mathrm{d}$ das geschwungene Symbol $\partial$ schreibt. Hängt die Funktion von $n$ Veränderlichen ab, dann können wir maximal $n$ partielle Ableitungen angeben. Ein paar Beispiele:
@@ -160,7 +160,7 @@ Das Symbol für eine partielle Ableitung ist ein Differenzenquotient, wobei man a
 \end{itemize}
 \end{exabox}
 
-Wenn man die partiellen Ableitungen zu einem Vektor übereinanderstellt, hat man den \textbf{Gradient} der Funktion. Es gibt unterschiedliche Symbole für den Gradienten: \[ \mathrm{grad} f\,, \; \nabla f\,,  \quad \textnormal{ oder mit Vektorpfeil: } \; \overrightarrow{\mathrm{grad}} f, \; \overrightarrow{\nabla } f \]
+Wenn man die partiellen Ableitungen zu einem Vektor übereinanderstellt, hat man den Gradient (\emph{gradient}) der Funktion. Es gibt unterschiedliche Symbole für den Gradienten: \[ \mathrm{grad} f\,, \; \nabla f\,,  \quad \textnormal{ oder mit Vektorpfeil: } \; \overrightarrow{\mathrm{grad}} f, \; \overrightarrow{\nabla } f \]
 Das Symbol $\nabla$ heißt Nabla-Operator. Für die drei Beispiele ist der Gradient also:
 
 \begin{theorembox}{Gradient}{ }
@@ -171,7 +171,7 @@ Das Symbol $\nabla$ heißt Nabla-Operator. Für die drei Beispiele ist der Gradien
 \end{itemize}
 \end{theorembox}
 
-Der Gradient ist eine Abbildung, die jedem Punkt des Definitionsbereichs einen Vektor zuordnet. Man nennt so eine Abbildung ein Vektorfeld. Ein Vektor trägt zwei Informationen in sich: seine \textbf{Länge} und seine \textbf{Richtung}. Und im Fall eines Gradientenvektors beschreiben Länge und Richtung das lokale Verhalten der Funktion:
+Der Gradient ist eine Abbildung, die jedem Punkt des Definitionsbereichs einen Vektor zuordnet. Man nennt so eine Abbildung ein Vektorfeld. Ein Vektor trägt zwei Informationen in sich: seine Länge und seine Richtung. Und im Fall eines Gradientenvektors beschreiben Länge und Richtung das lokale Verhalten der Funktion:
 \begin{itemize}
 	\item Die Länge gibt die lokale maximale Änderungsrate der Funktionswerte an: je länger der Gradient ist, desto so stärker verändern sich die Funktionswerte.
 	\item Die Richtung gibt die Richtung an, in die die Funktionswerte lokal am stärksten ansteigen.
@@ -186,8 +186,8 @@ Der Gradient ist eine Abbildung, die jedem Punkt des Definitionsbereichs einen V
 \begin{center}
 \begin{tabular}{p{0.45\textwidth}|p{0.45\textwidth}}
 
-\textbf{Matlab} &
-\textbf{Python} \\
+Matlab &
+Python \\
 
 \begin{lstlisting}[language=Matlab]
 x = -3:0.1:3;
@@ -246,9 +246,9 @@ plt.show()
 \end{tabular}
 \end{center}
 
-Streng genommen muss man sich fragen, inwiefern die partiellen Ableitungen separat garantieren, dass eine Funktion \(f\), die von $n$ Variablen abhängt, differenzierbar ist. Dies führt zum Begriff der totalen Differenzierbarkeit. Wir können uns an dieser Stelle merken:  Wenn  in  einer  Umgebung eines \(\vec x^*\in D_f\)  alle  partiellen  Ableitungen von \(f\)  existieren und stetig sind, dann kann man die Funktion in \(\vec x^*\) in eine beliebige \textbf{Richtung} ableiten.
+Streng genommen muss man sich fragen, inwiefern die partiellen Ableitungen separat garantieren, dass eine Funktion \(f\), die von $n$ Variablen abhängt, differenzierbar ist. Dies führt zum Begriff der totalen Differenzierbarkeit. Wir können uns an dieser Stelle merken:  Wenn  in  einer  Umgebung eines \(\vec x^*\in D_f\)  alle  partiellen  Ableitungen von \(f\)  existieren und stetig sind, dann kann man die Funktion in \(\vec x^*\) in eine beliebige Richtung ableiten.
 
-Eine beliebige Richtung wird per Definition durch einen \textbf{ Einheitsvektor } angegeben, also einen Vektor mit normierter Euklidischer Länge.
+Eine beliebige Richtung wird per Definition durch einen Einheitsvektor angegeben, also einen Vektor mit normierter Euklidischer Länge.
     \[\hat v \in \mathbb R^n: \quad  \|\hat{ v}\|_2 = 1 \,.\]
     Wie nutzen im folgenden den kleinen Hut, um Einheitsvektoren zu kennzeichnen. Ist \(f\) in einer Umgebung von \(\vec x^*\in \mathbb R^n\) differenzierbar, so existiert der Grenzwert
     \begin{equation*} \lim\limits_{h\to 0} \dfrac{ f(\vec x^* - h\cdot \hat v)-f(\vec x^*)}{h}\end{equation*}
@@ -264,7 +264,7 @@ Eine beliebige Richtung wird per Definition durch einen \textbf{ Einheitsvektor 
     \end{equation}
     \end{exabox}
 
-    Die spitzen Klammern in \eqref{MULTI-richtungsableitung} bezeichnen das \textbf{Skalarprodukt} in \(\mathbb R^n\):
+    Die spitzen Klammern in \eqref{MULTI-richtungsableitung} bezeichnen das Skalarprodukt in \(\mathbb R^n\):
 	  \[ \vec v, \vec u \in \mathbb R^n: \quad \left\langle \vec v,  \vec u \right\rangle  = \sum\limits_{i=1}^n v_i \cdot u_i \,.\]
 
  Es gilt also
@@ -283,7 +283,7 @@ Eine beliebige Richtung wird per Definition durch einen \textbf{ Einheitsvektor 
 
     Das Konzept der Ableitung einer Funktion mehrerer Veränderlicher läßt sich übertragen auf eine vektorwertige Funktion mehrerer Veränderlicher
     \[ \vec f: \mathbb R^n \to \mathbb R^n, \, \underbrace{\vec x}_{\left( \begin{array}{c} x_1 \\ \vdots \\ x_n \end{array}\right)}  \mapsto \underbrace{\vec f(\vec x)}_{\left( \begin{array}{c} f_1(\vec x) \\ f_2(\vec x)\\ \vdots \\ f_n(\vec x)\end{array}\right)}\,. \]
-    Existieren für jede der Funktionen \(f_i: \mathbb R^n \to \mathbb R\) alle partiellen Ableitungen, so erhält man die Jacobi-Matrix von \(\vec f\), wenn man alle partiellen Ableitungen in einer Matrix zusammenfasst:
+    Existieren für jede der Funktionen \(f_i: \mathbb R^n \to \mathbb R\) alle partiellen Ableitungen, so erhält man die Jacobi-Matrix (\emph{Jacobian matrix}) von \(\vec f\), wenn man alle partiellen Ableitungen in einer Matrix zusammenfasst:
     \[ J = \left( \begin{array}{cccc}
 			    \dfrac{\partial f_1}{\partial x_1} &  \dfrac{\partial f_1}{\partial x_2} & \cdots &  \dfrac{\partial f_1}{\partial x_n} \\[2ex]
 			    \dfrac{\partial f_2}{\partial x_1} &  \dfrac{\partial f_2}{\partial x_2} & \cdots &  \dfrac{\partial f_2}{\partial x_n} \\
@@ -310,7 +310,7 @@ t \mapsto \vec x(t) \mapsto f(\vec x(t))\,.
 \]
 Die Frage lautet dann: Wie schnell ändert sich der Funktionswert \(f(\vec x(t))\), wenn sich der Punkt \(\vec x(t)\) entlang einer Kurve durch den Definitionsbereich bewegt?
 
-Genau das beantwortet die \textbf{Kettenregel für mehrere Variablen}. Sie sagt: Die Änderung des Funktionswerts entlang der Kurve ergibt sich aus dem Gradienten von \(f\) und der Änderungsrichtung der Kurve.
+Genau das beantwortet die Kettenregel für mehrere Variablen. Sie sagt: Die Änderung des Funktionswerts entlang der Kurve ergibt sich aus dem Gradienten von \(f\) und der Änderungsrichtung der Kurve.
 
 \begin{theorembox}{Kettenregel für \(f:\mathbb R^n \to \mathbb R\)}{}
 Es sei
@@ -423,7 +423,7 @@ Eine differenzierbare Funktion \(f\) läßt sich in jeder Stelle ihres Definitions
 	  \begin{eqnarray*}
 		  t: D_f \to \mathbb R,\, \vec x\mapsto t(\vec x^*) = f(\vec x^*) + \textcolor{blue}{ \dfrac{\partial f}{\partial x_1}(x_1 - x^*_1) + \dfrac{\partial f}{\partial x_2}(x_2 - x^*_2)} \,,
   \end{eqnarray*}
-	  wobei die blau eingefärbten Terme das \textcolor{blue}{Skalarprodukt} (\emph{inner product}) zwischen dem Vektor \(\nabla f\) und dem Vektor \((\vec x-\vec x^*) \) ist:
+	  wobei die blau eingefärbten Terme das Skalarprodukt (\emph{inner product}) zwischen dem Vektor \(\nabla f\) und dem Vektor \((\vec x-\vec x^*) \) ist:
 		  \[ \left\langle \textcolor{blue}{\nabla f (\vec x^*), (\vec x- \vec x^*)}\right\rangle = \dfrac{\partial f}{\partial x_1}(\vec x^*)\cdot (x_1 - x^*_1) + \dfrac{\partial f}{\partial x_2}(\vec x^*)\cdot ( x_2 - x^*_2) \in \mathbb R\,.\]
 
   Für eine Funktion, die von \(n\) unabhängigen Variablen abhängt, gilt entsprechend:
@@ -451,7 +451,9 @@ Eine differenzierbare Funktion \(f\) läßt sich in jeder Stelle ihres Definitions
 	    \left( \begin{array}{c} \dfrac{\partial f_1}{\partial x_1} \cdot (x_1-x_1^*)  + \dfrac{\partial f_1}{\partial x_2} \cdot (x_2-x_2^*) \\[2ex]
     \dfrac{\partial f_2}{\partial x_1} \cdot (x_1-x_1^*)  + \dfrac{\partial f_2}{\partial x_2} \cdot (x_2-x_2^*) \end{array}\right) \in \mathbb R^2  \end{eqnarray*}
 
-  \noindent \textbf{Bemerkungen:}
+  \vspace{0.2cm}
+
+  \textbf{Bemerkungen:}
   \begin{itemize}
 	  \item Die lineare Näherung eines Vektorfeldes \(\vec f\) ist selbst wieder ein Vektorfeld.
 	  \item Die lineare Näherung von \(\vec f\) ist genau das Vektorfeld, dessen Einträge die linearen Näherungen der Komponentenfunktionen sind.

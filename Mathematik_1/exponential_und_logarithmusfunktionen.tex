@@ -42,7 +42,7 @@ mit
 \[
 b>0,\qquad b\neq1,
 \]
-heißt Exponentialfunktion (\emph{exponential function}).  Die Zahl \(b\) heißt Basis (\emph{base}) der Exponentialfunktion.
+heißt Exponentialfunktion (\emph{exponential function}).  Die Zahl \(b\) heißt Basis der Exponentialfunktion.
 
 Charakteristisch ist, dass die Variable \(x\) im Exponenten steht. Darin unterscheiden sich Exponentialfunktionen beispielsweise von \underline{Potenzfunktionen}\randverweis{MA1-potenz_und_wurzelfunktionen}, bei denen die Variable die Basis bildet.
 
@@ -88,7 +88,7 @@ Für das Umformen von Gleichungen mit Exponentialfunktionen brauchen wir die \und
 
 \subsection{Die Exponentialfunktion $\exp: x\to e^x$}
 
-Unter allen Exponentialfunktionen gibt es eine, die besonders wichtig ist. Es ist \textbf{die} Exponentialfunktion -- sie besitzt die Basis \(e\). \(e\) ist eine \textbf{irrationale Zahl} und das heißt, dass wir Sie nie exakt als Dezimalzahl angeben können. Aber wir können sie approxmieren und hierfür dient das folgende Experiment. Berechnen wir den Ausdruck
+Unter allen Exponentialfunktionen gibt es eine, die besonders wichtig ist. Es ist \textbf{die} Exponentialfunktion -- sie besitzt die Basis \(e\). \(e\) ist eine irrationale Zahl und das heißt, dass wir Sie nie exakt als Dezimalzahl angeben können. Aber wir können sie approxmieren und hierfür dient das folgende Experiment. Berechnen wir den Ausdruck
 \begin{eqnarray*}
 	(*) \quad a_n:= \left( 1+\frac1n\right)^n\,, 
 \end{eqnarray*}
@@ -199,7 +199,7 @@ Dabei gilt
 y=b^x \qquad\Longleftrightarrow\qquad x=\log_b(y).
 \]
 
-\noindent{\textbf{Merke:}} 
+\noindent{Merke:} 
 \begin{itemize}
         \item Ein Logarithmus beantwortet die Frage: Womit muss man die Basis $b$ potenzieren, damit $y$ herauskommt? 
         \item Eine Exponentialfunktion bildet nur auf positive Zahlen ab, also können Logarithmusfunktionen nur positive Zahlen verarbeiten. 
@@ -214,7 +214,7 @@ Einige Logarithmusfunktionen sind besonders wichtig und haben deshalb spezielle 
   \end{enumerate}
 \end{defbox}
 
-\noindent{\textbf{Vorsicht:}} In Programmiersprachen und in der fortgeschrittenen Mathematik heißt der natürliche Logarithmus oft $\log$. 
+\noindent{Vorsicht:} In Programmiersprachen und in der fortgeschrittenen Mathematik heißt der natürliche Logarithmus oft $\log$. 
 
 Exponentialfunktionen wachsen für Basen \(b>1\) sehr schnell, während Logarithmusfunktionen nur sehr langsam wachsen. Anschaulich gesprochen: Exponentialfunktionen „explodieren“, Logarithmusfunktionen „kriechen“.  Trotz dieses langsamen Wachstums ist die Logarithmusfunktion nach oben unbeschränkt.
 \begin{exabox}{Monotonie des Logarithmus - es kriecht}{ }
@@ -273,7 +273,7 @@ Zum Beispiel kann man die Zahlen von $0$ bis $255$ in $8$ Bits (Ja-Nein Informat
 
 \begin{exabox}{Gleichungen mit Exponential- und Logarithmusfunktionen}{ }
 
-\textbf{1. Exponentialgleichung}
+1. Exponentialgleichung
 
 Gegeben sei die Gleichung
 \[
@@ -294,10 +294,10 @@ Potenzen derselben Basis darstellen lassen, wird die Gleichung logarithmiert:
 Damit lautet die Lösungsmenge \( \mathbb L = \left\{ \frac12\left(1+\frac{\ln(7)}{\ln(3)}\right) \right\}\).
 
 	\vspace{0.2cm}
-\noindent{\textbf{Fazit:}} Das Logarithmieren ermöglicht hier, den Exponenten mithilfe der Regel \( \ln(a^z)=z\ln(a) \) aus der Potenz herauszulösen. Die Exponentialgleichung wird dadurch auf eine lineare Gleichung zurückgeführt.
+\noindent{Fazit:} Das Logarithmieren ermöglicht hier, den Exponenten mithilfe der Regel \( \ln(a^z)=z\ln(a) \) aus der Potenz herauszulösen. Die Exponentialgleichung wird dadurch auf eine lineare Gleichung zurückgeführt.
 
 \bigskip
-\textbf{2. Logarithmusgleichung}
+2. Logarithmusgleichung
 
 Gegeben sei die Gleichung
 \[
@@ -327,7 +327,7 @@ werden:
 Die algebraische Gleichung besitzt damit zunächst die beiden Lösungen \(x=-3\) und \(x=3\).  Für die ursprüngliche Logarithmusgleichung muss jedoch zusätzlich der Definitionsbereich \( x>1\) berücksichtigt werden. Daher entfällt \(x=-3\), und es bleibt \(\mathbb L=\{3\}\).
 
 	\vspace{0.2cm}
-\noindent{\textbf{Fazit:}} Eine Logarithmusgleichung kann durch die Logarithmusregeln auf eine algebraische Gleichung zurückgeführt werden.  Die Lösungen der algebraischen Gleichung sind anschließend mit dem Definitionsbereich der ursprünglichen Gleichung abzugleichen.
+\noindent{Fazit:} Eine Logarithmusgleichung kann durch die Logarithmusregeln auf eine algebraische Gleichung zurückgeführt werden.  Die Lösungen der algebraischen Gleichung sind anschließend mit dem Definitionsbereich der ursprünglichen Gleichung abzugleichen.
 
 \end{exabox}
 
@@ -361,7 +361,7 @@ Damit besteht zwischen \(x\) und \(\ln(y)\) ein linearer Zusammenhang:
 \ln(y)=\ln(C)+\ln(b)\cdot x.
 \]
 
-Wird also die \(x\)-Achse linear und die \(y\)-Achse logarithmisch skaliert, erscheint der Graph eines exponentiellen Zusammenhangs als lineare Funktion. Eine solche Darstellung heißt halblogarithmische Darstellung (\emph{semi-logarithmic plot}). Aus der Geraden lassen sich die Parameter der Exponentialfunktion ablesen: Der Achsenabschnitt entspricht \(\ln(C)\), die Steigung entspricht \(\ln(b)\).
+Wird also die \(x\)-Achse linear und die \(y\)-Achse logarithmisch skaliert, erscheint der Graph eines exponentiellen Zusammenhangs als lineare Funktion. Eine solche Darstellung heißt halblogarithmische Darstellung. Aus der Geraden lassen sich die Parameter der Exponentialfunktion ablesen: Der Achsenabschnitt entspricht \(\ln(C)\), die Steigung entspricht \(\ln(b)\).
 
 \begin{exabox}{Exponentieller Zusammenhang in halblogarithmischer Darstellung}{ }
 
@@ -408,7 +408,7 @@ Damit besteht zwischen \(\ln(x)\) und \(\ln(y)\) wiederum ein linearer Zusammenh
 \ln(y)=\ln(C)+\alpha\cdot \ln(x).
 \]
 
-Werden sowohl die \(x\)-Achse als auch die \(y\)-Achse logarithmisch skaliert, erscheint ein Potenzgesetz als Gerade. Eine solche Darstellung heißt doppelt logarithmische Darstellung (\emph{log-log plot}). Die Steigung dieser Geraden entspricht unmittelbar dem Exponenten \(\alpha\). Der Achsenabschnitt entspricht \(\ln(C)\).
+Werden sowohl die \(x\)-Achse als auch die \(y\)-Achse logarithmisch skaliert, erscheint ein Potenzgesetz als Gerade. Eine solche Darstellung heißt doppelt logarithmische Darstellung. Die Steigung dieser Geraden entspricht unmittelbar dem Exponenten \(\alpha\). Der Achsenabschnitt entspricht \(\ln(C)\).
 
 \begin{exabox}{Doppelt logarithmische Darstellung}{ }
 

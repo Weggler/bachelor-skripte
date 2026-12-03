@@ -194,7 +194,7 @@ Was wir in dieser Aufgabe mit Hilfe von Differntialrechnung gezeigt haben, ist d
 	\begin{eqnarray*}
 		\hat c_l = \displaystyle{ \sum\limits_{k=0}^3 e^{- i\,l \frac{2 \pi}{4} l} \cdot f(t_l) } \Rightarrow \left( \begin{array}{c} \hat c_0 \\\hat c_1 \\\hat c_2 \\ \hat c_3 \end{array}\right) = \left( \begin{array}{cccc} 1 & 1 & 1 & 1 \\ 1 & -i & -1 & i \\1 & -1 & 1 & -1 \\ 1 & i & -1 & -i \end{array}\right) \left( \begin{array}{c} 8 \\ 4 \\ 8 \\0\end{array}\right) \Rightarrow    \left( \begin{array}{c} \hat c_0 \\\hat c_1 \\\hat c_2 \\ \hat c_3 \end{array}\right) =\left( \begin{array}{c} 20 \\ -4i \\ 12  \\ 4i \end{array}\right)
 	\end{eqnarray*}
-\item[(c)] Die DFT liefert bis auf einen Skalierungsfaktor die Zerlegungskoeffizienten der harmonischen Schwingungen, die im Signal $f$ detektiert werden! Aus der DFT lassen sich die Samples zurückgewinnen durch die inverse, diskrete Fourier-Transformation (iDFT):
+\item[(c)] Die DFT liefert bis auf einen Skalierungsfaktor die Zerlegungskoeffizienten der harmonischen Schwingungen, die im Signal $f$ detektiert werden! Aus der DFT lassen sich die Messpunkte zurückgewinnen durch die inverse, diskrete Fourier-Transformation (iDFT):
 	\[ f_l = \frac{1}{n}\sum\limits_{k=0}^{n-1} \tilde c_k e^{i\, l\, \frac{2\pi}{n} k}\,. \]
 \end{itemize}
 \end{exercisebox}
@@ -211,7 +211,7 @@ Was wir in dieser Aufgabe mit Hilfe von Differntialrechnung gezeigt haben, ist d
 				f_{\max} &=& \dfrac{f_s}{2} = 50\,\mathrm{Hz}\,,\\
 				f_{\min} &=& \dfrac{1}{T} = 1.56\,\mathrm{Hz}\,,\\
 			\end{eqnarray*}
-			Die DFT detektiert die diskreten Frequenzen \(k\cdot f_{\min}\) für \(k=1,\cdots,\dfrac{n}{2} = 32\,.\) In dem gegebenen Signal gibt es genau zwei Frequenzanteile, die beide durch die DFT detektiert werden. Das Fourierpolynom, das durch die DFT definiert wird, interpoliert die Samples und reproduziert das Signal exakt.
+			Die DFT detektiert die diskreten Frequenzen \(k\cdot f_{\min}\) für \(k=1,\cdots,\dfrac{n}{2} = 32\,.\) In dem gegebenen Signal gibt es genau zwei Frequenzanteile, die beide durch die DFT detektiert werden. Das Fourierpolynom, das durch die DFT definiert wird, interpoliert die Messpunkte und reproduziert das Signal exakt.
 		\item[(b)]
 	\end{itemize}
 	\begin{center}
@@ -241,7 +241,7 @@ Gezeigt ist das Spektrum, das die DFT liefert. Links die Ampliduden zu den gerad
 \vspace{0.2cm}
 Fazit:
 \begin{itemize}
-	\item Das Fourierpolynom interpoliert alle Samples.
+	\item Das Fourierpolynom interpoliert alle Messpunkte.
 	\item Es sind maximal \(4\) Frequenzen im Signal detektierbar.
 	\item Von den \(8\) zugehörigen Amplituden ist nur \(a_3\not=0\). \(a_3\) entspricht der Amplitude der Grundschwingung.
 	\item[\(\Rightarrow\)] Die eine Frequenz, die im Signal \(f_1\) vorhanden ist, wird durch die DFT detektiert.
@@ -267,7 +267,7 @@ Gezeigt ist das Spektrum, das die DFT liefert. Links die Ampliduden zu den gerad
 \vspace{0.2cm}
 Fazit:
 \begin{itemize}
-	\item Das Fourierpolynom interpoliert alle Samples.
+	\item Das Fourierpolynom interpoliert alle Messpunkte.
 	\item Es sind maximal \(4\) Frequenzen im Signal detektierbar.
 	\item Alle \(8\) zugehörige Amplituden sind ungleich Null.
 	\item[\(\Rightarrow\)] Die  Grundfrequenz, die im Signal \(f_2\) vorhanden ist, wird durch die DFT \textbf{nicht} detektiert.
@@ -275,7 +275,7 @@ Fazit:
 \end{itemize}
 
 
-\noindent{ (c)} Warum es dazu kommt, dass die DFT in (a) das Signal \(f_1\) exakt reproduziert, ist recht einfach zu sehen: das Beobachtungsintervall \([0,3)\) ist ein ganzzahliges Vielfaches der minimalen Periode \(T_{\mathrm{min}}=1\) des Signals \(f_1\) und das heißt, dass die DFT das Spektrum von \(f_1\) berechnet, weil die \textcolor{blue}{periodischen Fortsetzung} von \(f_1\big|_{ [0,3)} \) \textbf{identisch} mit \(f_1\) ist:
+\noindent{ (c)} Warum es dazu kommt, dass die DFT in (a) das Signal \(f_1\) exakt reproduziert, ist recht einfach zu sehen: das Beobachtungsintervall \([0,3)\) ist ein ganzzahliges Vielfaches der minimalen Periode \(T_{\mathrm{min}}=1\) des Signals \(f_1\) und das heißt, dass die DFT das Spektrum von \(f_1\) berechnet, weil die \textcolor{blue}{periodischen Fortsetzung} von \(f_1\big|_{ [0,3)} \) identisch mit \(f_1\) ist:
 \vspace{0.2cm}
 	\begin{center}
 		\includegraphics[width=0.9\textwidth]{../Mathematik_2/Bilder/dft_periodische_fortsetzung_ganzzahlige_periodenzahl.png}
@@ -302,7 +302,7 @@ Offensichtlich ist die \textcolor{blue}{periodische Fortsetzung}, die der DFT zu
 				\item[\(\Rightarrow\)] Das Fourierpolynom, das durch die DFT erzeugt wird, kann das Ausgangssignal \(f_2\) nicht reproduzieren.
 			\end{itemize}
 
-			\textbf{Trotzallem ist die DFT aussagekräftig, wenn man versteht, wie sie zu lesen ist} und das schauen wir uns jetzt in einem allgemeinen Setting an. Let's go.
+			Trotzallem ist die DFT aussagekräftig, wenn man versteht, wie sie zu lesen ist und das schauen wir uns jetzt in einem allgemeinen Setting an. Let's go.
 
 			Allgemein gilt: das Spektrum eines nicht periodischen, absolut integrierbaren Signals \(f_r\) wird durch dessen Fouriertransformierte \(\hat f_r\) beschrieben. \(\hat f_r\) ist die Fouriertransformierte von \(f_r\), also
 			\[ f_r: t \mapsto g(t)  \quad  \stackrel{\displaystyle{ \mathcal F}}{\longrightarrow} \quad  \hat {f_r}: \omega \mapsto \dfrac{1}{\sqrt{2\pi}}\int\limits_{-\infty}^\infty f_r(t) \cdot e^{-i\,\omega \, t}\, \mathrm{d}t\,.\]
@@ -321,7 +321,7 @@ Offensichtlich ist die \textcolor{blue}{periodische Fortsetzung}, die der DFT zu
 				\int \cos(a\, t) \cdot  \cos(b\,t) \,\mathrm{d}t = \frac12 \left( \dfrac{\sin\left( (a-b)\,t\right)}{a-b} + \dfrac{\sin\left( (a+b) \, t\right)}{a+b} \right)
 				      \end{equation}
 		      \end{itemize}
-		      Nehmen wir nun an, wir tasten das Signal \(f_r\) auf dem Intervall \([-1,1)\) mit \(n\) Samples ab und benutzen diese Samples für eine DFT. Die DFT sind, bis auf einen Skalierungsfaktor, die Funktionswerte von \(\hat f_r\) an den Kreisfrequenzen, die die DFT detektiert werden können, also an den diskreten Stellen \[ \omega = \dfrac{2\pi}{t_N}\cdot k\,, \quad k=-\dfrac{N}{2},\cdots,\dfrac{N}{2}\,,\]
+		      Nehmen wir nun an, wir tasten das Signal \(f_r\) auf dem Intervall \([-1,1)\) mit \(n\) Messpunkte ab und benutzen diese Messpunkte für eine DFT. Die DFT sind, bis auf einen Skalierungsfaktor, die Funktionswerte von \(\hat f_r\) an den Kreisfrequenzen, die die DFT detektiert werden können, also an den diskreten Stellen \[ \omega = \dfrac{2\pi}{t_N}\cdot k\,, \quad k=-\dfrac{N}{2},\cdots,\dfrac{N}{2}\,,\]
 		      Also folgt konkret
 		      \begin{eqnarray} c_k &=& \dfrac{\sqrt{2\pi}}{2}\cdot \hat f_r\left( \dfrac{ 2\pi}{T}\cdot k\right) \label{dft_fr}\\
 		&=& \dfrac{ A}{2}\cdot\left(  \dfrac{\sin\left(\dfrac{ 2\pi}{\textcolor{blue}{t_N}}\cdot k -\textcolor{red}{\omega_0}\right)}{\dfrac{ 2\pi}{\textcolor{blue}{t_N}}\cdot k -\textcolor{red}{\omega_0}} +   \dfrac{\sin\left(\dfrac{ 2\pi}{\textcolor{blue}{t_N}}\cdot k +\textcolor{red}{\omega_0}\right)}{\dfrac{ 2\pi}{\textcolor{blue}{t_N}}\cdot k +\textcolor{red}{\omega_0}}\right)\,, \quad k=-\dfrac{N}{2},\cdots,\dfrac{N}{2}\,. \nonumber
@@ -337,7 +337,7 @@ Jetzt ist es wichtig die Bedeutung der blau und rot eingebärbten Terme zu kennen
 		      Grundsätzlich können zwei verschiedene Fälle auftreten. Wir machen zwei Beispiele. Das erste Beispiel verdeutlicht die Ergebnisse aus Aufgabenteil (a) und das zweite Beispiel präzisiert und erklärt die Ergebnisse aus Aufgabenteil (b).
 
 		      \vspace{0.2cm}
-		      \noindent\textbf{Beispiel (a)} Betrachte \(f_r\) auf \([-1,1)\) mit \(A=1\) und \(\omega_0 = 2\pi\), also
+		      \noindent{}Beispiel (a) Betrachte \(f_r\) auf \([-1,1)\) mit \(A=1\) und \(\omega_0 = 2\pi\), also
 		      \begin{itemize}
 			      \item Beobachtungsfenster \([-1,1)  \Rightarrow \textcolor{blue}{ t_N = 2 }  \Rightarrow \) Kreisfrequenzen DFT \( \textcolor{blue}{\dfrac{2\pi}{t_N}\cdot k = \pi\cdot k}\,.\)
 			      \item Grundfrequenz \(\textcolor{red}{\omega_0=2\pi \; \Rightarrow \; T = 1 }\).
@@ -366,7 +366,7 @@ Die DFT ist nach \eqref{dft_fr} die Diskretisierung des Spektrums \(\hat {f_r}\)
 
 	\vspace{0.2cm}
 
-	\noindent\textbf{Beispiel (b)} Betrachte \(f_r\) mit \(A=1\) und \(\omega_0 = \frac65\pi\), also
+	\noindent{}Beispiel (b) Betrachte \(f_r\) mit \(A=1\) und \(\omega_0 = \frac65\pi\), also
 		      \begin{itemize}
 			      \item Beobachtungsfenster \([-1,1) \; \Rightarrow \textcolor{blue}{ t_N = 2 } \; \Rightarrow \) Kreisfrequenzen DFT \( \textcolor{blue}{\dfrac{2\pi}{t_N}\cdot k = \pi\cdot k}\,.\)
 			      \item Grundfrequenz \(\textcolor{red}{\omega_0=\frac65 \pi} \; \Rightarrow \; T_{\mathrm min} = 1.2\).

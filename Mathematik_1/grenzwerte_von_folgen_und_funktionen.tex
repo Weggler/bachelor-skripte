@@ -38,7 +38,7 @@
 Viele mathematische Prozesse entstehen schrittweise. Eine Größe wird
 wiederholt berechnet, verändert oder angenähert, wobei jeder Schritt einen
 neuen Wert liefert. Eine geordnete Auflistung solcher mathematischer
-Objekte heißt \textbf{Folge} (\emph{sequence}).
+Objekte heißt Folge (\emph{sequence}).
 
 Eine Folge kann beispielsweise aus Zahlen, Vektoren oder auch Funktionen
 bestehen. In diesem Abschnitt stehen zunächst Folgen reeller Zahlen im
@@ -48,7 +48,7 @@ Eine Folge lässt sich als Funktion auffassen, deren Argument nicht
 kontinuierlich variiert, sondern die natürlichen Zahlen durchläuft. Jedem
 Index \(n\) wird genau ein Folgenglied \(a_n\) zugeordnet. Ist der
 Wertebereich \(\mathbb R\), so heißt die Folge
-\textbf{Zahlenfolge} (\emph{sequence of real numbers}):
+Zahlenfolge:
 \[
 (a_n)_{n\in\mathbb N^+}:
 \mathbb N^+\to\mathbb R,
@@ -81,11 +81,11 @@ geschieht, wenn ein Prozess immer weiter fortgesetzt wird.
 
 Da eine unendliche Folge nicht durch die Auflistung aller ihrer
 Folgenglieder angegeben werden kann, wird sie typischerweise durch ein
-\textbf{Bildungsgesetz} beschrieben.
+Bildungsgesetz beschrieben.
 
-Bei einer \textbf{explizit definierten Folge} lässt sich jedes
+Bei einer explizit definierten Folge lässt sich jedes
 Folgenglied unmittelbar aus seinem Index berechnen. Bei einer
-\textbf{rekursiv definierten Folge} wird ein neues Folgenglied aus bereits
+rekursiv definierten Folge wird ein neues Folgenglied aus bereits
 bekannten Folgengliedern bestimmt.
 
 \begin{exabox}{Explizite und rekursive Darstellung einer Folge}{ }
@@ -97,14 +97,14 @@ Die Folge
 kann auf zwei verschiedene Arten beschrieben werden.
 
 \medskip
-\textbf{Explizite Darstellung:}
+Explizite Darstellung:
 Jedes Folgenglied lässt sich unmittelbar aus dem Index \(n\) bestimmen:
 \[
 a_n=3+2n,
 \qquad n\in\mathbb N^+.
 \]
 
-\textbf{Rekursive Darstellung:}
+Rekursive Darstellung:
 Ausgehend vom ersten Folgenglied wird jedes weitere Folgenglied aus dem
 vorhergehenden berechnet:
 \[
@@ -167,8 +167,8 @@ Die folgenden Skizzen veranschaulichen einige dieser Möglichkeiten.
 \end{exabox}
 
 Für die folgenden Überlegungen steht eine andere Frage im Mittelpunkt:
-\emph{Nähern sich die Folgenglieder für zunehmendes \(n\) immer weiter
-einem bestimmten Wert an?}
+Nähern sich die Folgenglieder für zunehmendes \(n\) immer weiter
+einem bestimmten Wert an?
 
 Ein besonders einfaches Beispiel liefert die Folge
 \[
@@ -183,7 +183,7 @@ lassen sich die Folgenglieder durch hinreichend großes \(n\) beliebig nahe
 an \(0\) heranbringen.
 
 Dieses Annäherungsverhalten beschreibt der
-\textbf{Grenzwert} (\emph{limit}). Für das Beispiel gilt
+Grenzwert (\emph{limit}). Für das Beispiel gilt
 \[
 \lim_{n\to\infty}\frac1n=0.
 \]
@@ -215,7 +215,7 @@ Folgenglieder in dieser Umgebung liegen.
 
 \begin{defbox}{Konvergenz einer Zahlenfolge}{ }
 Eine Zahlenfolge \((a_n)_n\) heißt
-\textbf{konvergent} (\emph{convergent}) mit Grenzwert \(a\in\mathbb R\),
+konvergent mit Grenzwert \(a\in\mathbb R\),
 wenn
 \[
 \forall\,\varepsilon>0\;
@@ -283,7 +283,7 @@ gilt
 3,\quad\frac32,\quad1,\quad\frac34,\quad\ldots
 \longrightarrow0.
 \]
-Eine Folge mit Grenzwert \(0\) heißt \textbf{Nullfolge}.
+Eine Folge mit Grenzwert \(0\) heißt Nullfolge.
 \end{exabox}
 
 
@@ -291,7 +291,7 @@ Eine Folge mit Grenzwert \(0\) heißt \textbf{Nullfolge}.
 
 Nicht jede Folge nähert sich einem festen Wert. Eine Folge, die keinen
 endlichen Grenzwert besitzt, heißt
-\textbf{divergent} (\emph{divergent}).
+divergent.
 
 Dabei können unterschiedliche Formen der Divergenz auftreten. Die Folge
 \[
@@ -310,7 +310,7 @@ Entsprechend beschreibt
 a_n\to-\infty
 \]
 eine Folge, deren Werte schließlich unter jede vorgegebene Schranke
-fallen. Solche Folgen heißen \textbf{bestimmt divergent}.
+fallen. Solche Folgen heißen bestimmt divergent.
 
 \begin{exabox}{Bestimmt divergente Folgen}{ }
 \[
@@ -326,7 +326,9 @@ Das Symbol \(\infty\) bezeichnet dabei keine reelle Zahl. Eine bestimmt
 divergente Folge besitzt daher keinen Grenzwert in \(\mathbb R\).
 
 
-\noindent\textbf{Bemerkungen:}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
   \item Jede konvergente Folge ist beschränkt. Die Umkehrung gilt nicht.
   Eine beschränkte Folge kann also trotzdem divergent sein.
@@ -500,7 +502,7 @@ Dabei ist zunächst nicht entscheidend, welchen Wert die Funktion an der
 Stelle \(x_0\) selbst besitzt. Insbesondere kann ein Grenzwert auch dann
 existieren, wenn \(f(x_0)\) gar nicht definiert ist.
 
-Der \textbf{Grenzwert einer Funktion} überträgt damit die bereits von
+Der Grenzwert einer Funktion überträgt damit die bereits von
 Folgen bekannte Idee der Annäherung auf das lokale Verhalten einer
 Funktion.
 
@@ -660,11 +662,11 @@ Bei Funktionen mit reellem Definitionsbereich kann eine Stelle \(x_0\)
 von zwei Richtungen angenähert werden. Eine Annäherung kann ausschließlich
 mit Werten \(x<x_0\) oder ausschließlich mit Werten \(x>x_0\) erfolgen.
 
-Dies führt zum \textbf{linksseitigen Grenzwert}
+Dies führt zum linksseitigen Grenzwert
 \[
 \lim_{x\to x_0^-}f(x)
 \]
-und zum \textbf{rechtsseitigen Grenzwert}
+und zum rechtsseitigen Grenzwert
 \[
 \lim_{x\to x_0^+}f(x).
 \]
@@ -697,19 +699,21 @@ existiert genau dann, wenn beide einseitigen Grenzwerte existieren und
 \end{exabox}
 
 
-\noindent\textbf{Bemerkungen:}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
   \item Für einen Grenzwert an einer Stelle \(x_0\) müssen Punkte des
   Definitionsbereichs existieren, die beliebig nahe an \(x_0\) liegen
   und von \(x_0\) verschieden sind. Eine solche Stelle heißt
-  \textbf{Häufungspunkt} des Definitionsbereichs.
+  Häufungspunkt des Definitionsbereichs.
 
   \item An Randpunkten des Definitionsbereichs ist gegebenenfalls nur
   eine einseitige Annäherung möglich.
 
   \item Für \(x\to\infty\) beziehungsweise \(x\to-\infty\) wird das
   asymptotische Verhalten einer Funktion durch
-  \textbf{uneigentliche Grenzwerte} beschrieben.
+  uneigentliche Grenzwerte beschrieben.
 \end{itemize}
 
 
@@ -916,7 +920,7 @@ Werte übereinstimmen?
 \]
 
 Diese Übereinstimmung führt zum Begriff der
-\textbf{Stetigkeit} (\emph{continuity}). Anschaulich bedeutet sie, dass
+Stetigkeit (\emph{continuity}). Anschaulich bedeutet sie, dass
 sich das Verhalten der Funktion in der Umgebung ohne Sprung oder Lücke an
 den tatsächlichen Funktionswert anschließt.
 

@@ -33,7 +33,7 @@
 %----------------------------------------------------------
 \subsection{Was ist ein lineares Gleichungssystem?}
 
-Ein \textbf{lineares Gleichungssystem} (\emph{system of linear equations}) besteht aus mehreren linearen Gleichungen, die gleichzeitig erfüllt sein sollen. Die gesuchten Größen treten dabei nur in erster Potenz und jeweils mit konstanten Koeffizienten auf.
+Ein lineares Gleichungssystem (\emph{system of linear equations}) besteht aus mehreren linearen Gleichungen, die gleichzeitig erfüllt sein sollen. Die gesuchten Größen treten dabei nur in erster Potenz und jeweils mit konstanten Koeffizienten auf.
 
 Ein Beispiel mit drei Gleichungen und vier Unbekannten ist
 \[
@@ -162,7 +162,7 @@ besitzt mindestens eine Lösung genau dann, wenn
 
 \end{theorembox}
 
-Damit beantwortet der Begriff des Bildes die Frage nach der \textbf{Existenz} einer Lösung.
+Damit beantwortet der Begriff des Bildes die Frage nach der Existenz einer Lösung.
 
 Nach der Existenz stellt sich die Frage nach der Eindeutigkeit. Angenommen, \(\vec x_1\) und \(\vec x_2\) seien zwei Lösungen desselben Gleichungssystems. Dann gilt
 \[
@@ -179,7 +179,7 @@ Ein Gleichungssystem mit rechter Seite \(\vec0\),
 \[
 A\vec x=\vec0,
 \]
-heißt \textbf{homogenes lineares Gleichungssystem} (\emph{homogeneous system of linear equations}). Ein Gleichungssystem mit einer von Null verschiedenen rechten Seite wird entsprechend \textbf{inhomogen} genannt.
+heißt homogenes lineares Gleichungssystem. Ein Gleichungssystem mit einer von Null verschiedenen rechten Seite wird entsprechend inhomogen genannt.
 
 Besitzt das homogene Gleichungssystem nur die triviale Lösung \(\vec x=\vec0\), so kann die Differenz zweier Lösungen nur der Nullvektor sein. In diesem Fall müssen zwei mögliche Lösungen identisch sein.
 
@@ -266,17 +266,17 @@ gegeben.
 Je nach Anzahl der Gleichungen und Unbekannten heißt das Gleichungssystem
 
 \begin{itemize}
-  \item \textbf{unterbestimmt}, wenn es mehr Unbekannte als Gleichungen gibt,
+  \item unterbestimmt, wenn es mehr Unbekannte als Gleichungen gibt,
   also \(n>m\),
-  \item \textbf{quadratisch}, wenn es ebenso viele Unbekannte wie Gleichungen
+  \item quadratisch, wenn es ebenso viele Unbekannte wie Gleichungen
   gibt, also \(n=m\),
-  \item \textbf{überbestimmt}, wenn es mehr Gleichungen als Unbekannte gibt,
+  \item überbestimmt, wenn es mehr Gleichungen als Unbekannte gibt,
   also \(m>n\).
 \end{itemize}
 
 Allein aus dieser Einteilung lässt sich im Allgemeinen noch nicht entscheiden, ob ein konkretes Gleichungssystem lösbar ist. Dafür müssen die Gleichungen selbst untersucht werden.
 
-Das grundlegende Verfahren dafür ist das \textbf{Gaußsche Eliminationsverfahren} (\emph{Gaussian elimination}).  Seine Idee besteht darin, ein Gleichungssystem durch Äquivalenzumformungen schrittweise in eine Form zu überführen, aus der sich die Lösungen und weitere Eigenschaften des Systems leichter ablesen lassen.
+Das grundlegende Verfahren dafür ist das Gaußsche Eliminationsverfahren (\emph{Gaussian elimination}).  Seine Idee besteht darin, ein Gleichungssystem durch Äquivalenzumformungen schrittweise in eine Form zu überführen, aus der sich die Lösungen und weitere Eigenschaften des Systems leichter ablesen lassen.
 
 
 %----------------------------------------------------------
@@ -293,9 +293,9 @@ Dabei sind drei grundlegende Umformungen zulässig:
   addiert werden.
 \end{enumerate}
 
-Diese Operationen verändern die Lösungsmenge des Gleichungssystems nicht.  In Matrixdarstellung entsprechen sie den \textbf{elementaren Zeilenumformungen} (\emph{elementary row operations}).
+Diese Operationen verändern die Lösungsmenge des Gleichungssystems nicht.  In Matrixdarstellung entsprechen sie den elementaren Zeilenumformungen.
 
-Da beim Lösen eines inhomogenen Gleichungssystems auch die rechte Seite von jeder Umformung betroffen ist, werden Koeffizientenmatrix und rechte Seite gemeinsam in der \textbf{erweiterten Matrix} (\emph{augmented matrix}) zusammengefasst:
+Da beim Lösen eines inhomogenen Gleichungssystems auch die rechte Seite von jeder Umformung betroffen ist, werden Koeffizientenmatrix und rechte Seite gemeinsam in der erweiterten Matrix (\emph{augmented matrix}) zusammengefasst:
 
 \[
 A\vec x=\vec b
@@ -316,7 +316,7 @@ Jede Zeile dieser erweiterten Matrix steht weiterhin für eine Gleichung des ursp
 %----------------------------------------------------------
 \subsubsection*{Zeilenstufenform}
 
-Ziel des Gaußschen Eliminationsverfahrens ist es zunächst, durch elementare Zeilenumformungen unterhalb geeigneter führender Einträge Nullen zu erzeugen.  Dadurch entsteht schrittweise eine \textbf{Zeilenstufenform} (\emph{row echelon form}), die auch als Trapezform bezeichnet wird.
+Ziel des Gaußschen Eliminationsverfahrens ist es zunächst, durch elementare Zeilenumformungen unterhalb geeigneter führender Einträge Nullen zu erzeugen.  Dadurch entsteht schrittweise eine Zeilenstufenform (\emph{row echelon form}), die auch als Trapezform bezeichnet wird.
 
 In einer Zeilenstufenform liegen die führenden von Null verschiedenen Einträge aufeinanderfolgender Zeilen jeweils weiter rechts. Vollständig aus Nullen bestehende Zeilen stehen am unteren Ende der Matrix.  
 
@@ -528,7 +528,7 @@ Da in diesem Beispiel nur ein freier Parameter auftritt, gilt sogar
 \]
 
 \medskip
-\noindent\textbf{Erkenntnis:}
+\noindent{}Erkenntnis:
 
 Die gesamte Lösungsmenge entsteht aus einer speziellen Lösung und allen Vektoren des Kerns:
 \[
@@ -657,7 +657,7 @@ und
 \]
 
 \medskip
-\noindent\textbf{Erkenntnis:}
+\noindent{}Erkenntnis:
 
 Auch ein quadratisches Gleichungssystem muss nicht eindeutig lösbar sein.  Entscheidend ist nicht allein die Anzahl der Gleichungen und Unbekannten, sondern der Rang der Koeffizientenmatrix.
 
@@ -748,7 +748,7 @@ Damit lautet die eindeutig bestimmte Lösung
 \]
 
 \medskip
-\noindent\textbf{Erkenntnis:}
+\noindent{}Erkenntnis:
 
 In diesem Beispiel ist \(A\) quadratisch und besitzt vollen Rang:
 \[
@@ -811,7 +811,7 @@ Die rechte Seite \(\vec b\) liegt also nicht im Bild von \(A\). Für die gegebene
 \]
 
 \medskip
-\noindent\textbf{Erkenntnis:}
+\noindent{}Erkenntnis:
 
 Bei einem überbestimmten Gleichungssystem mit \(m>n\) gibt es mehr Gleichungen als Unbekannte. Ob eine Lösung existiert, hängt davon ab, ob die rechte Seite mit allen Bedingungen verträglich ist.
 
@@ -1017,8 +1017,8 @@ Vektoren benötigt, wie der Rang der Matrix angibt.
 
 Das Gaußsche Eliminationsverfahren kann auch verwendet werden, um solche
 Basisvektoren systematisch zu bestimmen. Dabei ist zu beachten, dass die
-gesuchten Vektoren als \emph{Spalten} in \(A\) stehen, während das
-Gaußverfahren mit \emph{Zeilen} arbeitet.
+gesuchten Vektoren als Spalten in \(A\) stehen, während das
+Gaußverfahren mit Zeilen arbeitet.
 
 Deshalb wird zunächst die transponierte Matrix
 \[
@@ -1074,12 +1074,12 @@ Das Gaußsche Eliminationsverfahren ist deshalb nicht nur ein Verfahren zum Lösen
 %----------------------------------------------------------
 \subsection*{Ausblick}
 
-Überbestimmte Gleichungssysteme müssen nicht lösbar sein. In vielen Anwendungen entsteht dann die Frage, ob zumindest ein Vektor gefunden werden kann, der die Gleichungen möglichst gut erfüllt. Dies führt zur \textbf{Methode der kleinsten Fehlerquadrate} (\emph{least squares}), die beispielsweise bei der linearen Regression eine
+Überbestimmte Gleichungssysteme müssen nicht lösbar sein. In vielen Anwendungen entsteht dann die Frage, ob zumindest ein Vektor gefunden werden kann, der die Gleichungen möglichst gut erfüllt. Dies führt zur Methode der kleinsten Fehlerquadrate (\emph{least squares}), die beispielsweise bei der linearen Regression eine
 zentrale Rolle spielt.
 
-Das Gaußsche Eliminationsverfahren ist ein \textbf{direktes Lösungsverfahren}. Bei exakter Arithmetik wird nach endlich vielen Eliminationsschritten eine Form erreicht, aus der sich die Lösungsstruktur bestimmen lässt. Bei numerischen Rechnungen mit Gleitkommazahlen kommen zusätzlich Rundungsfehler und Fragen der numerischen Stabilität hinzu.
+Das Gaußsche Eliminationsverfahren ist ein direktes Lösungsverfahren. Bei exakter Arithmetik wird nach endlich vielen Eliminationsschritten eine Form erreicht, aus der sich die Lösungsstruktur bestimmen lässt. Bei numerischen Rechnungen mit Gleitkommazahlen kommen zusätzlich Rundungsfehler und Fragen der numerischen Stabilität hinzu.
 
-Für sehr große lineare Gleichungssysteme können dagegen \textbf{iterative Verfahren} (\emph{iterative methods}) zweckmäßig sein.  Dabei wird ausgehend von einem Startwert eine Folge von Näherungen erzeugt, die unter geeigneten Voraussetzungen gegen die gesuchte Lösung konvergiert.
+Für sehr große lineare Gleichungssysteme können dagegen iterative Verfahren (\emph{iterative methods}) zweckmäßig sein.  Dabei wird ausgehend von einem Startwert eine Folge von Näherungen erzeugt, die unter geeigneten Voraussetzungen gegen die gesuchte Lösung konvergiert.
 
-Ein grundlegendes Beispiel ist das \textbf{Jacobi-Verfahren} (\emph{Jacobi method}). Für bestimmte Klassen quadratischer Matrizen konvergiert dieses Verfahren zur Lösung des Gleichungssystems. Eine hinreichende Bedingung ist beispielsweise strikte Diagonaldominanz der Matrix. Die Untersuchung solcher Verfahren und ihrer Konvergenzeigenschaften gehört zur numerischen Mathematik.
+Ein grundlegendes Beispiel ist das Jacobi-Verfahren. Für bestimmte Klassen quadratischer Matrizen konvergiert dieses Verfahren zur Lösung des Gleichungssystems. Eine hinreichende Bedingung ist beispielsweise strikte Diagonaldominanz der Matrix. Die Untersuchung solcher Verfahren und ihrer Konvergenzeigenschaften gehört zur numerischen Mathematik.
 

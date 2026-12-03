@@ -44,7 +44,7 @@ Multiplikationen dagegen sind einfach.
 Die zentrale Idee der Laplace-Transformation lautet daher:
 
 \begin{center}
-	\emph{Man sucht eine Darstellung, in der Ableitungen zu Multiplikationen werden.}
+	Man sucht eine Darstellung, in der Ableitungen zu Multiplikationen werden.
 \end{center}
 
 Genau das leistet die Laplace-Transformation.
@@ -58,7 +58,7 @@ Dabei betrachtet man nur Zeiten $t \ge 0$.
 Vor dem Zeitpunkt $t=0$ sei das System im Ruhezustand,
 man setzt also meist $y(t)=0$ für $t<0$.
 
-Die Laplace-Transformierte eines Signals
+Die Laplace-Transformation (\emph{Laplace transform}) ordnet einem Signal seine Laplace-Transformierte zu. Die Laplace-Transformierte eines Signals
 $y:[0,\infty)\to\mathbb C$ wird definiert als:
 \begin{defbox}{Laplace-Transformation}{ }
 	\[
@@ -70,7 +70,9 @@ $y:[0,\infty)\to\mathbb C$ wird definiert als:
 	\]
 \end{defbox}
 
-\noindent Bemerkungen:
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 	\item Das Integral muss nicht für alle $s\in\mathbb C$ existieren.
 	Der Definitionsbereich $D_Y$ ist im Allgemeinen
@@ -84,8 +86,8 @@ $y:[0,\infty)\to\mathbb C$ wird definiert als:
 
 \medskip
 
-Man sagt: Das Signal $y(t)$ liegt im \emph{Zeitbereich}.
-Seine Laplace-Transformierte $Y(s)$ liegt im \emph{Bildraum}.
+Man sagt: Das Signal $y(t)$ liegt im Zeitbereich.
+Seine Laplace-Transformierte $Y(s)$ liegt im Bildraum.
 
 Die Transformation verändert nicht das physikalische System,
 sondern nur seine Darstellung.
@@ -214,7 +216,7 @@ Das um \(a>0\) verzögerte Signal lautet damit \(H(t-a)f(t-a)\).
 \end{exabox}
 
 
-Es gibt eine für die Praxis wichtige Eigenschaft der Laplacetransformation. Um diese Eigenschaft aufzuschreiben, definieren wir die sogenannte Faltung:
+Es gibt eine für die Praxis wichtige Eigenschaft der Laplacetransformation. Um diese Eigenschaft aufzuschreiben, definieren wir die sogenannte Faltung (\emph{convolution}):
 
 \begin{defbox}{ Faltung }{ }
 Seien \(f,g: \mathbb R \to \mathbb K\). Die Faltung von \(f\) und \(g\) ist die folgende Funktion, falls sie existiert: \[ \left( f\star g\right)(t) = \int\limits_{-\infty}^{\infty} f(t-\tau)\cdot g(\tau)\,\mathrm{d}\tau\,. \] Es gilt

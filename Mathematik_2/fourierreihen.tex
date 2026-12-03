@@ -31,7 +31,7 @@
 
 Periodische Funktionen begegnen uns überall in Natur und Technik: bei der Erdrotation, beim Herzschlag, bei elektrischen Wechselspannungen oder bei Licht- und Schallwellen. Trotz sehr unterschiedlicher physikalischer Hintergründe besitzen all diese Vorgänge eine gemeinsame mathematische Struktur: Sie wiederholen sich nach einer festen Periode \(T\). Meist ist diese Periode eine Zeitdauer, sie kann jedoch ebenso gut ein Winkel oder eine räumliche Länge sein – etwa bei der Temperaturverteilung auf einem Metallring.
 
-Die elementaren Bausteine solcher periodischen Vorgänge sind \emph{harmonische Schwingungen}. Mathematisch haben sie die Form
+Die elementaren Bausteine solcher periodischen Vorgänge sind harmonische Schwingungen. Mathematisch haben sie die Form
 \[
 a\cdot \cos(\omega \cdot t)+b \cdot \sin(\omega \cdot t),
 \]
@@ -40,7 +40,7 @@ also eine Überlagerung von Sinus- und Kosinusfunktionen mit Kreisfrequenz \(\ome
 	a\cdot \cos(\omega \cdot t)+b \cdot \sin(\omega \cdot t) = c\cdot e^{i\omega \, t}+\overline c\cdot e^{-i\omega\, t}, \qquad c=\dfrac12\cdot (a-ib)\,.
 \]
 
-Viele physikalische Signale sind keine einzelnen harmonischen Schwingungen, sondern \emph{Überlagerungen} solcher Grundbausteine. Ein klassisches Beispiel ist weißes Licht.
+Viele physikalische Signale sind keine einzelnen harmonischen Schwingungen, sondern Überlagerungen solcher Grundbausteine. Ein klassisches Beispiel ist weißes Licht.
 
 \begin{exabox}{Frequenzzerlegung durch ein Prisma}{}
 \begin{minipage}{0.5\textwidth}
@@ -56,13 +56,13 @@ Genau diese Idee – ein Signal in seine Frequenzbestandteile zu zerlegen – verfol
 
 Die Fourier-Analyse beantwortet die Frage:
 \begin{center}
-\emph{Welche Sinus- und Kosinus-Anteile stecken in einem periodischen Signal \(u\)?}
+Welche Sinus- und Kosinus-Anteile stecken in einem periodischen Signal \(u\)?
 \end{center}
 
 
 \subsection{Fourierkoeffizienten}
 
-Sei \(u(t)\) ein \(T\)-periodisches Signal. Dann lautet seine Fourier-Reihe formal
+Sei \(u(t)\) ein \(T\)-periodisches Signal. Dann lautet seine Fourier-Reihe (\emph{Fourier series}) formal
 \begin{equation}\label{FR_formal}
 u(t)
 =
@@ -80,17 +80,17 @@ b_n \cdot \sin(n\cdot \omega_0 \, t)
 
 \begin{itemize}
 \item \(\frac{a_0}{2}\) ist der Gleichanteil (Mittelwert über eine Periode).
-\item Die Koeffizienten \(a_n\) und \(b_n\) sind die Amplituden der jeweiligen Kosinus- bzw. Sinusanteile.
+\item Die Fourierkoeffizienten (\emph{Fourier coefficients}) \(a_n\) und \(b_n\) sind die Amplituden der jeweiligen Kosinus- bzw. Sinusanteile.
 \end{itemize}
 
 
-Die Zahl \(\omega_0\) nennnt man die \emph{Grundkreisfrequenz} und die zugehörigen Funktionen
+Die Zahl \(\omega_0\) nennnt man die Grundkreisfrequenz und die zugehörigen Funktionen
 \[
 \cos(\omega_0 \,t)
 \quad \text{und} \quad
 \sin(\omega_0 \, t)
 \]
-heißen die \emph{Grundschwingung}. Die Grundschwingungen besitzen die kleinste Periode \(T\) und damit die kleinste im Signal vorkommende Frequenz.
+heißen die Grundschwingung. Die Grundschwingungen besitzen die kleinste Periode \(T\) und damit die kleinste im Signal vorkommende Frequenz.
 
 Multipliziert man die Grundkreisfrequenz mit einer natürlichen Zahl \(n\), so erhält man
 \[
@@ -102,7 +102,7 @@ Die Funktionen
 \quad \text{und} \quad
 \sin(n\omega_n t)
 \]
-heißen Oberschwingung, die \emph{\(n\)-te harmonische Schwingung} oder kurz die \emph{\(n\)-te Harmonische}.
+heißen Oberschwingung, die \(n\)-te harmonische Schwingung oder kurz die \(n\)-te Harmonische.
 
 Alle Harmonischen sind ebenfalls \(T\)-periodisch, durchlaufen die Periode \(T\) jedoch \(n\)-mal schneller als die Grundschwingung. Mit wachsendem \(n\) steigt also die Frequenz, während die Periode gleich bleibt.
 
@@ -110,7 +110,7 @@ Alle Harmonischen sind ebenfalls \(T\)-periodisch, durchlaufen die Periode \(T\)
 	\includegraphics[width=0.7\textwidth]{../Mathematik_2/Bilder/harmonische_schwingungen_grund_und_oberschwingung.png}
 \end{center}
 
-Die Fourier-Reihe ist eine Superposition von unendlich vielen harmonischen Schwingungen - kennt man die Grundkreisfrequenz \(\omega_0\), dann ist die Struktur der Fourier-Reihe festgelegt. Einzig die Amplituden der harmonischen Schwingungen sind variabel! Die Gesamtheit der Amplituden, also der Zahlen \(a_n\) und \(b_n\) nennt man das \emph{Spektrum} des Signals. Kennt man das Spektrum, so kennt man das Signal – genau wie beim Prisma die Kenntnis der Spektralfarben die Zusammensetzung des weißen Lichts beschreibt.
+Die Fourier-Reihe ist eine Superposition von unendlich vielen harmonischen Schwingungen - kennt man die Grundkreisfrequenz \(\omega_0\), dann ist die Struktur der Fourier-Reihe festgelegt. Einzig die Amplituden der harmonischen Schwingungen sind variabel! Die Gesamtheit der Amplituden, also der Zahlen \(a_n\) und \(b_n\) nennt man das Spektrum des Signals. Kennt man das Spektrum, so kennt man das Signal – genau wie beim Prisma die Kenntnis der Spektralfarben die Zusammensetzung des weißen Lichts beschreibt.
 
 \bigskip
 
@@ -155,7 +155,7 @@ Die harmonischen Schwingungen mit Periode \(T\) bilden bezüglich des Skalarprodu
 ein \underline{Orthonormalsystem}\randverweis{MA2-integrierbare-funktionen}. Genau hier liegt der strukturelle Kern der Fourier-Theorie.
 
 \bigskip
-\noindent \textbf{Projektionsprinzip aus der linearen Algebra}
+\noindent Projektionsprinzip aus der linearen Algebra
 \bigskip
 
 Ist \(\{\hat e_1,\dots, \hat e_n\}\) eine Orthonormalbasis eines endlichdimensionalen Vektorraums und
@@ -169,7 +169,7 @@ so gilt
 Die Koeffizienten entstehen also durch Orthogonalprojektion auf die Basisvektoren und genau dasselbe passiert im Funktionenraum.
 
 \bigskip
-\noindent \textbf{Projektionsprinzip für Fourier-Polynome}
+\noindent Projektionsprinzip für Fourier-Polynome
 \bigskip
 
 Betrachten wir ein Fourier-Polynom vom Grad \(N\)
@@ -184,7 +184,7 @@ Wenn das Projektionsprinzip gilt, dann müssten wir zeigen können, dass folgendes
 Wir kennen das Skalarprodukt und wir wissen wie \(p\) aussieht - dann haben wir alles beisammen, um diese Behauptung zu prüfen.
 
 \bigskip
-\noindent \textbf{1. Einsetzen des Polynoms und Ausnutzen der Linearität des Skalarprodukts}
+\noindent 1. Einsetzen des Polynoms und Ausnutzen der Linearität des Skalarprodukts
 \bigskip
 
 Das Skalarprodukt ist linear im ersten Argument. Daher dürfen wir die Summe auseinanderziehen:
@@ -196,7 +196,7 @@ Das Skalarprodukt ist linear im ersten Argument. Daher dürfen wir die Summe ause
 
 
 \bigskip
-\noindent \textbf{2. Eigenschaften des Orthonormalsystems ausnutzen}
+\noindent 2. Eigenschaften des Orthonormalsystems ausnutzen
 \bigskip
 
 Die Funktionen
@@ -223,7 +223,7 @@ Gleichzeitig haben wir eine konkrete Berechnungsformel für den Fourierkoeffizien
 a_3 =\textcolor{blue}{\langle p, \hat c_3\rangle} = \frac{2}{T} \cdot \int\limits_0^T p(t)\cdot \cos(\omega_3 \,t)\,\mathrm d t\,.  \]
 
 \bigskip
-\noindent \textbf{Interpretation}
+\noindent Interpretation
 \bigskip
 
 \begin{itemize}
@@ -292,12 +292,12 @@ u_T(t)=
 (\omega_0=\pi).
 \]
 
-\textbf{Gleichanteil}
+Gleichanteil
 \[
 a_0=\int\limits_0^1 1\,dt=1.
 \]
 
-\textbf{Kosinusanteile}
+Kosinusanteile
 \[
 a_n
 =
@@ -308,7 +308,7 @@ a_n
 0\,, \; n\geq 1\,.
 \]
 
-\textbf{Sinusanteile}
+Sinusanteile
 \[
 b_n
 =
@@ -342,11 +342,11 @@ b_n\cdot \sin(\omega_n\, t)
 \bigskip
 
 \begin{exabox}{Fourier-Reihe eines Signals}{}
-\textbf{Gleichanteil}
+Gleichanteil
 \[ a_0 = 1 \]
-\textbf{Spektrum}
+Spektrum
 \[ \left\{ b_{2n-1} =  \frac{2}{(2\,n-1)\,\pi}, \; n\in\mathbb N_0\right\}\,. \]
-\textbf{Fourier-Reihe}
+Fourier-Reihe
 \[
 \mathrm{FR}_u(t)
 =
@@ -364,7 +364,7 @@ b_n\cdot \sin(\omega_n\, t)
 
 Die Tatsache, dass die Fourier-Reihe \(\mathrm{FR}_n\) und das Signal \(u\) miteinander verknüpft sind, liegt auf der Hand, aber was heißt das konkret?
 \begin{center}
-	\emph{Was hat die Fourier-Reihe eines Singals \(u\) mit der dem Signal \(u\) zu tun?}
+	Was hat die Fourier-Reihe eines Singals \(u\) mit der dem Signal \(u\) zu tun?
 \end{center}
 
 Die Antwort ist: die Fourier-Reihe stellt das Signal fast überall dar:
@@ -385,8 +385,9 @@ Sei $u$ $T$-periodisch und stückweise stetig differenzierbar. Dann gilt:
 \end{figure}
 \end{theorembox}
 
-\bigskip
-\noindent{\textbf{Bemerkungen:}}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 	\item Unter Fourier-Synthese verstehen wir die Rekonstruktion eines periodischen Signals bei gegebenem Spektrum.
 	\item Das Ergebnis der Fourier-Synthese ist im Allgemeinen eine Fourier-Reihe, bricht man die Fourier-Reihe nach dem \(N\)-ten Glied ab, dann erhält man ein Fourier-Polynom.
@@ -461,7 +462,7 @@ Die komplexe Form der Fourier-Reihe ist äquivalent zur reellen Darstellung und w
 
 \subsection{Zusammenfassung}
 
-In der linearen Algebra haben wir gelernt, dass ein Vektorraum besonders übersichtlich wird, wenn wir eine \emph{Orthonormalbasis} kennen. Ist $\{\hat e_1,\dots, \hat e_n\}$ eine Orthonormalbasis des $\mathbb R^n$, so besitzt jeden Vektor $\vec v \in \mathbb R^n$ in dieser Basis eine eindeutige Darstellung und die lautet
+In der linearen Algebra haben wir gelernt, dass ein Vektorraum besonders übersichtlich wird, wenn wir eine Orthonormalbasis kennen. Ist $\{\hat e_1,\dots, \hat e_n\}$ eine Orthonormalbasis des $\mathbb R^n$, so besitzt jeden Vektor $\vec v \in \mathbb R^n$ in dieser Basis eine eindeutige Darstellung und die lautet
 
 \[
 	\vec v = \sum\limits_{k=1}^n \underbrace{ \langle v,\hat e_k\rangle}_{\displaystyle{=v_k}} \, \hat e_k\,.
@@ -483,8 +484,9 @@ Zerlegung $ \vec v = \sum\limits_{k=1}^n v_k \cdot \hat e_k $ & $\longleftrighta
 \end{tabular}
 \end{center}
 
-\bigskip
-\noindent \textbf{Bemerkungen:}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 
 \begin{itemize}
 	\item Harmonische Schwingungen spielen im Funktionenraum dieselbe Rolle wie Einheitsvektoren im $\mathbb R^n$.
@@ -495,7 +497,7 @@ Zerlegung $ \vec v = \sum\limits_{k=1}^n v_k \cdot \hat e_k $ & $\longleftrighta
 \end{itemize}
 
 \bigskip
-\noindent \textbf{Formeln kompakt:}
+\noindent Formeln kompakt:
 
 \begin{theorembox}{Fourier-Reihe}{}
 \begin{itemize}

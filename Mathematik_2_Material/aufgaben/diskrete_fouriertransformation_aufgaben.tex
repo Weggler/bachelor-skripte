@@ -67,7 +67,7 @@ Regeln und Beispiele zu diesen Aufgaben finden Sie im Skript. Die Lösungen finde
 \end{exabox}
 
 \begin{exabox}[Interpolationseigenschaft]
-	Gegeben sind \(N\) Samples \(\left( t_n, f_n\right), \; n=0,\cdots,N-1,\) eines \(T\)-periodischen Signals \(f\). Zeigen Sie, dass die DFT ein Fourierpolynom definiert, das alle Samples interpoliert.
+	Gegeben sind \(N\) Messpunkte \(\left( t_n, f_n\right), \; n=0,\cdots,N-1,\) eines \(T\)-periodischen Signals \(f\). Zeigen Sie, dass die DFT ein Fourierpolynom definiert, das alle Messpunkte interpoliert.
 \end{exabox}
 
 \begin{exabox}[DFT per Hand]
@@ -75,17 +75,17 @@ Regeln und Beispiele zu diesen Aufgaben finden Sie im Skript. Die Lösungen finde
 	\[ f: t\mapsto 5 + 2\cos(2\pi t - \pi/2) + 3\cos(4\pi t) \]
 	wird pro Sekunde vier Mal abgetastet.
 	\begin{itemize}
-		\item[(a)] Bestimmen Sie die Samples, die in einer Sekunde gemessen werden.
+		\item[(a)] Bestimmen Sie die Messpunkte, die in einer Sekunde gemessen werden.
 		\item[(b)] Bestimmen Sie die diskrete Fourier-Transformation und zeigen Sie, dass sich die diskrete Founier-Transformation als Matrix-Vektor-Multiplikation schreiben läßt.
 		\item[(c)] Wie läßt sich das Ergebnis interpretieren?
 	\end{itemize}
 \end{exabox}
 
 \begin{exabox}[Matlab: Diskrete Fouriertransformation (DT)] % p.428 16.11 standard
-	Gegeben ist das Signal \[ f: t\mapsto  \cos\left(2\pi \cdot \dfrac{25}{2} \cdot t\right) + \cos\left( 2\pi \cdot 25 \cdot t\right)\,. \] Generieren Sie \(64\) Samples mit Schrittweite \(\Delta t = 0.01\, \mathrm{s}\).
+	Gegeben ist das Signal \[ f: t\mapsto  \cos\left(2\pi \cdot \dfrac{25}{2} \cdot t\right) + \cos\left( 2\pi \cdot 25 \cdot t\right)\,. \] Generieren Sie \(64\) Messpunkte mit Schrittweite \(\Delta t = 0.01\, \mathrm{s}\).
 	\begin{itemize}
 		\item[(a)] Bestimmen Sie die Abtastrate \(f_s\), die Zeitspanne der Aufzeichnung \(t_n\), die Nyquist Freqzenz \(f_{\max}\) und die minimale detektierbare Frequenz \(f_{\min}\).
-		\item[(b)] Bestimmen Sie mit Hilfe der Matlab Funktion \(\verb-fft-\) die diskrete Fouriertransformation ausgehend von den \(64\) Samples und plotten Sie das Spektrum.
+		\item[(b)] Bestimmen Sie mit Hilfe der Matlab Funktion \(\verb-fft-\) die diskrete Fouriertransformation ausgehend von den \(64\) Messpunkte und plotten Sie das Spektrum.
 	\end{itemize}
 \end{exabox}
 
@@ -97,23 +97,23 @@ Regeln und Beispiele zu diesen Aufgaben finden Sie im Skript. Die Lösungen finde
 		\end{array}
 	\]
 	\begin{itemize}
-		\item[(a)] Betrachten Sie das Signal \(f_1\) und generieren Sie \(8\) äquidistante Samples auf dem Intervall \([0,3)\). Bestimmen Sie mit Hilfe der Matlab Funktion \(\verb-fft-\) das periodische Spektrum des diskreten Signals. Illustrieren Sie das Ergebnis der DFT wie folgt:
+		\item[(a)] Betrachten Sie das Signal \(f_1\) und generieren Sie \(8\) äquidistante Messpunkte auf dem Intervall \([0,3)\). Bestimmen Sie mit Hilfe der Matlab Funktion \(\verb-fft-\) das periodische Spektrum des diskreten Signals. Illustrieren Sie das Ergebnis der DFT wie folgt:
 			\begin{itemize}
 				\item Visualisieren Sie das Spektrum, das die DFT liefert mit Hilfe von zwei Bildern:
 					\begin{itemize}
 						\item[(i)] Zeichnen Sie die Amplituden \(a_k\) in Abhängigkeit der diskreten Frequenzen, also \( f_k \mapsto a_k\,, \; k=1,\cdots,4\,.\)
 						\item[(ii)] Zeichnen Sie die Amplituden \(b_k\) in Abhängigkeit der diskreten Frequenzen, also \( f_k \mapsto b_k\,, \; k=1,\cdots,4\,.\)
 						\end{itemize}
-					\item Visualisieren Sie die Güte der DFT, in dam Sie das Signal \(f_1\), das durch die DFT definierte Fourierpolynom \(g_1\) und die Samples zusammen im Intervall \([0,3]\) zeichnen.
+					\item Visualisieren Sie die Güte der DFT, in dam Sie das Signal \(f_1\), das durch die DFT definierte Fourierpolynom \(g_1\) und die Messpunkte zusammen im Intervall \([0,3]\) zeichnen.
 			\end{itemize}
-		\item[(b)] Betrachten Sie nun das Signal \(f_2\) und generieren Sie \(8\) äquidistante Samples auf dem Intervall \([0,3)\). Bestimmen Sie mit Hilfe der Matlab Funktion \(\verb-fft-\) das periodische Spektrum des diskreten Signals.
+		\item[(b)] Betrachten Sie nun das Signal \(f_2\) und generieren Sie \(8\) äquidistante Messpunkte auf dem Intervall \([0,3)\). Bestimmen Sie mit Hilfe der Matlab Funktion \(\verb-fft-\) das periodische Spektrum des diskreten Signals.
 			\begin{itemize}
 				\item Visualisieren Sie das Spektrum, das die DFT liefert mit Hilfe von zwei Bildern:
 					\begin{itemize}
 						\item[(i)] Zeichnen die Amplituden \(a_k\) in Abhängigkeit der diskreten Frequenzen, also \( f_k \mapsto a_k\,, \; k=1,\cdots,4\,.\)
 						\item[(ii)] Zeichnen die Amplituden \(b_k\) in Abhängigkeit der diskreten Frequenzen, also \( f_k \mapsto b_k\,, \; k=1,\cdots,4\,.\)
 						\end{itemize}
-					\item Visualisieren Sie die Güte der DFT, in dam Sie das Signal \(f_2\), das durch die DFT definierte Fourierpolynom \(g_2\) und die Samples zusammen im Intervall \([0,3]\) zeichnen.
+					\item Visualisieren Sie die Güte der DFT, in dam Sie das Signal \(f_2\), das durch die DFT definierte Fourierpolynom \(g_2\) und die Messpunkte zusammen im Intervall \([0,3]\) zeichnen.
 			\end{itemize}
 		\item[(c)] Wie läßt sich erklären, dass die beiden Spektren so unterschiedlich sind?
 	\end{itemize}
@@ -122,6 +122,6 @@ Regeln und Beispiele zu diesen Aufgaben finden Sie im Skript. Die Lösungen finde
 \begin{exabox}[Matlab: Experiment: DFT gestörte Daten] % p.428 16.12 noise
 	Betrachten Sie das folgende periodische Signal
 	\[ f: \mathbb R\to \mathbb R,  t\mapsto \cos(10\cdot t) + \sin(3\cdot t) \]
-	und generieren Sie \(64\) äquidistante Samples auf dem Intervall \([0,2\pi)\). Verändern Sie die exakten Daten durch Hinzuaddieren einer Zufallszahl mit Hilfe von \verb-randn-. Bestimmen Sie mit \verb-fft- die DFT der gestörten Daten und plotten Sie das Ergebnis.
+	und generieren Sie \(64\) äquidistante Messpunkte auf dem Intervall \([0,2\pi)\). Verändern Sie die exakten Daten durch Hinzuaddieren einer Zufallszahl mit Hilfe von \verb-randn-. Bestimmen Sie mit \verb-fft- die DFT der gestörten Daten und plotten Sie das Ergebnis.
 \end{exabox}
 

@@ -9,7 +9,7 @@
     \textbf{Lernziele} & \\[.5\normalbaselineskip]
     \tabitem aus gleichmäßig abgetasteten Signalwerten diskrete Fourierkoeffizienten berechnen & \\
     \tabitem die Rolle der $N$-ten Einheitswurzeln $W_N$ in der DFT erklären & \\
-    \tabitem aus gegebenen Fourierkoeffizienten die Samples mittels iDFT rekonstruieren & \\
+    \tabitem aus gegebenen Fourierkoeffizienten die Messpunkte mittels iDFT rekonstruieren & \\
     \tabitem die DFT als lineare Abbildung $\mathbb C^N\to\mathbb C^N$ in Matrixform darstellen & \\[.5\normalbaselineskip]
     \midrule
     \textbf{Voraussetzungen} & \\[.5\normalbaselineskip]
@@ -25,7 +25,7 @@
 \hrule
 \fi
 
-Aus dem vorigen Abschnitt wissen wir, dass man für eine periodische, stückweise stetig differenzierbare Funktion \(u\) durch Fourier-Analyse (\emph{Fourier analysis}) ein Spektrum bestimmen kann: anhand des Spektrums lässt sich ablesen, welche harmonischen Schwingungen zum Signal \(f\) beitragen. In der Praxis liegen Signale aber oft nur diskret abgetastet, schlussendlich also als Menge von Messpunkten \(\left\{ \left( t_n, u_n\right), \; n=0,\cdots,N-1\right\} \), vor.
+Aus dem vorigen Abschnitt wissen wir, dass man für eine periodische, stückweise stetig differenzierbare Funktion \(u\) durch Fourier-Analyse ein Spektrum bestimmen kann: anhand des Spektrums lässt sich ablesen, welche harmonischen Schwingungen zum Signal \(f\) beitragen. In der Praxis liegen Signale aber oft nur diskret abgetastet, schlussendlich also als Menge von Messpunkten \(\left\{ \left( t_n, u_n\right), \; n=0,\cdots,N-1\right\} \), vor.
 
 \begin{exabox}{Ausganglage}{ }
 \begin{minipage}{0.3\textwidth}
@@ -45,9 +45,9 @@ Um diese Frage zu beantworten gehen wir zurück zu dem, was wir wissen:
 
 \subsection{Diskrete Fourierkoeffizienten}
 
-Nehmen wir an, dass wir eine \(T\)-periodische Funktion \(u\) im Intervall \([ 0,T) \) in gleichmäßigem zeitlichen Abstand abtasten. Die Menge an resultierenden Messpunkte nennt man Samples. Ein Sample besteht aus dem Aufnahmezeitpunkt und dem Messwert. Liegen \(N\) Messpunkte vor, dann kann man sie nummerieren und wie folgt beschreiben:
-\[ \begin{array}{rcl}  n& =&0,\cdots,N-1: \\ \textnormal{Sample Nummer } n &:&  \left( t_n, u_n\right) \quad \textnormal{mit} \quad \begin{cases} t_n &= n\cdot h\,, \quad h =\dfrac{T}{N}\,, \\ u_n &= u(t_n)\,. \end{cases} \end{array} \]
-Mit den \(N\) Samples kann man die Integrale \eqref{ck_1} zwar nicht exakt, aber näherungsweise berechnen [approximieren], beispielsweise durch die einfachste numerische Integrationsformel: die Rechteckformel.
+Nehmen wir an, dass wir eine \(T\)-periodische Funktion \(u\) im Intervall \([ 0,T) \) in gleichmäßigem zeitlichen Abstand abtasten. Die resultierenden Messpunkte (\emph{samples}) bestehen jeweils aus dem Aufnahmezeitpunkt und dem Messwert. Liegen \(N\) Messpunkte vor, dann kann man sie nummerieren und wie folgt beschreiben:
+\[ \begin{array}{rcl}  n& =&0,\cdots,N-1: \\ \textnormal{Messpunkt Nummer } n &:&  \left( t_n, u_n\right) \quad \textnormal{mit} \quad \begin{cases} t_n &= n\cdot h\,, \quad h =\dfrac{T}{N}\,, \\ u_n &= u(t_n)\,. \end{cases} \end{array} \]
+Mit den \(N\) Messpunkte kann man die Integrale \eqref{ck_1} zwar nicht exakt, aber näherungsweise berechnen [approximieren], beispielsweise durch die einfachste numerische Integrationsformel: die Rechteckformel.
 
 \vspace{0.2cm}
 \begin{center}
@@ -63,9 +63,9 @@ also
 		\end{array}
 		\end{equation*}
 
-		Für \(N\) gegebene Samples \( \{ (t_n, u_n)\}_{n=0}^{N-1} \) definieren wir die  \textbf{diskreten Fourierkoeffizienten} wie folgt:\footnote{entsprechend der Definition von Matlab!}
+		Für \(N\) gegebene Messpunkte \( \{ (t_n, u_n)\}_{n=0}^{N-1} \) definieren wir die  diskreten Fourierkoeffizienten wie folgt:\footnote{entsprechend der Definition von Matlab!}
 		\[\tilde c_{\textcolor{darkgreen}{k}} : = \sum\limits_{n=0}^{N-1} u_n \cdot \left( \left( \textcolor{blue}{ e^{-i\, \frac{2\pi}{N}} } \right)^{\textcolor{darkgreen}{k}} \right)^{n} = \sum\limits_{n=0}^{N-1} u_n \cdot \left( \left(\textcolor{blue}{ W_N }\right)^{\textcolor{darkgreen}{k}} \right)^{n}\,.\]
-		Man könnte meinen, dass das Spektrum wie im kontinuierlichen Fall \textcolor{darkgreen}{unendlich} ist, aber das ist nicht so. Bei Vorgabe von \(N\) Samples werden nur maximal \(N\) signifikant verschiedene diskrete Fourierkoeffizienten aus dem Signal detektiert: \[ \tilde c_{\textcolor{darkgreen}{k}} \quad \textnormal{mit} \quad \textcolor{darkgreen}{k=0,\cdots,N-1} \,.\]
+		Man könnte meinen, dass das Spektrum wie im kontinuierlichen Fall \textcolor{darkgreen}{unendlich} ist, aber das ist nicht so. Bei Vorgabe von \(N\) Messpunkte werden nur maximal \(N\) signifikant verschiedene diskrete Fourierkoeffizienten aus dem Signal detektiert: \[ \tilde c_{\textcolor{darkgreen}{k}} \quad \textnormal{mit} \quad \textcolor{darkgreen}{k=0,\cdots,N-1} \,.\]
 
 		Und warum? Um das zu verstehen, machen wir einen Ausflug in die komplexen Zahlen. Sucht man alle komplexe Lösungen der Gleichung \(z^N=1\), dann findet man, dass es genau \(N\) signifikant verschiedene gibt. Man nennt die Lösungen die \(N\).ten Einheitswurzeln und es sind Potenzen der Zahl \(\textcolor{blue}{ W_N}\):
 		\[ \begin{array}{l c rcl} \mbox{Gleichung:} && z^N &=& 1\\[2ex] \mbox{Polardarstellung:} & \Leftrightarrow &  |z|^N \cdot e^{-i\, N\cdot\mathrm{arg}(z)} &=& 1 \cdot e^{-i\, 2\pi \cdot k } \quad \Leftrightarrow  \left\{ \begin{array}{rcl} |z| &=& 1 \,,\\[2ex] \mathrm{arg}(z) &=& -k\,2\pi/N\,. \end{array}\right. \\[3ex] \mbox{Lösungen:} & \Rightarrow & z &=&  \textcolor{blue}{e^{-i\, 2\pi/N \, k}} = \left( \textcolor{blue}{W_N}  \right)^{\textcolor{darkgreen}{k}}, \; \textcolor{darkgreen}{ k=1,\cdots,N-1}\,.  \end{array}\]
@@ -98,7 +98,7 @@ Es gibt also nur \(N\) unterschiedliche Zahlen der Bauart \( W_N^k\) und genau d
 \end{minipage}
 \begin{minipage}{0.6\textwidth}
 	\begin{itemize}
-		\item Es liegen \(N\) Samples vor.
+		\item Es liegen \(N\) Messpunkte vor.
 		\item Das Spektrum umfasst \(N\) Fourierkoeffizienten:  \[ \tilde c_k =  \sum\limits_{n=0}^{N-1} u_n \cdot W_N^{k\,n}\,,\; k=0,\cdots,N-1\,.\]
 	\end{itemize}
 \end{minipage}
@@ -116,7 +116,7 @@ Bei gegebener DFT (gegebenem Spektrum) lässt sich ein Fourierpolynom definieren.
 \begin{equation}\label{diskretes_fourier_polynom}
 	\mbox{Fourier-Synthese}: \; \left\{ \tilde c_k,\, k=0,\cdots,N-1\right\} \mapsto  g(t) = \dfrac1N \cdot \sum\limits_{k=0}^{N-1} \tilde c_k\cdot  e^{i \,\omega_k \, t }\,, \quad \omega_k = k\cdot \dfrac{2\pi}{T}\,.
 \end{equation}
-Das Fourierpolynom \(g\) \textbf{interpoliert} die gegebenen \(N\) Samples und das bedeutet\marginpar{{\small Aufgabe}} \[\mbox{Interpolationseigenschaft:} \quad g(t_n) = u_n \; \textnormal{für alle } n=0,\cdots,N-1\,. \] Die Interpolationseigenschaft lässt sich auch wie folgt lesen: eine DFT definiert ein Fourierpolynom \(g\), aus dem man die Messwerte im Zeitbereich generieren oder zurückgewinnen kann. Es ergibt sich die Umkehrabbildung zur DFT \eqref{MA2-dft}, man nennt sie die inverse Diskrete Fouriertransformation (\emph{inverse discrete Fourier transform}, iDFT): \[\begin{array}{l rcl} \mbox{Interpolationseigenschaft:} & u_n &=& g(t_n) \\[2ex] t_n \mbox{ in } g \mbox{ einsetzen:} & &=& \dfrac{1}{N} \cdot \sum\limits_{k=0}^{N-1}\tilde c_k\cdot  e^{i\, k \,\frac{2\pi}{T} \,  t_n} \\[2ex] t_n=n\cdot \frac{T}{N} \mbox{ ersetzen:} & &=& \dfrac1N \cdot \sum\limits_{k=0}^{N-1} \tilde c_k \cdot  e^{i \,\frac{2\pi}{T} \, k \, n \cdot \frac{T}{N} } \\ \mbox{vereinfachen:} & &=&  \dfrac1N \cdot \sum\limits_{k=0}^{N-1} \tilde c_k \cdot \left( \textcolor{blue}{ e^{-i \, \frac{2\pi}{N} }} \right)^{-k \, n } \\ W_N \mbox{ identifizieren:} &  &=&  \dfrac1N \cdot \sum\limits_{k=0}^{N-1} \tilde c_k \cdot \textcolor{blue}{ W_N}^{-k\, n }\,. \end{array} \]
+Das Fourierpolynom \(g\) interpoliert die gegebenen \(N\) Messpunkte und das bedeutet\marginpar{{\small Aufgabe}} \[\mbox{Interpolationseigenschaft:} \quad g(t_n) = u_n \; \textnormal{für alle } n=0,\cdots,N-1\,. \] Die Interpolationseigenschaft lässt sich auch wie folgt lesen: eine DFT definiert ein Fourierpolynom \(g\), aus dem man die Messwerte im Zeitbereich generieren oder zurückgewinnen kann. Es ergibt sich die Umkehrabbildung zur DFT \eqref{MA2-dft}, man nennt sie die inverse Diskrete Fouriertransformation (iDFT): \[\begin{array}{l rcl} \mbox{Interpolationseigenschaft:} & u_n &=& g(t_n) \\[2ex] t_n \mbox{ in } g \mbox{ einsetzen:} & &=& \dfrac{1}{N} \cdot \sum\limits_{k=0}^{N-1}\tilde c_k\cdot  e^{i\, k \,\frac{2\pi}{T} \,  t_n} \\[2ex] t_n=n\cdot \frac{T}{N} \mbox{ ersetzen:} & &=& \dfrac1N \cdot \sum\limits_{k=0}^{N-1} \tilde c_k \cdot  e^{i \,\frac{2\pi}{T} \, k \, n \cdot \frac{T}{N} } \\ \mbox{vereinfachen:} & &=&  \dfrac1N \cdot \sum\limits_{k=0}^{N-1} \tilde c_k \cdot \left( \textcolor{blue}{ e^{-i \, \frac{2\pi}{N} }} \right)^{-k \, n } \\ W_N \mbox{ identifizieren:} &  &=&  \dfrac1N \cdot \sum\limits_{k=0}^{N-1} \tilde c_k \cdot \textcolor{blue}{ W_N}^{-k\, n }\,. \end{array} \]
 
 \begin{theorembox}{Inverse Diskrete Fouriertransformation}{ }
 \begin{minipage}{0.4\textwidth}
@@ -125,14 +125,14 @@ Das Fourierpolynom \(g\) \textbf{interpoliert} die gegebenen \(N\) Samples und d
 \begin{minipage}{0.6\textwidth}
 	\begin{itemize}
 		\item Es liegt eine DFT mit \(N\) Fourierkoeffizienten vor.
-		\item Es gibt hierzu \(N\) eindeutige Samples:
+		\item Es gibt hierzu \(N\) eindeutige Messpunkte:
 		\[ u_n = \dfrac{1}{N}\cdot \sum\limits_{k=0}^{N-1} \tilde c_k \cdot W_N^{-k\,n}\,,\; n=0,\cdots,N-1\,.\]
 	\end{itemize}
 \end{minipage}
 
 \vspace{0.4cm}
 
-Die inverse diskrete Fouriertransformation (\emph{inverse discrete Fourier transform}, iDFT) lautet:
+Die inverse diskrete Fouriertransformation (iDFT) lautet:
 
 \begin{equation}\label{MA2-idft}
 \mbox{iDFT}: \left\{ \tilde c_k, k=0,\cdots,N-1\right\} \mapsto \left\{ u_n,\, n=0,\cdots,N-1\right\}, \; u_n = \dfrac{1}{N}\cdot \sum\limits_{k=0}^{N-1} \tilde c_k \cdot W_N^{-k\,n} \,. \end{equation}
@@ -145,9 +145,9 @@ Die iDFT ist die inverse der DFT, ensprechend bildet sie vom Frequenzbereich in 
 		\includegraphics[width=\textwidth]{../Mathematik_2/Bilder/dft_idft_und_interpolierendes_fourierpolynom.png}
 	\end{center}
 	\begin{itemize}
-		\item[(a)] Das Bild zeigt die Samples im Zeitbereich.
+		\item[(a)] Das Bild zeigt die Messpunkte im Zeitbereich.
 		\item[(b)] Das Bild zeigt die DFT mit reellen Koeffizienten: \(a_k, 1\leq k \leq 4\) und \(b_k, \; 1\leq k \leq 4\).
-		\item[(c)] Das Bild zeigt das resultierende Fourierpolynom, das Ausgangssignal und die Samples.
+		\item[(c)] Das Bild zeigt das resultierende Fourierpolynom, das Ausgangssignal und die Messpunkte.
 	\end{itemize}
 	\begin{itemize}
 		\item[(a)] \(\Rightarrow\) (b) Berechnung des Frequenzspektrums durch DFT.
@@ -155,11 +155,11 @@ Die iDFT ist die inverse der DFT, ensprechend bildet sie vom Frequenzbereich in 
 		\item[(c)] \(\Rightarrow\) In dem Beispiel detektiert die DFT alle im Signal vorhandenen Frequenzen exakt: \(f \equiv g\).
 	\end{itemize}
 \end{exabox}
-\bigskip
+\vspace{0.2cm}
 
-{\noindent \textbf{Bemerkungen:}}
+\textbf{Bemerkungen:}
 	\begin{itemize}
-		\item Welche diskreten Kreisfrequenzen für gegebene Samples detektiert werden können, ist a-priori bekannt.
+		\item Welche diskreten Kreisfrequenzen für gegebene Messpunkte detektiert werden können, ist a-priori bekannt.
 \item Es gibt keine einheitliche Definition für DFT und iDFT bezüglich der Skalierung. Genauso wie bei der Fouriertransformation kann man die Formel auch symmetrisieren.
 		\item Man kann anstatt der komplexen Fourierkoeffizienten die reellen Fourierkoeffizienten \(a_k\) und \(b_k\) und entsprechend das reelle Fourierpolynom betrachten.
 \end{itemize}
@@ -171,12 +171,14 @@ Die Diskrete Fouriertransformation ist die Abbildung, die dem Vektor \(\vec u\) 
 	\tilde c_k &=& \sum\limits_{n=0}^{N-1} W_N^{k\, n} \cdot u_n = \left( W_N^{k\cdot 0}, W_N^{k\cdot 1}, \cdots, W_N^{k\cdot (N-1)} \right) \left( \begin{array}{c} u_0\\u_1 \\\vdots \\ u_{N-1} \end{array}\right)\\[2ex]
 	&\Rightarrow& \left( \begin{array}{c} \tilde c_0 \\ \tilde c_1 \\ \vdots \\ \tilde c_{N-1} \end{array}\right) = \left( \begin{array}{llll} W_N^{0} & W_N^{0} & \cdots & W_N^{0} \\ W_N^{0} & W_N^{1} & \cdots & W_N^{(n-1)} \\ \vdots & \vdots & \ddots & \vdots \\ W_N^{0} & W_N^{(N-1)} & \cdots & W_N^{(N-1)^2} \end{array}\right) \left(\begin{array}{c} u_0 \\u_1 \\ \vdots \\u_{N-1}\end{array}\right)\,.
 \end{eqnarray*}
-Die DFT ist also die folgende, \textbf{lineare Abbildung}
+Die DFT ist also die folgende, lineare Abbildung
 \[
 \textnormal{DFT:}\quad \mathbb C^N \to \mathbb C^N, \; \vec u \mapsto \vec c = T_N \vec u\,, \quad (T_N)_{kl} = \left( W_N\right)^{kl}, \; k,l=0,\cdots,N-1\,.
 \]
 
-\noindent \textbf{Bemerkungen:}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 	\item \(T_N\) nennt man Matrix der Diskreten Fouriertransformation der Ordnung \(N\).
 	\item \(T_N\) ist regulär und das heißt, dass durch die Multiplikation \(T_N \, \vec u\) ein Basiswechsel passiert.
@@ -184,11 +186,11 @@ Die DFT ist also die folgende, \textbf{lineare Abbildung}
 \end{itemize}
 
 
-Die DFT Matrix \(T_2\) lautet \[ T_2 = \left( \begin{array}{cc} W_2^0  & W_2^0 \\  W_2^0 & W^1_2 \end{array}\right) = \left( \begin{array}{cc} 1 & 1 \\ 1 & -1 \end{array}\right)\,.\] Für \(2\) Samples, also ein Messsignal \(\vec u\in \mathbb C^2\), ist die DFT: \[ \left(\begin{array}{c} \tilde c_0 \\ \tilde c_1\end{array}\right) = \left( \begin{array}{cc} 1 & 1 \\ 1 & -1 \end{array}\right)\, \left( \begin{array}{c} u_0 \\ u_1 \end{array}\right) \,. \]
+Die DFT Matrix \(T_2\) lautet \[ T_2 = \left( \begin{array}{cc} W_2^0  & W_2^0 \\  W_2^0 & W^1_2 \end{array}\right) = \left( \begin{array}{cc} 1 & 1 \\ 1 & -1 \end{array}\right)\,.\] Für \(2\) Messpunkte, also ein Messsignal \(\vec u\in \mathbb C^2\), ist die DFT: \[ \left(\begin{array}{c} \tilde c_0 \\ \tilde c_1\end{array}\right) = \left( \begin{array}{cc} 1 & 1 \\ 1 & -1 \end{array}\right)\, \left( \begin{array}{c} u_0 \\ u_1 \end{array}\right) \,. \]
 
 Die DFT Matrix \(T_4\) lautet \[ T_4 = \left( \begin{array}{cccc} W_4^0 &  W_4^0 & W_4^0  & W_4^0 \\ W_4^0 & W^1_4 & W_4^2 & W_4^3  \\ W_4^0 & W_4^2 & W_4^4 & W_4^6  \\   W_4^0  & W_4^3 & W_4^6 & W_4^9\end{array}\right) = \left( \begin{array}{cccc} 1 & 1 & 1 & 1 \\ 1&-i&-1&i \\ 1 & -1 & 1 & -1  \\ 1 & i & -1 & -i\end{array}\right) \]
 
-Für \(4\) Samples, also ein Messsignal \(\vec u\in \mathbb C^2\), ist die DFT:
+Für \(4\) Messpunkte, also ein Messsignal \(\vec u\in \mathbb C^2\), ist die DFT:
 \[
 		\vec c  = \left( \begin{array}{rrrr} 1 & 1 & 1 & 1 \\ 1& -i& -1 & i \\ 1 & -1 & 1 & -1  \\ 1 & i & -1 & -i \end{array}\right) \, \left( \begin{array}{c} {u_{0}} \\ u_{1}\\ {u_{2}} \\u_{3} \end{array}\right)\]
 

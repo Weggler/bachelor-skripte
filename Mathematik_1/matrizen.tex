@@ -33,7 +33,7 @@
 %----------------------------------------------------------
 \subsection{Was ist eine Matrix?}
 
-Eine \textbf{Matrix} (\emph{matrix}) ordnet Zahlen in Zeilen und Spalten an. Die rechteckige Anordnung ermöglicht es, mehrere zusammengehörige Zahlen in einem einzigen mathematischen Objekt zusammenzufassen.
+Eine Matrix (\emph{matrix}) ordnet Zahlen in Zeilen und Spalten an. Die rechteckige Anordnung ermöglicht es, mehrere zusammengehörige Zahlen in einem einzigen mathematischen Objekt zusammenzufassen.
 
 Eine Matrix mit \(m\) Zeilen und \(n\) Spalten heißt \(m\times n\)-Matrix. Für reelle Einträge wird die Menge aller solcher Matrizen mit \(\mathbb R^{m\times n}\) bezeichnet, für komplexe Einträge entsprechend mit \(\mathbb C^{m\times n}\).
 
@@ -49,14 +49,14 @@ A=
 \end{array}
 \right)
 \]
-besitzt zwei \textbf{Zeilen} (\emph{rows}) und drei \textbf{Spalten} (\emph{columns}). Sie ist damit eine
+besitzt zwei Zeilen und drei Spalten. Sie ist damit eine
 \(2\times3\)-Matrix und ein Element von \(\mathbb R^{2\times3}\).
 
 Für Matrizen sind sowohl runde als auch eckige Klammern gebräuchlich.
 
 \end{exabox}
 
-Die einzelnen \textbf{Einträge} einer Matrix werden durch zwei Indizes bezeichnet.  Dabei gibt der erste Index die Zeile und der zweite Index die Spalte an.
+Die einzelnen Einträge einer Matrix werden durch zwei Indizes bezeichnet.  Dabei gibt der erste Index die Zeile und der zweite Index die Spalte an.
 
 \begin{exabox}{Einträge einer Matrix}{ }
 
@@ -108,7 +108,7 @@ Matrizen bilden damit ein weiteres Beispiel dafür, dass die Elemente eines Vekto
 \subsubsection*{Transposition}
 
 Eine weitere grundlegende Operation vertauscht die Rollen von Zeilen und
-Spalten. Sie heißt \textbf{Transposition} (\emph{transposition}).
+Spalten. Sie heißt Transposition.
 
 Für eine Matrix \(A\in\mathbb K^{m\times n}\) bezeichnet
 \(A^\intercal\in\mathbb K^{n\times m}\) die transponierte Matrix.
@@ -149,7 +149,7 @@ Es seien \(\mathbb V\) und \(\mathbb W\) Vektorräume über demselben Körper \(\ma
 \[
 \mathcal A:\mathbb V\to\mathbb W
 \]
-heißt \textbf{linear} (\emph{linear}), wenn für alle
+heißt linear, wenn für alle
 \(\vec x,\vec y\in\mathbb V\) und alle \(\lambda\in\mathbb K\) gilt:
 \[
 \mathcal A(\vec x+\vec y)
@@ -165,7 +165,7 @@ und
 
 \end{defbox}
 
-Die beiden Bedingungen bedeuten gemeinsam, dass eine lineare Abbildung Linearkombinationen erhält. Für \(\vec v_1,\ldots,\vec v_r\in\mathbb V\) und \(\lambda_1,\ldots,\lambda_r\in\mathbb K\) gilt daher
+Die beiden Bedingungen bedeuten gemeinsam, dass eine lineare Abbildung (\emph{linear map}) Linearkombinationen erhält. Für \(\vec v_1,\ldots,\vec v_r\in\mathbb V\) und \(\lambda_1,\ldots,\lambda_r\in\mathbb K\) gilt daher
 \[
 \mathcal A
 \left(
@@ -449,7 +449,7 @@ B(A\,\vec x)
 (B\,A)\,\vec x.
 \]
 
-Die Matrixmultiplikation beschreibt damit das \textbf{Hintereinanderausführen linearer Abbildungen}.
+Die Matrixmultiplikation beschreibt damit das Hintereinanderausführen linearer Abbildungen.
 
 \begin{defbox}{Matrix-Matrix-Multiplikation}{ }
 
@@ -546,7 +546,7 @@ beschreibt eine lineare Abbildung von \(\mathbb K^n\) nach \(\mathbb K^m\). Dabe
 
 Damit stellt sich die Frage, welche Vektoren durch die Abbildung überhaupt erreicht werden können.
 
-Die Menge aller Vektoren, die als \(A\vec x\) entstehen können, heißt \textbf{Bild} (\emph{image}) der linearen Abbildung.
+Die Menge aller Vektoren, die als \(A\vec x\) entstehen können, heißt Bild der linearen Abbildung.
 
 \begin{defbox}{Bild einer Matrix}{ }
 
@@ -582,7 +582,7 @@ Jeder Vektor im Bild ist daher eine Linearkombination der Spaltenvektoren.  Umge
 
 Das Bild einer Matrix ist somit ein Untervektorraum der Zielmenge \(\mathbb K^m\).
 
-Die Dimension dieses Untervektorraums heißt \textbf{Rang} (\emph{rank}) der Matrix.
+Die Dimension dieses Untervektorraums heißt Rang (\emph{rank}) der Matrix.
 
 \begin{defbox}{Rang einer Matrix}{ }
 
@@ -604,7 +604,7 @@ Neben der Frage, welche Vektoren durch eine lineare Abbildung entstehen können, 
 
 Welche Vektoren des Definitionsbereichs werden auf den Nullvektor \(\vec 0\) abgebildet?
 
-Die Menge dieser Vektoren heißt \textbf{Kern} (\emph{kernel}) der linearen Abbildung.
+Die Menge dieser Vektoren heißt Kern (\emph{kernel}) der linearen Abbildung.
 
 \begin{defbox}{Kern einer Matrix}{ }
 
@@ -629,7 +629,7 @@ folgt für jeden Vektor \(\vec x\)
 	A\,(\vec x+\vec v) = A\,\vec x+A\,\vec v = A\vec x.
 \]
 
-Die Dimension des Kerns heißt \textbf{Defekt} der Matrix.
+Die Dimension des Kerns heißt Defekt der Matrix.
 
 \begin{defbox}{Defekt einer Matrix}{ }
 

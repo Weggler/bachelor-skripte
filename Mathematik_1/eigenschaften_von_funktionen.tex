@@ -38,13 +38,13 @@ Eine Funktion \(f:D\to Z\) kann solche Eigenschaften auf ihrem gesamten Definiti
 
 \begin{defbox}{Eigenschaften}{ } 
 	\begin{itemize}
-		\item \textbf{Nullstellen} sind diejenigen \(x\in D\), deren zugeordneter Funktionswert null ist. 
-		\item \textbf{Asymptotisches Verhalten} ist das Verhalten der Funktionswerte für betragsmäßig große Werte von \(x\). %Im Allgemeinen beschreibt das Verhalten der Funktionswerte, wenn sich \(x\) bestimmten Grenzwerten nähert, beispielsweise \(x\to\infty\), \(x\to-\infty\) oder einer Stelle, an der die Funktion nicht definiert ist.	
-		\item \textbf{Punktsymmetrie} liegt vor, wenn der Graph von \(f\) am Koordinatenursprung \( \left( 0|0\right)\) gespiegelt erscheint.
-		\item \textbf{Achsensymmetrie} liegt vor, wenn der Graph von \(f\) an der \(y\)-Achse gespiegelt erscheint.
-		\item \textbf{Periodizität} liegt vor, wenn sich die Funktionswerte von \(f\) in einem festen Abstand wiederholen.
-		\item \textbf{Monotonie} beschreibt, ob die Funktionswerte beim Anwachsen der \(x\)-Werte nur wachsen bzw. gleich bleiben oder nur fallen bzw. gleich bleiben.	
-		\item \textbf{Umkehrbarkeit} liegt vor, wenn jedem Funktionswert eindeutig wieder der ursprüngliche Wert aus dem Definitionsbereich zugeordnet werden kann.
+		\item Nullstellen sind diejenigen \(x\in D\), deren zugeordneter Funktionswert null ist. 
+		\item Asymptotisches Verhalten ist das Verhalten der Funktionswerte für betragsmäßig große Werte von \(x\). %Im Allgemeinen beschreibt das Verhalten der Funktionswerte, wenn sich \(x\) bestimmten Grenzwerten nähert, beispielsweise \(x\to\infty\), \(x\to-\infty\) oder einer Stelle, an der die Funktion nicht definiert ist.	
+		\item Punktsymmetrie liegt vor, wenn der Graph von \(f\) am Koordinatenursprung \( \left( 0|0\right)\) gespiegelt erscheint.
+		\item Achsensymmetrie liegt vor, wenn der Graph von \(f\) an der \(y\)-Achse gespiegelt erscheint.
+		\item Periodizität liegt vor, wenn sich die Funktionswerte von \(f\) in einem festen Abstand wiederholen.
+		\item Monotonie beschreibt, ob die Funktionswerte beim Anwachsen der \(x\)-Werte nur wachsen bzw. gleich bleiben oder nur fallen bzw. gleich bleiben.	
+		\item Umkehrbarkeit liegt vor, wenn jedem Funktionswert eindeutig wieder der ursprüngliche Wert aus dem Definitionsbereich zugeordnet werden kann.
 	\end{itemize}
 \end{defbox}
 
@@ -60,21 +60,23 @@ Auf Monotonie und Umkehrbarkeit wird in den folgenden Abschnitten detailliert ei
 	\end{tabular} 
 \end{center}
 
-\noindent \textbf{Bemerkungen:} 
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 	\item Anstelle von "\,\(y\)-Wert"\, sprechen wir in Zukunft von Funktionswert. Das ist mathematisch präziser, da man unabhängig von einem Buchstaben ist :) 
-	\item Die Periodenlänge einer periodischen Funktion ist nicht eindeutig bestimmt. Besitzt eine periodische Funktion eine kleinste positive Periode, so wird diese als \textbf{Fundamentalperiode} bezeichnet. 
+	\item Die Periodenlänge einer periodischen Funktion ist nicht eindeutig bestimmt. Besitzt eine periodische Funktion eine kleinste positive Periode, so wird diese als Fundamentalperiode bezeichnet. 
 	\item Die Übersicht über die Eigenschaften ist eine Checkliste, die dabei hilft Funktionsgraphen schnell skizzieren zu können. Zusammen mit den Werkzeugen der Differentialrechnung gelangt man zur \underline{Kurvendiskussion}\randverweis{MA1-ableitungen-und-funktionsverlauf}.
 	\item Die Checkliste wird uns in dem ganzen Themenkomplex  "\,Funktionen"\, begleiten, denn mit ihr werden wir die Standardfunktionen besser verstehen lernen. 
 \end{itemize}
 
 \subsection{Monotonie}
 
-Eine Funktion \(f:D\to\mathbb R\) heißt streng monoton steigend (\emph{strictly increasing}), wenn aus \(a<b\) folgt, dass \(f(a)<f(b)\). Eine streng monoton steigende Funktion kann auf eine Ungleichung angewendet werden und das Ungleichheitszeichen ändert sich nicht:
+Eine Funktion \(f:D\to\mathbb R\) heißt streng monoton steigend, wenn aus \(a<b\) folgt, dass \(f(a)<f(b)\). Eine streng monoton steigende Funktion kann auf eine Ungleichung angewendet werden und das Ungleichheitszeichen ändert sich nicht:
 
 $$ a<b\quad\Leftrightarrow\quad f(a)<f(b). $$
 
-Bei nicht-strenger Monotonie funktioniert das nicht! Eine Funktion ist monoton steigend (\emph{increasing}), wenn für alle \(a,b\in D\) gilt:
+Bei nicht-strenger Monotonie funktioniert das nicht! Eine Funktion ist monoton steigend, wenn für alle \(a,b\in D\) gilt:
 
 $$
 a<b
@@ -84,7 +86,7 @@ $$
 
 Aus \(f(a)\le f(b)\) folgt im Allgemeinen \textbf{nicht} \(a<b\), weil beispielsweise \(f(a)=f(b)\) auf einem konstanten Abschnitt möglich ist.
 
-Entsprechend heißt \(f\) streng monoton fallend (\emph{strictly decreasing}), wenn
+Entsprechend heißt \(f\) streng monoton fallend, wenn
 
 $$
 a<b
@@ -92,7 +94,7 @@ a<b
 f(a)>f(b),
 $$
 
-und monoton fallend (\emph{decreasing}), wenn
+und monoton fallend, wenn
 
 $$
 a<b
@@ -178,10 +180,12 @@ Die mathematischen Bedingungen dafür, dass die gedrehte Figur der Graph einer Fu
 
 Soweit zur Theorie, die spannendere Frage ist: wie bestimmen wir die Abbildungsvorschrift der Umkehrfunktion (\emph{inverse function})? 
 
-\noindent{\textbf{Bemerkungen}}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
-	\item Ist \(f\) eine \textbf{diskrete}, \textbf{bijektive} Funktion, gegeben als zweispaltige Tabelle, dann erhält man die Umkehrfunktion durch Vertauschen der beiden Spalten!\marginpar{Aufgabe} Die Tabelle läßt sich nämlich einfach rückwärts lesen und man erhält wieder eine Funktion: die Umkehrfunktion  $f^{-1}:Z\to D$. Der Definitionsbereich und die Zielmenge sind gegenüber der Originalfunktion $f:D\to Z$ vertauscht. 
-	\item Ist \(f\) eine \textbf{bijektive} Funktion, deren Funktionsabbildung gegeben ist, dann erhält man die Umkehrfunktion \(f^{-1}\), indem man die Abbildungsvorschrift \( y = f(x) \) nach \(x\) auflöst. 
+	\item Ist \(f\) eine diskrete, bijektive Funktion, gegeben als zweispaltige Tabelle, dann erhält man die Umkehrfunktion durch Vertauschen der beiden Spalten!\marginpar{Aufgabe} Die Tabelle läßt sich nämlich einfach rückwärts lesen und man erhält wieder eine Funktion: die Umkehrfunktion  $f^{-1}:Z\to D$. Der Definitionsbereich und die Zielmenge sind gegenüber der Originalfunktion $f:D\to Z$ vertauscht. 
+	\item Ist \(f\) eine bijektive Funktion, deren Funktionsabbildung gegeben ist, dann erhält man die Umkehrfunktion \(f^{-1}\), indem man die Abbildungsvorschrift \( y = f(x) \) nach \(x\) auflöst. 
 \end{itemize}
 
 
@@ -214,7 +218,9 @@ Soweit zur Theorie, die spannendere Frage ist: wie bestimmen wir die Abbildungsv
 	\end{enumerate}
 \end{theorembox}
 
-	\noindent\textbf{Bemerkungen:}
+	\vspace{0.2cm}
+
+	\textbf{Bemerkungen:}
 \begin{itemize} 
 	\item Der Index $-1$ ist eine mathematische Notation -- sie hat nichts mit dem Kehrwert zu tun\footnote{Später bezeichnet $f^{42}$, dass die Funktion $f$ $42$-mal hintereinander anzuwenden ist, also $f^{42}(x)=f(f(\cdots 42-\mathrm{mal} \cdots f(x)\cdots))$. Die Notation mit $-1$ setzt diesen Gedanken fort und $f^0$ wird eingeführt als (komplizierte) Bezeichnung für die identische Abbildung: $f^0: x\mapsto x\,.$}.
 	\item Wenn man zuerst die Funktion $f$ und dann auf das Resultat davon die dazugehörige Umkehrfunktion $f^{-1}$ anwendet (oder andersherum), dann erhält man die identische Abbildung \(\mathrm{id}: x\mapsto x\):

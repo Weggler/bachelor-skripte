@@ -30,7 +30,7 @@
 \subsection{Übertragungsfunktion}
 
 In der Elektrotechnik, Informationstechnik und Regelungstechnik bezeichnet man als
-\emph{System} eine Abbildung, die einem Eingangssignal \(u(t)\) ein Ausgangssignal
+System eine Abbildung, die einem Eingangssignal \(u(t)\) ein Ausgangssignal
 \(y(t)\) zuordnet,
 \[
 u(t)\longmapsto y(t).
@@ -63,7 +63,7 @@ U(s)+(s+a)y_0+y_1.
 \end{align}
 
 Zur Beschreibung des Systemverhaltens interessiert man sich häufig ausschließlich für den Einfluss des Eingangssignals. Deshalb betrachtet man den Spezialfall der
-\emph{Nullanfangsbedingungen}\footnote{Mit Nullanfangsbedingungen ist die homogene Lösung trivial \(y_h = 0\). \(y_h\) spielt innerhalb der speziellen Lösung  des Anfangswertproblems, \(y = y_h + y_p\), keine Rolle und die Übertragungsfunktion offenbart die Charakteristik allein der partikuläre Lösung.}
+Nullanfangsbedingungen\footnote{Mit Nullanfangsbedingungen ist die homogene Lösung trivial \(y_h = 0\). \(y_h\) spielt innerhalb der speziellen Lösung  des Anfangswertproblems, \(y = y_h + y_p\), keine Rolle und die Übertragungsfunktion offenbart die Charakteristik allein der partikuläre Lösung.}
 \[
 y(0)=0,\qquad y'(0)=0.
 \]
@@ -74,7 +74,7 @@ Dann gilt
 Y(s)(s^2+as+b)=U(s),
 \]
 
-und die \textbf{Übertragungsfunktion} ist definiert als
+und die Übertragungsfunktion (\emph{transfer function}) ist definiert als
 
 \[
 H(s)=\frac{Y(s)}{U(s)}
@@ -85,13 +85,13 @@ Sie beschreibt das Eingang--Ausgangsverhalten eines linearen Systems bei Nullanf
 
 \subsection{Stabilität}
 
-Die Stabilität eines \emph{linearen zeitinvarianten} (LTI) Systems ist leicht zu analysieren. Das schauen wir uns nun an, zuvor aber noch die Definition für ein LTI-System:
+Die Stabilität eines linearen zeitinvarianten (LTI) Systems ist leicht zu analysieren. Das schauen wir uns nun an, zuvor aber noch die Definition für ein LTI-System:
 
 \begin{defbox}{Lineares zeitinvariantes System (LTI-System)}{ }
-Ein System heißt \emph{linear zeitinvariant} (LTI), wenn gilt:
+Ein System heißt linear zeitinvariant (LTI), wenn gilt:
 
 \begin{itemize}
-	\item \textbf{Linearität:}
+	\item Linearität:
 	Für alle Eingangssignale $u_1,u_2$ und Skalare $\alpha,\beta$
 	gilt
 	\[
@@ -100,7 +100,7 @@ Ein System heißt \emph{linear zeitinvariant} (LTI), wenn gilt:
 		\alpha S(u_1) + \beta S(u_2).
 	\]
 
-	\item \textbf{Zeitinvarianz:}
+	\item Zeitinvarianz:
 	Wird das Eingangssignal um $\tau$ verschoben,
 	so verschiebt sich das Ausgangssignal um denselben Betrag:
 	\[
@@ -145,7 +145,7 @@ Langzeitverhalten des Systems:
 \end{itemize}
 
 \begin{theorembox}{Polstellenkriterium (LTI)}{ }
-Ein LTI-System ist \emph{asymptotisch stabil} genau dann, wenn alle Polstellen
+Ein LTI-System ist asymptotisch stabil genau dann, wenn alle Polstellen
 von $H(s)$ in der linken Halbebene liegen:
 \[
 	\mathrm{Re}(s_k)<0\,.
@@ -277,7 +277,7 @@ Die Funktion
 H(i\omega)
 \]
 
-heißt \emph{Frequenzgang}.
+heißt Frequenzgang (\emph{frequency response}).
 
 Für eine harmonische Anregung
 

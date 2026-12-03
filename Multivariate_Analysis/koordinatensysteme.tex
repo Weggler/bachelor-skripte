@@ -22,7 +22,7 @@
 
 \section*{Leitidee}
 
-Viele Probleme zeigen eine Struktur von Zeilen und Spalten (Kristalle, Solarpanels, Manhattan, \ldots ). Für diese sind die üblichen kartesischen (\emph{cartesian}) Koordinaten gut geeignet. Viele andere Probleme weisen aber andere Symmetrien auf, insbesondere kreisförmige (Rad, Planetenbahn, \ldots ), zylinderförmige (Flasche, Tank, \ldots ) oder kugelförmige (Erde, Ballon, Tank, \ldots ) und es stellt sich heraus, dass es dafür geeignete Koordinatensysteme gibt.
+Viele Probleme zeigen eine Struktur von Zeilen und Spalten (Kristalle, Solarpanels, Manhattan, \ldots ). Für diese sind die üblichen kartesischen Koordinaten gut geeignet. Viele andere Probleme weisen aber andere Symmetrien auf, insbesondere kreisförmige (Rad, Planetenbahn, \ldots ), zylinderförmige (Flasche, Tank, \ldots ) oder kugelförmige (Erde, Ballon, Tank, \ldots ) und es stellt sich heraus, dass es dafür geeignete Koordinatensysteme gibt.
 
 \begin{exabox}{Manhatten vs Paris}{ }
 	\centering
@@ -34,7 +34,7 @@ Wählt man Koordinatensysteme, die der Problemstellung angepasst sind, dann könne
 
 \section{Polarkoordinaten}
 
-Polarkoordinaten (\emph{polar coordinates}) kennen wir schon von den komplexen Zahlen: Statt einen Punkt im $\mathbb R^2$ als $(x,y)$ zu bestimmen, gibt man seinen Abstand $r$ vom Ursprung und den positiven oder negativen Winkel Azimut (\emph{azimuth}) $\varphi$ zur $x$-Achse an:
+Polarkoordinaten kennen wir schon von den komplexen Zahlen: Statt einen Punkt im $\mathbb R^2$ als $(x,y)$ zu bestimmen, gibt man seinen Abstand $r$ vom Ursprung und den positiven oder negativen Winkel Azimut $\varphi$ zur $x$-Achse an:
 
 \begin{theorembox}{Polarkoordinaten $(r,\varphi)$}{ }
 	\begin{minipage}{0.4\textwidth}
@@ -61,7 +61,9 @@ Polarkoordinaten (\emph{polar coordinates}) kennen wir schon von den komplexen Z
 \end{minipage}
 \end{theorembox}
 
-\noindent Bemerkungen:\randverweis{MA1-komplexe-zahlen-grundlagen}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}\randverweis{MA1-komplexe-zahlen-grundlagen}
 \begin{itemize}
 	\item der Winkel $\varphi$ ist nur bis auf ein Vielfaches von $2\pi$ bestimmt!
 	\item für $r=0$ ist der Winkel beliebig!
@@ -69,7 +71,7 @@ Polarkoordinaten (\emph{polar coordinates}) kennen wir schon von den komplexen Z
 
 \section{Zylinderkoordinaten}
 
-Man gibt zu den Polarkoordinaten in der $xy$-Ebene die übliche $z$-Achse dazu und hat damit ein Koordinatensystem für den $\mathbb R^3$, die Zylinderkoordinaten (\emph{cylindrical coordinates}):
+Man gibt zu den Polarkoordinaten in der $xy$-Ebene die übliche $z$-Achse dazu und hat damit ein Koordinatensystem für den $\mathbb R^3$, die Zylinderkoordinaten:
 \begin{theorembox}{Zylinderkoordinaten $(r,\varphi, z)$}{ }
 	\begin{minipage}{0.4\textwidth}
 		\includegraphics[width=0.7\textwidth]{../Multivariate_Analysis/Bilder/zylinderkoordinaten.png}
@@ -100,7 +102,7 @@ Man gibt zu den Polarkoordinaten in der $xy$-Ebene die übliche $z$-Achse dazu un
 
 \section{Kugelkoordinaten}
 
-Die Kugelkoordinaten (sphärischen Koordinaten) (\emph{spherical coordinates}) sind eine andere Erweiterung der Polarkoordinaten ins Dreidimensionale. Statt der kartesischen $z$-Koordinate wie bei den Zylinderkoordinaten nimmt man hier den Polwinkel (Zenitwinkel) $\theta$ zur positiven $z$-Achse hinzu.
+Die Kugelkoordinaten, auch sphärische Koordinaten genannt, sind eine andere Erweiterung der Polarkoordinaten ins Dreidimensionale. Statt der kartesischen $z$-Koordinate wie bei den Zylinderkoordinaten nimmt man hier den Polwinkel (Zenitwinkel) $\theta$ zur positiven $z$-Achse hinzu.
 Anders als bei den Zylinderkoordinaten, misst der Radius $r$ den Abstand des betrachteten Punkts vom Ursprung und nicht nur die Projektion in die $xy$-Ebene:
 
 \begin{theorembox}{Kugelkoordinaten $(r,\varphi, \theta)$}{ }

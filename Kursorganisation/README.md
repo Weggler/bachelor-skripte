@@ -24,12 +24,6 @@ Für ein neues Semester empfiehlt sich ein eigener Semesterordner. Die darin ent
 
 ## Sommersemester 2026
 
-`sommersemester_2026/mathematik_2.tex` enthält die Kursinformationen aus dem
-früheren `Mathematik_2/00.tex`. Das Hauptdokument
-`sommersemester_2026/kursinformationen.tex` ersetzt `MA2-00.tex`.
-Die Kategorien der Lernmaterialien sind durch Textüberschriften gekennzeichnet;
-das Dokument benötigt keine Icons außerhalb des Repositorys.
-
 ```sh
 cd Kursorganisation/sommersemester_2026
 latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../../build/kursorganisation_sommersemester_2026 kursinformationen.tex

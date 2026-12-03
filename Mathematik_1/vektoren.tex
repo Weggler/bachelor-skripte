@@ -44,7 +44,7 @@ Pfeile kann man addieren und subtrahieren und man kann die Länge von Pfeilen dur
 
 Das klappt in zwei Dimensionen (Ebene) ebenso wie in drei Dimensionen (Raum). Ein Pfeil wird vollständig durch seine Länge und seine Richtung beschrieben. Um die Operation "\,Addition"\, komplett zu haben, benötigt man ein \underline{neutrales Element}\randverweis{MA1-zahlenmengen} der Addition. Das neutrale Element der Addition ist ein Pfeil mit Länge Null und unbestimmter Richtung, der sogenannte Nullpfeil $\vec 0$. Es gilt: \[ \forall\, \vec a: \quad \vec a+ \vec 0= \vec a\,.\]
 
-Zwei Pfeile werden mathematisch als gleich betrachtet, wenn sie in Länge und Richtung übereinstimmen: mathematisch unterscheiden sich also zwei parallel gegeneinander verschobene Pfeile nicht. Es handelt sich in der Mathematik um einen \textbf{Vektor} (\emph{vector}):
+Zwei Pfeile werden mathematisch als gleich betrachtet, wenn sie in Länge und Richtung übereinstimmen: mathematisch unterscheiden sich also zwei parallel gegeneinander verschobene Pfeile nicht. Es handelt sich in der Mathematik um einen Vektor (\emph{vector}):
 \begin{exabox}{Vektoren}{ }
 \begin{minipage}{0.3\textwidth}
 	\includegraphics[width=\textwidth]{../Mathematik_1/Bilder/vektoren_gleiche_pfeile_verschoben.png}
@@ -66,14 +66,14 @@ Die Vokabeln \"\,Vektor\"\, und \"\,Skalar\"\, werden nicht nur in mathematische
 
 
 \vspace{0.3cm}
-\noindent\textbf{Vektoren und Skalare in der Mathematik}
+\noindent{}Vektoren und Skalare in der Mathematik
 \begin{itemize}
 	\item Vektoren in der Mathematik sind ungebundene bzw. freie Vektoren. Das Adjektiv "\,frei"\, betont, dass zwei parallele gleichlange Vektoren dieselben mathematischen Objekte sind.  
 	\item Vektoren mit fixiertem Start- oder Aufhängepunkt \(P\) nennt man in der Mathemamtik gebundene Vektoren: 
 	\item Skalare in der Mathematik sind die Zahlen, mit denen man Vektoren multiplizieren kann: also reelle oder komplexe Zahlen. Multipliziert man einen Vektor mit einer Zahl, so verändert man seine Länge, aber nicht seine Richtung - man spricht auch von Skalierung.  
 \end{itemize}
 
-\noindent\textbf{Vektoren und Skalare in der Physik}
+\noindent{}Vektoren und Skalare in der Physik
 \begin{itemize}
 	\item Vektoren in der Physik sind vektorielle Größen wie beispielsweise der Geschwindigkeitsvektor \(\vec v\), der Impulsvektor \(\vec p\), das elektrostatische Feld \(\vec E\) oder die Newtonsche Kraft \(\vec F\)\ldots 
 	\item Vektoren in der Physik, die an einem fixierten Punkt \(P\) starten, nennt man Ortsvektoren $ P + \vec v\,.$
@@ -96,7 +96,7 @@ Um mit Vektoren sinnvoll rechnen zu können, drückt man sie in Zahlen aus. Der Ve
 \[  \vec a = \left( \begin{array}{c} 2 \\ 3 \\ -4\end{array} \right)\,. \]
 \end{defbox} 
 
-Die Komponenten eines Vektors schreibt man meistens senkrecht untereinander, also als Spalte. So entsteht ein \textbf{Spaltenvektor}. Werden die Komponenten in eine Zeile geschreiben, dann spricht man von einem \textbf{Zeilenvektor}. Ein Spaltenvektore wird durch \textbf{Transposition} in einen Zeilenvektor umgewandelt. Das kleine Symbol \(^\intercal\) zeigt die Drehung an: 
+Die Komponenten eines Vektors schreibt man meistens senkrecht untereinander, also als Spalte. So entsteht ein Spaltenvektor. Werden die Komponenten in eine Zeile geschreiben, dann spricht man von einem Zeilenvektor. Ein Spaltenvektore wird durch Transposition in einen Zeilenvektor umgewandelt. Das kleine Symbol \(^\intercal\) zeigt die Drehung an: 
 
 \[ \left(  -1, 3\right)^\intercal = \left( \begin{array}{c} -1 \\3\end{array}\right) \quad \textnormal{bzw.} \quad \left(  2, 3, -4\right)^\intercal = \left( \begin{array}{c} 2 \\ 3 \\ -4\end{array}\right)\,. \]  
 
@@ -113,7 +113,9 @@ Die Komponenten eines Vektors schreibt man meistens senkrecht untereinander, als
 	\end{itemize}
 \end{exabox} 
 
-\noindent\textbf{Bemerkungen:}
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 	\item Die Bedeutung der Komponenten hängt von der Wahl des Ursprungs und der Achsen ab! 
 	\item Der Nullvektor $\vec 0$ ist der Vektor, bei dem alle Komponenten gleich null sind.
@@ -148,7 +150,7 @@ Für die Länge $\| \vec a\| $ oder $|\vec a|$ eines  Vektors $\vec a\in\mathbb R^
 Zur Angabe der Richtungsinformation von \(\vec a\) bietet sich ein Vektor an, der in Richtung von \(\vec a\) zeigt und dessen Länge zu eins normiert ist, der also keine spezifische Längeninformation über \(\vec a\) besitzt! 
 
 \begin{defbox}{Einheitsvektor}{ }
-	Zu einem gegebenen Vektor \(\vec a \not = \vec 0\) ist \(\hat a\) der zugehörigen \textbf{Einheitsvektor}, wobei
+	Zu einem gegebenen Vektor \(\vec a \not = \vec 0\) ist \(\hat a\) der zugehörigen Einheitsvektor, wobei
 $$
 \hat a:= \dfrac{\vec a}{\|\vec a\|}\,.
 $$
@@ -179,7 +181,7 @@ einen bestimmten Winkel miteinander einschließen.
 Eine solche Information kann nicht durch Addition oder skalare
 Multiplikation allein gewonnen werden. Dafür wird eine weitere Verknüpfung
 benötigt, die zwei Vektoren eine Zahl zuordnet. Diese Verknüpfung ist das
-\textbf{Skalarprodukt} (\emph{inner product}).
+Skalarprodukt (\emph{inner product}).
 
 Auch in der Physik tritt genau eine solche Verknüpfung auf. Bei der
 mechanischen Arbeit ist nicht nur die Größe einer Kraft und eines Weges
@@ -402,7 +404,7 @@ Damit kann der aus der Ebene bekannte Winkelbegriff auf beliebige reelle Vektorr
 \begin{defbox}{Winkel zwischen Vektoren in \(\mathbb R^n\)}{ }
 
 Für zwei von Null verschiedene Vektoren
-\(\vec a,\vec b\in\mathbb R^n\) wird der \textbf{Winkel}
+\(\vec a,\vec b\in\mathbb R^n\) wird der Winkel
 \(\alpha\in[0,\pi]\) zwischen den beiden Vektoren durch
 \[
 \cos(\alpha)
@@ -436,8 +438,8 @@ Skalarprodukt ist er dennoch eindeutig definiert.
 
 %Die Winkelformel ist damit in der Ebene eine Konsequenz der geometrischen Interpretation des Skalarprodukts und wird anschließend zur Definition des Winkelbegriffs in \(\mathbb R^n\).
 
-Gleichzeitig liefert dieselbe Beziehung die \textbf{vorzeichenbehaftete
-Projektionslänge} von \(\vec b\) in Richtung von \(\vec a\). Für den
+Gleichzeitig liefert dieselbe Beziehung die vorzeichenbehaftete
+Projektionslänge von \(\vec b\) in Richtung von \(\vec a\). Für den
 Einheitsvektor \(\hat a\) gilt
 \[
 \langle\vec b,\hat a\rangle
@@ -478,7 +480,7 @@ und der zu \(\vec a\) orthogonale Vektor ist
 
 Das Skalarprodukt beantwortet damit mehrere zunächst unterschiedliche
 geometrische Fragen mit derselben algebraischen Operation: Es beschreibt
-Orthogonalität, ermöglicht die orthogonale Projektion und erweitert den
+Orthogonalität, ermöglicht die orthogonale Projektion (\emph{orthogonal projection}) und erweitert den
 geometrischen Winkelbegriff auf Vektoren in beliebigen Dimensionen.
 
 Die Projektion wird später noch eine weitergehende Bedeutung erhalten. Wird
@@ -543,7 +545,7 @@ Für die Norm folgt
 \end{defbox}
 
 Im Unterschied zum reellen Skalarprodukt ist das komplexe Skalarprodukt im
-Allgemeinen nicht symmetrisch, sondern \textbf{konjugiert symmetrisch}:
+Allgemeinen nicht symmetrisch, sondern konjugiert symmetrisch:
 \[
 \langle\vec u,\vec v\rangle
 =
@@ -589,7 +591,7 @@ Ausgangspunkt ist die folgende geometrische Frage: Zu zwei Vektoren
 senkrecht auf beiden Vektoren steht. Eine solche Richtung ist beispielsweise
 für die Beschreibung einer Ebene im Raum oder einer Drehachse von Bedeutung.
 
-Das \textbf{Kreuzprodukt} (\emph{cross product}) liefert genau einen solchen
+Das Kreuzprodukt (\emph{cross product}) liefert genau einen solchen
 Vektor und enthält darüber hinaus Information über die von
 \(\vec a\) und \(\vec b\) aufgespannte Fläche.
 

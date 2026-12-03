@@ -23,13 +23,13 @@ Wir haben den Begriff des bestimmten Integrals geometrisch eingeführt:
 \[
 \int\limits_a^b f(x)\,\mathrm dx
 \]
-ist der \emph{vorzeichenbehaftete Flächeninhalt} zwischen dem Graphen von $f$
+ist der vorzeichenbehaftete Flächeninhalt zwischen dem Graphen von $f$
 und der $x$-Achse im Intervall $[a,b]$. Diese geometrische Interpretation liefert eine anschauliche Bedeutung des Integrals.
 
-Für die Ingenieurwissenschaften ist jedoch eine weitergehende Sichtweise entscheidend: Das Integral beschreibt nicht nur eine Fläche, sondern allgemein die \emph{Akkumulation einer Größe} über ein Intervall.
+Für die Ingenieurwissenschaften ist jedoch eine weitergehende Sichtweise entscheidend: Das Integral beschreibt nicht nur eine Fläche, sondern allgemein die Akkumulation einer Größe über ein Intervall.
 
 Beschreibt $f$ eine zeit- oder ortsabhängige Größe, so ist $f$ typischerweise keine
-\emph{Gesamtgröße}, sondern eine \emph{Dichte} oder \emph{Rate}:
+Gesamtgröße, sondern eine Dichte oder Rate:
 
 \begin{itemize}
   \item eine Änderungsrate pro Zeit (z.\,B. Leistung in $\mathrm W = \mathrm{J/s}$),
@@ -61,9 +61,9 @@ Schauen wir mit diesem physikalischen Blick auf das Integral
 \[
 \int\limits_a^b f(t)\,\mathrm dt\,,
 \]
-dann steht hier wie man aus einer lokalen Dichte- oder Änderungsgröße eine \emph{globale Gesamtgröße} berechnet!\footnote{Die „pro-Einheit-Größe“ wird mit einem infinitesimal kleinen Intervall $\mathrm dt$ multipliziert und alle Beiträge werden über das gesamte Intervall aufsummiert!}
+dann steht hier wie man aus einer lokalen Dichte- oder Änderungsgröße eine globale Gesamtgröße berechnet!\footnote{Die „pro-Einheit-Größe“ wird mit einem infinitesimal kleinen Intervall $\mathrm dt$ multipliziert und alle Beiträge werden über das gesamte Intervall aufsummiert!}
 
-Betrachten wir beispielsweise die pyhsikalische Größe \emph{Leistung} \(P\) gemessen in Watt, also Energie pro Zeit, \[ [ \mathrm W] = [\mathrm{J/s}]\,. \] Die Leistung \(P\) könnte die elektrische Leistung eines Verstärkers, einer PV-Anlage oder eines Heizsystems. Die im Zeitraum \([a,b]\) umgesetzte Energie ist dann das Integral
+Betrachten wir beispielsweise die pyhsikalische Größe Leistung \(P\) gemessen in Watt, also Energie pro Zeit, \[ [ \mathrm W] = [\mathrm{J/s}]\,. \] Die Leistung \(P\) könnte die elektrische Leistung eines Verstärkers, einer PV-Anlage oder eines Heizsystems. Die im Zeitraum \([a,b]\) umgesetzte Energie ist dann das Integral
 
 \[
 E
@@ -80,13 +80,13 @@ E
 
 \subsection{Mittelwert einer Funktion}
 
-Die momentane Leistung $P(t)$ einer Photovoltaikanlage schwankt im Tagesverlauf aufgrund von Einstrahlung und Bewölkung. Für die Auslegung eines Batteriespeichers ist jedoch die \emph{mittlere Tagesleistung} relevant. Ein Berstärker darf eine maximale mittlere Verlustleistung nicht überschreiten ... Technische Systeme werden meist nicht durch die momentane, sondern durch die \emph{mittlere} Leistung charakterisiert.
+Die momentane Leistung $P(t)$ einer Photovoltaikanlage schwankt im Tagesverlauf aufgrund von Einstrahlung und Bewölkung. Für die Auslegung eines Batteriespeichers ist jedoch die mittlere Tagesleistung relevant. Ein Berstärker darf eine maximale mittlere Verlustleistung nicht überschreiten ... Technische Systeme werden meist nicht durch die momentane, sondern durch die mittlere Leistung charakterisiert.
 
 Eine naive Mittelwertbildung durch Stichproben kann stark vom Messraster abhängen. Gesucht ist daher eine kontinuierliche Definition, die die gesamte Leistungskurve berücksichtigt.
 Wie also berechnet man die mittlere Leistung - oder, allgemeiner, wie genau berechnet man den Mittelwert eine Funktion?
 
 \begin{defbox}{Mittelwert}{ }
-	Der \textbf{Mittelwert} einer Funktion $f: \mathbb R \to \mathbb R, t\mapsto f(t)$ über dem Intervall $[a,b]$ ist definiert als
+	Der Mittelwert einer Funktion $f: \mathbb R \to \mathbb R, t\mapsto f(t)$ über dem Intervall $[a,b]$ ist definiert als
 
 \[
 \overline{f}
@@ -135,7 +135,7 @@ E = \int\limits_a^b P(t)\,\mathrm d t.
 
 In vielen technischen Anwendungen genügt nicht die horizontale Ausdehnung einer Funktion, sondern es wird die tatsächliche Länge einer gekrümmten Kurve benötigt.
 
-Betrachten wir beispielsweise eine Leitung, die entlang einer gekrümmten Trasse $y=f(x)$ verlegt wird.  Für Materialbedarf, Kosten und Signalverluste ist die \emph{reale Leitungslänge} entscheidend - nicht die Projektion auf die $x$-Achse.
+Betrachten wir beispielsweise eine Leitung, die entlang einer gekrümmten Trasse $y=f(x)$ verlegt wird.  Für Materialbedarf, Kosten und Signalverluste ist die reale Leitungslänge entscheidend - nicht die Projektion auf die $x$-Achse.
 
 Die Frage lautet daher:
 
@@ -160,7 +160,7 @@ Wenn \(f\) \underline{differenzierbar}\randverweis{MA1-ableitungsregeln} ist, da
 \mathrm d s = \sqrt{1 + \bigl(f'(x)\bigr)^2}\,\mathrm d x.
 \]
 
-Eine globale Größe entsteht durch Aufsummieren infinitesimaler lokaler Beiträge und so verwundert es nicht, dass wir zur sogenannten Bogenlänge (\emph{arc length}), im konkreten Fall die Länge des Leiters, gelangen, wenn wir über die infinitessimalen Bogenstückchen integrieren! Wir gelangen zum Bogenintegral:
+Eine globale Größe entsteht durch Aufsummieren infinitesimaler lokaler Beiträge und so verwundert es nicht, dass wir zur sogenannten Bogenlänge, im konkreten Fall die Länge des Leiters, gelangen, wenn wir über die infinitessimalen Bogenstückchen integrieren! Wir gelangen zum Bogenintegral:
 
 \begin{defbox}{Bogenlänge}{ }
 	\begin{minipage}{0.3\textwidth}
@@ -175,7 +175,7 @@ Eine globale Größe entsteht durch Aufsummieren infinitesimaler lokaler Beiträge 
 		ist die Länge des Graphen von \(f\) für \(x\in [a,b]\)
 		\vspace{0.2cm}
 
-		\noindent Bemerkungen:
+		\textbf{Bemerkungen:}
 		\begin{itemize}
 	\item Das Integral nennt man ein Bogenintegral.
 	\item Anstatt Länge des Graphens sagt man Bogenlänge.

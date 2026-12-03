@@ -45,13 +45,13 @@ Eine mathematisch präzise Analyse dieser Fragen führt auf den Begriff der analyt
 
 \subsection{Konvergenz von Potenzreihen}
 
-Betrachten wir eine beliebige Potenzreihe, also eine Reihe der Form:
+Betrachten wir eine beliebige Potenzreihe (\emph{power series}), also eine Reihe der Form:
 \[
 	\sum\limits_{k=0}^\infty a_k (x-x_0)^k  = a_0 + a_1 (x-x_0) + a_2(x-x_0)^2 + \cdots = \lim\limits_{N\to \infty} S_N(x)\,.
 \]
 Wenn der Grenzwert der \underline{Partialsummen}\randverweis{MA2-zahlenreihen} für ein gegebenes $x$ existiert, dann sagt man, dass die Potenzreihe für dieses $x$ konvergiert. Die große Frage ist, für welche $x$ das der Fall ist.
 
-Anschaulich ist klar, dass die Gefahr, dass die Werte einer Potenzreihe explodieren, größer ist je weiter $x$ von $x_0$ weg liegt, je größer also der Betrag $|x-x_0|$ ist. Und in der Tat findet man genau das: Zu jeder Potenzreihe gibt es einen sogenannten Konvergenzradius $R$, so dass die Reihe für $|x-x_0|<R$ konvergiert und für $|x-x_0|>R$ divergiert (also keinen Grenzwert hat). Genau auf dem Rand, also für $|x-x_0|=R$, kann sie konvergieren oder divergieren, je nach $(a_n)_{n\in\mathbb N}$. Im Prinzip sieht das so aus:
+Anschaulich ist klar, dass die Gefahr, dass die Werte einer Potenzreihe explodieren, größer ist je weiter $x$ von $x_0$ weg liegt, je größer also der Betrag $|x-x_0|$ ist. Und in der Tat findet man genau das: Zu jeder Potenzreihe gibt es einen sogenannten Konvergenzradius (\emph{radius of convergence}) $R$, so dass die Reihe für $|x-x_0|<R$ konvergiert und für $|x-x_0|>R$ divergiert (also keinen Grenzwert hat). Genau auf dem Rand, also für $|x-x_0|=R$, kann sie konvergieren oder divergieren, je nach $(a_n)_{n\in\mathbb N}$. Im Prinzip sieht das so aus:
 	\begin{figure}[h]\caption{Konvergenz}
 \begin{center}
 	\includegraphics[width=0.8\textwidth]{../Mathematik_2/Bilder/potenzreihen_konvergenzintervall.png}
@@ -157,7 +157,9 @@ Folgende drei Fälle kann man dann unterscheiden:
 
 \end{exabox}
 
-\noindent Bemerkungen:
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 \item Bei Berechnung des Konvergenzradius kommt es also nur auf den Betrag $|x-x_0|$ an. Die Grenzlinie zwischen Konvergenz und Divergenz ist ein Kreis.
 \item Entsprechend seiner Definition wird der Konvergenzradius \(R\) aus dem Wurzelkriterium abgeleitet. Man kann auch das Quotientenkriterium benutzen! Es hängt von der Stuktur der \(a_n\) ab, ob man den Quotienten oder die \(n\)-te Wurzel heranzieht.
@@ -211,7 +213,9 @@ Bestimmung der $a_k$, $k>0$ (Einsetzen in Differentialgleichung):
 	\end{eqnarray*}
 \end{exabox}
 
-\noindent Bemerkungen:
+\vspace{0.2cm}
+
+\textbf{Bemerkungen:}
 \begin{itemize}
 	\item Auf diese Weise ist es bei vielen Differentialgleichungen möglich, die ersten Koeffizienten der Reihe auszurechnen.
 	\item Man kann die Reihenentwicklung irgendwann abbrechen und hat damit ein Taylor-Polynom als Näherung für die Lösung.

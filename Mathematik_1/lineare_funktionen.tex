@@ -31,7 +31,7 @@
 
 \subsection{Lineare Funktionen}
 
-Funktionen der Art $f: \mathbb R \to \mathbb R$ mit $x\mapsto 2\cdot x+3$ heißen linear (\emph{linear})\footnote{In der Schulmathematik und elementaren Analysis werden Funktionen der Form \(f(x)=mx+b\) üblicherweise als lineare Funktionen bezeichnet. Im Sinne der linearen Algebra handelt es sich für \(b\neq0\) um affine Abbildungen; eine lineare Abbildung muss insbesondere \(f(0)=0\) erfüllen.}
+Funktionen der Art $f: \mathbb R \to \mathbb R$ mit $x\mapsto 2\cdot x+3$ heißen linear\footnote{In der Schulmathematik und elementaren Analysis werden Funktionen der Form \(f(x)=mx+b\) üblicherweise als lineare Funktionen bezeichnet. Im Sinne der linearen Algebra handelt es sich für \(b\neq0\) um affine Abbildungen; eine lineare Abbildung muss insbesondere \(f(0)=0\) erfüllen.}
 
 Der Graph einer linearen Funktion ist eine Gerade, aber keine vertikale Gerade.\footnote{Eine vertikale Gerade kann nicht Graph einer Funktion \(x\mapsto f(x)\) sein, da zu derselben \(x\)-Koordinate unendlich viele \(y\)-Werte gehören würden.}
 In der Form
@@ -40,10 +40,10 @@ $$
 f(x)=m \cdot x+b
 $$
 
-beschreibt \(m\) die Steigung (\emph{slope}) der Geraden und \(b=f(0)\) ihren Schnittpunkt mit der \(y\)-Achse. Je nachdem, welche Informationen über eine Gerade gegeben sind, sind jedoch unterschiedliche Darstellungsformen zweckmäßig.
+beschreibt \(m\) die Steigung der Geraden und \(b=f(0)\) ihren Schnittpunkt mit der \(y\)-Achse. Je nachdem, welche Informationen über eine Gerade gegeben sind, sind jedoch unterschiedliche Darstellungsformen zweckmäßig.
 
 \begin{itemize}
-	\item Angenommen \(f\) schneidet die $x$-Achse an der Stelle $a\in D$ mit \(a\not=0\) und \(f\) schneidet die $y$-Achse im Punkt $(0,b)\in D\times Z$ mit \(b\not=0\), dann kann man die Abbildungsvorschrift der lineare Funktion in \textbf{Achsenabschnittsform} angeben:
+	\item Angenommen \(f\) schneidet die $x$-Achse an der Stelle $a\in D$ mit \(a\not=0\) und \(f\) schneidet die $y$-Achse im Punkt $(0,b)\in D\times Z$ mit \(b\not=0\), dann kann man die Abbildungsvorschrift der lineare Funktion in Achsenabschnittsform angeben:
 		\[ 
 			f(x) = \displaystyle{-\frac{b}{a}}\cdot x + b.
   \]
@@ -53,11 +53,11 @@ Dass diese Gleichung tatsächlich richtig ist, kann man so sehen: sie beschreibt 
 	\[ 
   m = \displaystyle{\frac{y_2-y_1}{x_2-x_1}}.
   \]
-Kennt man die Steigung \(m\) der Gerade und einen Punkt \( (x_1|y_1)\) auf der Gerade, dann ist die Gerade eindeutig bestimmt. Die \textbf{Punkt-Steigungs-Form} liefert die Abbildungsvorschrift: 
+Kennt man die Steigung \(m\) der Gerade und einen Punkt \( (x_1|y_1)\) auf der Gerade, dann ist die Gerade eindeutig bestimmt. Die Punkt-Steigungs-Form liefert die Abbildungsvorschrift: 
 \[ 
 	f(x) = m\cdot (x-x_1) + y_1.
 \]
-\item Kennt man anstatt der Steigung einen weiteren Punkt, gibt man die Gerade in \textbf{Zwei-Punkte-Form} an:
+\item Kennt man anstatt der Steigung einen weiteren Punkt, gibt man die Gerade in Zwei-Punkte-Form an:
 
 	\[ f(x) = \displaystyle{\frac{y_2-y_1}{x_2-x_1}}\cdot (x-x_1) + y_1.\]
 	\end{itemize}
@@ -85,7 +85,7 @@ Kennt man die Steigung \(m\) der Gerade und einen Punkt \( (x_1|y_1)\) auf der G
 In einer der folgenden Anwendungen wird der Begriff "\,stückweise definierte Funktion"\, benutzt:
 
 \begin{defbox}{Stückweise definierte Funktion}{ }
-Eine Funktion heißt stückweise definiert (\emph{piecewise defined}), wenn für verschiedene Teilbereiche ihres Definitionsbereichs unterschiedliche Abbildungsvorschriften gelten.
+Eine Funktion heißt stückweise definiert, wenn für verschiedene Teilbereiche ihres Definitionsbereichs unterschiedliche Abbildungsvorschriften gelten.
 
 Eine Funktion besitzt die Form
 
@@ -128,7 +128,7 @@ $$
 I_k=[x_k,x_{k+1}]
 $$
 
-wird also die Zwei-Punkte-Form einer Geraden verwendet. Auf diese Weise entsteht ein linearer Spline (\emph{linear spline}).
+wird also die Zwei-Punkte-Form einer Geraden verwendet. Auf diese Weise entsteht ein linearer Spline.
 
 \begin{defbox}{Linearer Spline}{ }
 	Es seien \(N\) Messpunkte \( \{(x_i| y_i),\; x_i, y_i \in \mathbb R\,, \; i=1,\cdots,N, \text{ und } x_1<x_2< \cdots <x_N \} \) gegeben. Mit 
@@ -180,7 +180,7 @@ Sind die Messpunkte paarweise verschieden, dann ist diese Optimierungsaufgabe ei
 \begin{itemize}
 	\item Die Ausgleichsgerade verläuft damit durch den Punkt $ \big(\langle x\rangle,\langle y\rangle\big), $ also durch den Schwerpunkt der Messpunkte.
 	\item Die Ausgleichsgerade interpoliert die Messpunkte dann und nur dann, wenn die Messpunkte exakt auf einer Geraden liegen.
-	\item Die Ausgleichsgerade reagiert stark (sentitiv) auf \textbf{Ausreißer} in der Messreihe, weil die Abstände quadriert werden. 
+	\item Die Ausgleichsgerade reagiert stark (sentitiv) auf Ausreißer in der Messreihe, weil die Abstände quadriert werden. 
 \end{itemize}
 
 \begin{exabox}{Lineare Regression}{}

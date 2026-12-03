@@ -29,7 +29,7 @@ Deterministische dynamische Systeme (\emph{dynamical systems}) modellieren zeitl
 
 Zwei Informationen definieren ein dynamisches System:
 \begin{itemize}
-	\item Die Beschreibung der Zustände (\emph{states}): Zu jedem Zeitpunkt ist das dynamische System in einem bestimmten Zustand. Der aktuelle Zustand umfasst dabei alles, was die zukünftige Entwicklung bestimmt. Die Menge aller denkbaren Zustände heißt Zustandsraum (\emph{state space}) oder auch Phasenraum (\emph{phase space}).
+	\item Die Beschreibung der Zustände: Zu jedem Zeitpunkt ist das dynamische System in einem bestimmten Zustand. Der aktuelle Zustand umfasst dabei alles, was die zukünftige Entwicklung bestimmt. Die Menge aller denkbaren Zustände heißt Zustandsraum (\emph{state space}) oder auch Phasenraum (\emph{phase space}).
 	\item Die Angabe eines Entwicklungsgesetzes: Es gibt eine Regel, die eindeutig festlegt, wie sich der Zustand von einem Zeitpunkt zum nächsten entwickelt.
 \end{itemize}
 
@@ -48,12 +48,12 @@ Ohne äußere Anregung gilt für den Schwingkreis:
 L\,\ddot q + R\,\dot q + \frac{1}{C}\,q = 0.
 \]
 
-\textbf{Zustandsraum:}
+Zustandsraum:
 \[
 (q,i)\in \mathbb R^2
 \]
 
-\textbf{Entwicklungsgesetz:}
+Entwicklungsgesetz:
 \[
 \dot q = i,
 \qquad
@@ -177,15 +177,17 @@ Zeitkontinuierliche dynamische Systeme werden typischerweise mit Differentialgle
 
 		\begin{defbox}{Klassifikationen von Differentialgleichungen}{ }
 			\begin{itemize}
-				\item Die Ordnung (\emph{order}) einer Differentialgleichung gibt an, was die höchste Ableitung ist, die in der Differentialgleichung vorkommt. Zum Beispiel ist das eine Differentialgelichung der Ordung zwei:  \[ y'' - \sin(x)\cdot y = \left( y'\right)^2\,. \]
-				\item In einer expliziten (\emph{explicit}) Differentialgleichung steht die höchste Ableitung isoliert auf einer Seite und kommt ansonsten nicht vor. Zum Beispiel: \[ y'' = \sin(x)\cdot y  + \left( y'\right)^2\,. \]
-				\item In einer impliziten (\emph{implicit}) Differentialgleichung läßt sich die höchste Ableitung nicht isolieren. Zum Beispiel: \[\sin(y'' + x^2) = y'\,. \]
-				\item In einer linearen (\emph{linear}) Differentialgleichung tritt nur eine Summe von Vielfachen der Funktion und ihrer Ableitungen auf. Diese Vielfachen dürfen allerdings Funktionen der unabhängigen Variablen sein.  Zum Beispiel  \[\sin(x) \cdot y'' - 17 \cdot y' + x^2\cdot y = \cos(x) \,.\]
-				\item Falls die Vielfachen einer linearen Differentialgleichung nicht Funktionen, sondern Konstanten sind, hat man eine lineare Differentialgleichung mit konstanten Koeffizienten (\emph{constant coefficients}). Die Inhomogenität darf dabei aber weiter eine Funktion sein. Zum Beispiel:   \[ 3\cdot y'' - 4\cdot y' + 7\cdot y = \cos(x)\,.\]
+				\item Die Ordnung einer Differentialgleichung gibt an, was die höchste Ableitung ist, die in der Differentialgleichung vorkommt. Zum Beispiel ist das eine Differentialgelichung der Ordung zwei:  \[ y'' - \sin(x)\cdot y = \left( y'\right)^2\,. \]
+				\item In einer expliziten Differentialgleichung steht die höchste Ableitung isoliert auf einer Seite und kommt ansonsten nicht vor. Zum Beispiel: \[ y'' = \sin(x)\cdot y  + \left( y'\right)^2\,. \]
+				\item In einer impliziten Differentialgleichung läßt sich die höchste Ableitung nicht isolieren. Zum Beispiel: \[\sin(y'' + x^2) = y'\,. \]
+				\item In einer linearen Differentialgleichung tritt nur eine Summe von Vielfachen der Funktion und ihrer Ableitungen auf. Diese Vielfachen dürfen allerdings Funktionen der unabhängigen Variablen sein.  Zum Beispiel  \[\sin(x) \cdot y'' - 17 \cdot y' + x^2\cdot y = \cos(x) \,.\]
+				\item Falls die Vielfachen einer linearen Differentialgleichung nicht Funktionen, sondern Konstanten sind, hat man eine lineare Differentialgleichung mit konstanten Koeffizienten. Die Inhomogenität darf dabei aber weiter eine Funktion sein. Zum Beispiel:   \[ 3\cdot y'' - 4\cdot y' + 7\cdot y = \cos(x)\,.\]
 	\end{itemize}
 		\end{defbox}
 
-		\noindent Bemerkungen:
+		\vspace{0.2cm}
+
+		\textbf{Bemerkungen:}
 
 		\begin{itemize}
 			\item Die Differentialgleichungen, in denen nur nach einer Unabhängigen abgeleitet wird, heißen "\, gewöhnliche Differentialgleichungen"\, (\emph{ordinary differential equations}). Nur um solche geht es hier.
@@ -211,7 +213,7 @@ Zuvor müssen wir Funktionen charakterisieren können, die eine verschärfte Stetig
 Es gilt der folgende Satz über Existenz und Eindeutigkeit einer Lösung eines Anfangswertprolems mit Differentialgleichung erster Ordnung.
 
 \begin{theorembox}{Existenz und Eindeutigkeit einer Lösung}{ }
-	Es sei \( f:[a,b]\times \mathbb K \to \mathbb K\) eine Lipschsitz-stetige Funktion. 	 Dann hat das Anfangswertproblem
+	Es sei \( f:[a,b]\times \mathbb K \to \mathbb K\) eine Lipschsitz-stetige Funktion. 	 Dann hat das Anfangswertproblem (\emph{initial value problem})
 	\[ \begin{cases} y' &= f(x,y),\\
 			y(x_0) &= y_0 \,.
 		\end{cases}
