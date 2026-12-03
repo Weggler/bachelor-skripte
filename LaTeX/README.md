@@ -108,3 +108,57 @@ Nach Änderungen sind mehrere LaTeX-Läufe erforderlich, vorzugsweise mit
 `latexmk`. Beim Entfernen eines bisher enthaltenen Abschnitts kann dessen Label
 im ersten Lauf noch in der alten Hilfsdatei stehen; die folgenden Läufe räumen
 diesen Stand auf. Keine Hilfsdateien einer anderen Ausgabe übernehmen.
+
+## Gemeinsame Boxen und Hilfsmakros
+
+`boxen.tex` definiert die vier Umgebungen `defbox`, `theorembox`,
+`exabox` und `exercisebox` sowie die zugehörigen Zähler `def`, `satz`,
+`exa` und `exercise`. Vor dem Einbinden müssen `tcolorbox` und dessen
+Bibliotheken `breakable,skins` geladen sein. Der relative Pfad zu `LaTeX`
+richtet sich nach dem Arbeitsverzeichnis des jeweiligen Hauptdokuments.
+
+```latex
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\input{../LaTeX/gemeinsame_makros.tex}
+\input{../LaTeX/boxen.tex}
+```
+
+Für Definitionen, Regeln und Beispiele lautet der Aufruf jeweils
+`\begin{defbox}{Titel}{Randbemerkung}` (entsprechend `theorembox` und
+`exabox`). Aufgaben werden mit
+`\begin{exercisebox}[Titel]` gesetzt. Die bisherigen Zählerrücksetzungen
+bleiben Aufgabe des jeweiligen Dokuments.
+
+Für die bisherige schwarze Beispielbox ohne Randbeschriftung und ohne
+Nummerierung wird vor dem Einbinden von `boxen.tex`
+`\def\schwarzeBeispielbox{}` gesetzt. Dies betrifft Kursinformationen und
+Kontextaufgaben; die Einstellung ändert nicht deren sonstigen Textsatz.
+`gemeinsame_makros.tex` enthält das gemeinsame Tabellenhilfsmakro
+`\tabitem`. Die Tabellenformatierung selbst bleibt dokumentabhängig.
+
+### Auf Definitionen, Regeln und Beispiele verweisen
+
+In einer Definitions-, Regel- oder nummerierten Beispielbox kann unmittelbar nach dem Beginn ein
+`\label` gesetzt werden. Im Fließtext liefert `\ref` die Beispielnummer;
+mit `hyperref` ist die Nummer zugleich ein Link zur Box:
+
+```latex
+\begin{exabox}{Gedämpftes Federpendel}{}
+\label{bsp:federpendel}
+Hier steht das Beispiel.
+\end{exabox}
+
+Wie in Beispiel~\ref{bsp:federpendel} gezeigt, ...
+```
+
+Für Definitionen und Regeln funktioniert dies entsprechend mit `defbox`
+bzw. `theorembox`, zum Beispiel `Definition~\ref{def:grenzwert}` oder
+`Regel~\ref{regel:kettenregel}`.
+
+Das Label muss im jeweiligen Dokument vorkommen und eindeutig sein. Wie bei
+LaTeX-Querverweisen üblich, sind nach Änderungen mehrere LaTeX-Läufe nötig.
+Die sichtbaren Nummern können nach einem Zählerrücksetzen erneut auftreten;
+die internen Linkziele bleiben trotzdem eindeutig. Die schwarze Beispielbox
+für Kursinformationen und Kontextaufgaben ist nicht nummeriert und stellt
+keinen Beispielzähler für solche Verweise bereit.

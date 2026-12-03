@@ -152,7 +152,7 @@ Die Ableitung einer Funktion $f$ an einer Stelle $x$ gibt an, wie sich die Funkt
 \[ \frac{\partial f}{\partial x} (\textcolor{blue}{ x}, y) = \lim\limits_{h\to 0} \frac{ f(\textcolor{blue}{x+h},y) - f(\textcolor{blue}{x},y)}{\textcolor{blue}{h}} =  \lim\limits_{h\to 0} \frac{ (\textcolor{blue}{x+h})^2 + y^2 - (\textcolor{blue}{x}^2 + y^2 )}{\textcolor{blue}{h}} = 2x\,.\]
 
 Das Symbol für eine partielle Ableitung ist ein Differenzenquotient, wobei man anstatt $\mathrm{d}$ das geschwungene Symbol $\partial$ schreibt. Hängt die Funktion von $n$ Veränderlichen ab, dann können wir maximal $n$ partielle Ableitungen angeben. Ein paar Beispiele:
-\begin{exabox}{Partielle Ableitungen}{ }
+\begin{exabox}{Partielle Ableitungen}{ }\label{bsp:partielle-ableitungen}
 \begin{itemize}
 	\item $f(x,y)=x^2+y^2 \quad \Rightarrow \quad\displaystyle{ \frac{\partial f}{\partial x} }= 2\cdot x\,,\quad  \displaystyle{ \frac{\partial f}{\partial y}= 2\cdot y }\,.$
 	\item $f(x,y)=\sin(x\cdot y) \quad \Rightarrow \quad \displaystyle{\frac{\partial f}{\partial x}}= \cos(x\cdot y) \cdot y\,,\quad  \displaystyle{\frac{\partial f}{\partial y}}= \cos(x\cdot y) \cdot x\,.$
@@ -161,7 +161,7 @@ Das Symbol für eine partielle Ableitung ist ein Differenzenquotient, wobei man a
 \end{exabox}
 
 Wenn man die partiellen Ableitungen zu einem Vektor übereinanderstellt, hat man den Gradient (\emph{gradient}) der Funktion. Es gibt unterschiedliche Symbole für den Gradienten: \[ \mathrm{grad} f\,, \; \nabla f\,,  \quad \textnormal{ oder mit Vektorpfeil: } \; \overrightarrow{\mathrm{grad}} f, \; \overrightarrow{\nabla } f \]
-Das Symbol $\nabla$ heißt Nabla-Operator. Für die drei Beispiele ist der Gradient also:
+Das Symbol $\nabla$ heißt Nabla-Operator. Für die drei Funktionen aus Beispiel~\ref{bsp:partielle-ableitungen} ist der Gradient also:
 
 \begin{theorembox}{Gradient}{ }
 	\begin{itemize}
@@ -312,7 +312,7 @@ Die Frage lautet dann: Wie schnell ändert sich der Funktionswert \(f(\vec x(t))\
 
 Genau das beantwortet die Kettenregel für mehrere Variablen. Sie sagt: Die Änderung des Funktionswerts entlang der Kurve ergibt sich aus dem Gradienten von \(f\) und der Änderungsrichtung der Kurve.
 
-\begin{theorembox}{Kettenregel für \(f:\mathbb R^n \to \mathbb R\)}{}
+\begin{theorembox}{Kettenregel für \(f:\mathbb R^n \to \mathbb R\)}{}\label{regel:mehrdimensionale-kettenregel}
 Es sei
 \[
 f:\mathbb R^n \to \mathbb R
@@ -363,7 +363,7 @@ also
 \frac{\mathrm d}{\mathrm dt}f(\vec x(t))=0.
 \]
 
-Dasselbe Ergebnis liefert die Kettenregel:
+Dasselbe Ergebnis liefert die Kettenregel~\ref{regel:mehrdimensionale-kettenregel}:
 \[
 \nabla f(x,y)=
 \begin{pmatrix}

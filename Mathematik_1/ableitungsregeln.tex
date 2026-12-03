@@ -183,7 +183,7 @@ e^{-2x}\cdot(-2)
 Ein Quotient kann als Produkt mit dem Kehrwert aufgefasst werden. Aus
 Produkt- und Kettenregel ergibt sich dadurch die Quotientenregel.
 
-\begin{theorembox}{Quotientenregel}{ }
+\begin{theorembox}{Quotientenregel}{ }\label{regel:quotientenregel}
 Sind \(f\) und \(g\) differenzierbar und gilt \(g(x)\neq0\), so ist
 \[
 \left(\frac fg\right)'(x)
@@ -442,7 +442,7 @@ f'(x)g(x)+f(x)g'(x).
 Nach der Charakterisierung der Differenzierbarkeit durch lokale
 Linearisierung ist genau dieser Koeffizient die Ableitung des Produkts.
 
-\begin{theorembox}{Produktregel}{ }
+\begin{theorembox}{Produktregel}{ }\label{regel:produktregel-herleitung}
 \[
 (fg)'
 =
@@ -498,7 +498,7 @@ Der lineare Koeffizient ist somit
 f'(g(x))g'(x).
 \]
 
-\begin{theorembox}{Kettenregel}{ }
+\begin{theorembox}{Kettenregel}{ }\label{regel:kettenregel-herleitung}
 \[
 (f\circ g)'(x)
 =
@@ -518,7 +518,7 @@ Zunächst wird die Ableitung der Kehrwertfunktion betrachtet. Aus
 \[
 x\cdot\frac1x=1
 \]
-folgt mit der Produktregel
+folgt mit der Produktregel~\ref{regel:produktregel-herleitung}
 \[
 0
 =
@@ -535,7 +535,7 @@ Damit gilt
 -\frac1{x^2}.
 \]
 
-Für eine differenzierbare Funktion \(g\) folgt mit der Kettenregel
+Für eine differenzierbare Funktion \(g\) folgt mit der Kettenregel~\ref{regel:kettenregel-herleitung}
 \[
 \left(\frac1{g(x)}\right)'
 =
@@ -662,7 +662,7 @@ Durch Vergleich von Real- und Imaginärteil folgt
 (\sin x)'=\cos x.
 \]
 
-Für den Tangens ergibt sich anschließend mit der Quotientenregel
+Für den Tangens ergibt sich anschließend mit der Quotientenregel~\ref{regel:quotientenregel}
 \begin{eqnarray*}
 (\tan x)'
 &=&

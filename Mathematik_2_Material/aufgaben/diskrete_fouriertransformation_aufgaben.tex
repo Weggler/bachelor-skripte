@@ -9,7 +9,7 @@ Regeln und Beispiele, die zur Bearbeitung der Aufgaben hilfreich sind, finden Si
 Regeln und Beispiele zu diesen Aufgaben finden Sie im Skript. Die Lösungen finden Sie \hyperref[MA2-diskrete-fouriertransformation-loesungen]{hier}.
 \fi
 
-\begin{exabox}[Orthogonalität]
+\begin{exercisebox}[Orthogonalität]
 	Bei der Digitalsignalübertragung werden energiebegrenzte Signale betrachtet. Das Skalarprodukt zweier Signale bzw. die Norm eines Signals sind hierbei wie folgt definiert:
 	\begin{eqnarray*}
 		\langle s_i, s_k\rangle &=& \int\limits_{-\infty}^{\infty} s_i(t) \cdot s_k(t) \, \mathrm{d}t\,,\\[1ex]
@@ -25,13 +25,13 @@ Regeln und Beispiele zu diesen Aufgaben finden Sie im Skript. Die Lösungen finde
 		\item[(c)] Konstruieren Sie aus den Signalen $s_1$ und $s_2$ ein Orthonormalsystem.
 		\item[(d)] Zerlegen Sie das Signal $s_3$ bezüglich des Orthonormalsystems und bestimmen Sie die vektoriellen Repräsentanten der Ausgangssignale bezüglich des Orthonormalsystems.
 	\end{itemize}
-\end{exabox}
+\end{exercisebox}
 
-\begin{exabox}[Äquivalenz reelle und komplexe Fourierreihe]
+\begin{exercisebox}[Äquivalenz reelle und komplexe Fourierreihe]
 	Zeigen Sie, dass es zur komplexen Fourierreihe eine äquivalente reelle Darstellung gibt und geben Sie an, wie sich die Koeffizienten ineinander überführen lassen. Hinweis: Benutzen Sie die Eulersche Identität.%  \( e^{i\,k\omega t} =  \cos(k \omega_0 t) + i \sin(k \omega_0 t) \,. \)
-\end{exabox}
+\end{exercisebox}
 
-\begin{exabox}[Matlab Funktion: Fourierreihe Rechtecksignal]
+\begin{exercisebox}[Matlab Funktion: Fourierreihe Rechtecksignal]
 %	16.6 p.427
 	Die Stromstärke in einem elektrischen Stromkreis verhält sich in vielen Fällen wie ein Rechtecksignal. Ein Rechtecksignals ist die periodische Fortsetzung der folgenden Funktion \(f: [0,T) \to f(t)\,,\) wobei
 
@@ -57,20 +57,20 @@ Regeln und Beispiele zu diesen Aufgaben finden Sie im Skript. Die Lösungen finde
 			\item der Graph des Fourierpolynoms vom Grad \(n\) mit dicker, schwarzer Linie gemalt (\verb+'k-','linewidth',2+).
 		\end{itemize}
 \end{itemize}
-\end{exabox}
+\end{exercisebox}
 
-\begin{exabox}[Minimierungsproblem]
+\begin{exercisebox}[Minimierungsproblem]
 	Es sei \(f\) ein \(2\pi\)-periodisches Signal. Zeigen Sie, dass das Fourierpolynom
 	\[
 	g_n(t) = \dfrac{a_0}{2} + \sum\limits_{k=1}^n a_k \cos(k\cdot t) + b_k \sin(k\cdot t), \quad a_k = \dfrac{1}{\pi} \int\limits_{-\pi}^{\pi} f(t)\cdot \cos(k\cdot t)\,\mathrm{d} t, \; b_k = \dfrac{1}{\pi} \int\limits_{-\pi}^{\pi} f(t)\cdot \cos(k\cdot t)\,\mathrm{d} t\,,\]
 	unter allen trigonometrischen Polynomen vom Grad \(n\) den kleinsten Abstand zu \(f\) hat. Das Abstandsmaß ist \[ ||f-g||_2 = \sqrt{ \int\limits_{-\pi}^\pi |f(t) - g(t)|^2 \, \mathrm{d} t }\,.\]
-\end{exabox}
+\end{exercisebox}
 
-\begin{exabox}[Interpolationseigenschaft]
+\begin{exercisebox}[Interpolationseigenschaft]
 	Gegeben sind \(N\) Messpunkte \(\left( t_n, f_n\right), \; n=0,\cdots,N-1,\) eines \(T\)-periodischen Signals \(f\). Zeigen Sie, dass die DFT ein Fourierpolynom definiert, das alle Messpunkte interpoliert.
-\end{exabox}
+\end{exercisebox}
 
-\begin{exabox}[DFT per Hand]
+\begin{exercisebox}[DFT per Hand]
 	Nehmen wir an das kontinuierlich gegebene Signal
 	\[ f: t\mapsto 5 + 2\cos(2\pi t - \pi/2) + 3\cos(4\pi t) \]
 	wird pro Sekunde vier Mal abgetastet.
@@ -79,17 +79,17 @@ Regeln und Beispiele zu diesen Aufgaben finden Sie im Skript. Die Lösungen finde
 		\item[(b)] Bestimmen Sie die diskrete Fourier-Transformation und zeigen Sie, dass sich die diskrete Founier-Transformation als Matrix-Vektor-Multiplikation schreiben läßt.
 		\item[(c)] Wie läßt sich das Ergebnis interpretieren?
 	\end{itemize}
-\end{exabox}
+\end{exercisebox}
 
-\begin{exabox}[Matlab: Diskrete Fouriertransformation (DT)] % p.428 16.11 standard
+\begin{exercisebox}[Matlab: Diskrete Fouriertransformation (DT)] % p.428 16.11 standard
 	Gegeben ist das Signal \[ f: t\mapsto  \cos\left(2\pi \cdot \dfrac{25}{2} \cdot t\right) + \cos\left( 2\pi \cdot 25 \cdot t\right)\,. \] Generieren Sie \(64\) Messpunkte mit Schrittweite \(\Delta t = 0.01\, \mathrm{s}\).
 	\begin{itemize}
 		\item[(a)] Bestimmen Sie die Abtastrate \(f_s\), die Zeitspanne der Aufzeichnung \(t_n\), die Nyquist Freqzenz \(f_{\max}\) und die minimale detektierbare Frequenz \(f_{\min}\).
 		\item[(b)] Bestimmen Sie mit Hilfe der Matlab Funktion \(\verb-fft-\) die diskrete Fouriertransformation ausgehend von den \(64\) Messpunkte und plotten Sie das Spektrum.
 	\end{itemize}
-\end{exabox}
+\end{exercisebox}
 
-\begin{exabox}{Matlab: Experiment: DFT Leck-Effekt}{ } %
+\begin{exercisebox}[Matlab: Experiment: DFT Leck-Effekt] %
 	Gegeben sind die folgenden zwei Funktionen
 	\[ \begin{array}{rcl}
 			f_1: \mathbb R\to \mathbb R,  &t \mapsto \cos(2\pi \, t)\,,\\
@@ -117,11 +117,11 @@ Regeln und Beispiele zu diesen Aufgaben finden Sie im Skript. Die Lösungen finde
 			\end{itemize}
 		\item[(c)] Wie läßt sich erklären, dass die beiden Spektren so unterschiedlich sind?
 	\end{itemize}
-\end{exabox}
+\end{exercisebox}
 
-\begin{exabox}[Matlab: Experiment: DFT gestörte Daten] % p.428 16.12 noise
+\begin{exercisebox}[Matlab: Experiment: DFT gestörte Daten] % p.428 16.12 noise
 	Betrachten Sie das folgende periodische Signal
 	\[ f: \mathbb R\to \mathbb R,  t\mapsto \cos(10\cdot t) + \sin(3\cdot t) \]
 	und generieren Sie \(64\) äquidistante Messpunkte auf dem Intervall \([0,2\pi)\). Verändern Sie die exakten Daten durch Hinzuaddieren einer Zufallszahl mit Hilfe von \verb-randn-. Bestimmen Sie mit \verb-fft- die DFT der gestörten Daten und plotten Sie das Ergebnis.
-\end{exabox}
+\end{exercisebox}
 
