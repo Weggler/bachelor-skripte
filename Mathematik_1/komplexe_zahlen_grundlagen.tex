@@ -9,8 +9,7 @@
     \textbf{Lernziele} &\\[.5\normalbaselineskip]
     \tabitem erklären, warum zur Lösung bestimmter Gleichungen die komplexen Zahlen eingeführt werden &\\
     \tabitem komplexe Zahlen in kartesischer Form darstellen und Real- und Imaginärteil bestimmen &\\
-    \tabitem komplex Konjugiertes und Betrag einer komplexen Zahl bestimmen und geometrisch interpretieren &\\
-    \tabitem komplexe Zahlen als Pfeile in der Gaußschen Zahlenebene interpretieren &\\
+    \tabitem Konjugiert Komplexe einer komplexen Zahl bestimmen und geometrisch interpretieren &\\
     \tabitem Polarkoordinaten einer gegebenen komplexen Zahl \(z=a+i\,b\) bestimmen &\\
     \tabitem komplexe Zahlen addieren, subtrahieren, multiplizieren und dividieren &\\
     \tabitem geometrische Bedeutung der Grundrechenarten als Pfeiladdition, Skalierung und Drehung erklären &\\[.5\normalbaselineskip]
@@ -101,8 +100,8 @@ Mit Hilfe der imaginären Einheit lassen sich quadratische Gleichungen lösen, wob
 \[
 \begin{array}{crcl l}
                   & x^2-4\cdot x+5       &=& 0 &\\
-		  \Leftrightarrow   & x^2-4\cdot x+4-4+5   &=& 0 & \| \text{ quadratische Ergänzung}\\
-\Leftrightarrow   & (x-2)^2+1      &=& 0 & \|-1\\
+		  \Leftrightarrow   & \textcolor{blue}{x^2-4\cdot x+4}-4+5   &=& 0 & \| \text{ quadratische Ergänzung}\\
+	\Leftrightarrow   & \textcolor{blue}{(x-2)^2}+1      &=& 0 & \|-1\\
 \Leftrightarrow   & (x-2)^2        &=& -1 &\| \text{ Definition von } i: i^2 =-1 \\ 
 \Leftrightarrow   & x_{1,2}-2        &=& \pm i &\| +2 \\ 
 \Leftrightarrow   & x_{1,2}        &=& 2 \pm i & \\ 
@@ -121,7 +120,7 @@ In der Praxis wird eine quadratische Gleichung weiterhin mit der allgemeinen Lös
 
 \begin{exabox}{Shortcut mit abc-Formel}{ }\label{bsp:quadratische-gleichung-komplex-shortcut}
 
-\[ x^2-4\cdot x+5 = 0 \Rightarrow x_{1,2} = \dfrac{4 \pm \sqrt{\left| 16-4\cdot 5 \right| } i}{2} = \dfrac{4 \pm \sqrt{ 4} i}{2} = 2\pm i\,. \]   
+\[ x^2-4\cdot x+5 = 0 \Rightarrow x_{1,2} = \dfrac{4 \pm \sqrt{\left| 16-4\cdot 5 \right| } \,i}{2} = \dfrac{4 \pm \sqrt{ 4}\, i}{2} = 2\pm i\,. \]   
 
 \end{exabox}
 
@@ -555,10 +554,7 @@ r\,\middle|\,\varphi+\frac{\pi}{2}
 
 \end{exabox}
 
-Die Multiplikation mit \(i\) verändert also nicht die Länge einer komplexen
-Zahl, sondern ausschließlich ihre Richtung. Sie liefert damit ein erstes
-Beispiel dafür, dass eine Multiplikation in \(\mathbb C\) geometrisch als
-Drehung interpretiert werden kann.
+Die Multiplikation mit \(i\) verändert also nicht die Länge einer komplexen Zahl, sondern ausschließlich ihre Richtung. Sie liefert damit ein erstes Beispiel dafür, dass eine Multiplikation in \(\mathbb C\) geometrisch als Drehung interpretiert werden kann.
 
 \subsubsection*{Multiplikation: Skalierung und Drehung}
 
@@ -593,8 +589,7 @@ z_1\cdot z_2
 (r_1\cdot r_2\,|\,\varphi_1+\varphi_2).
 \]
 
-Die Multiplikation komplexer Zahlen besitzt damit zwei geometrische
-Wirkungen:
+Die Multiplikation komplexer Zahlen besitzt damit zwei geometrische Wirkungen:
 \begin{itemize}
     \item Die Längen werden multipliziert:
     \[
@@ -613,15 +608,12 @@ Wirkungen:
 
 \end{theorembox}
 
-Eine Multiplikation mit einer komplexen Zahl kann somit als Kombination aus
-Skalierung und Drehung interpretiert werden. Der Betrag des
-Multiplikators bestimmt den Skalierungsfaktor, sein Argument den Drehwinkel.
+Eine \underline{Multiplikation mit einer komplexen Zahl}\marginpar{\small{\href{https://www.geogebra.org/m/kmczc2tw}{GeoGebra}}} kann somit als Kombination aus Skalierung und Drehung interpretiert werden. Der Betrag des Multiplikators bestimmt den Skalierungsfaktor, sein Argument den Drehwinkel.
 
 
 \subsubsection*{Division: umgekehrte Skalierung und Drehung}
 
-Auch die geometrische Bedeutung der Division lässt sich aus der
-Multiplikation herleiten.
+Auch die geometrische Bedeutung der Division lässt sich aus der Multiplikation herleiten.
 
 Gesucht sei
 \[
@@ -685,27 +677,19 @@ gilt
 \right).
 \]
 
-Bei der Division werden somit die Längen dividiert und die Winkel
-subtrahiert.
+Bei der Division werden somit die Längen dividiert und die Winkel subtrahiert.
 \end{minipage}
 
 \end{theorembox}
 
 \noindent\textbf{Bemerkung:}
-Winkel sind nur bis auf ganzzahlige Vielfache von \(2\pi\) eindeutig
-bestimmt. Bei der Addition oder Subtraktion von Argumenten kann daher ein
-Winkel entstehen, der außerhalb des gewählten Hauptintervalls
+\begin{itemize}
+	\item Winkel sind nur bis auf ganzzahlige Vielfache von \(2\pi\) eindeutig bestimmt. Bei der Addition oder Subtraktion von Argumenten kann daher ein Winkel entstehen, der außerhalb des gewählten Hauptintervalls
 \[
 (-\pi,\pi]
 \]
-liegt. Durch Addition oder Subtraktion eines geeigneten ganzzahligen
-Vielfachen von \(2\pi\) kann wieder der entsprechende Hauptwert bestimmt
-werden.
-
-\medskip
-
-Die geometrische Interpretation der Grundrechenarten lässt sich damit
-besonders kompakt zusammenfassen:
+liegt. Durch Addition oder Subtraktion eines geeigneten ganzzahligen Vielfachen von \(2\pi\) kann wieder der entsprechende Hauptwert bestimmt werden.
+\item Alle Grundrechenarten lassen sich geometrisch interpretieren:
 \[
 \begin{array}{ccl}
 \text{Addition}
@@ -720,18 +704,12 @@ besonders kompakt zusammenfassen:
 \end{array}
 \]
 
-Insbesondere die Multiplikation zeigt, warum die Polardarstellung für
-komplexe Zahlen so nützlich ist. In kartesischer Darstellung ist eine
-Multiplikation vergleichsweise aufwendig; in Polarkoordinaten werden
-lediglich Beträge multipliziert und Winkel addiert.
-
-Diese Beobachtung bildet den Ausgangspunkt für die nächste Darstellung
-komplexer Zahlen. Die Beziehung
+\item Insbesondere die Multiplikation zeigt, warum die Polardarstellung für komplexe Zahlen so nützlich ist. In kartesischer Darstellung ist eine Multiplikation vergleichsweise aufwendig; in Polarkoordinaten werden lediglich Beträge multipliziert und Winkel addiert.  Diese Beobachtung bildet den Ausgangspunkt für die nächste Darstellung komplexer Zahlen. Die Beziehung
 \[
 z
 =
-r\bigl(\cos(\varphi)+i\sin(\varphi)\bigr)
+r\cdot \bigl(\cos(\varphi)+i\sin(\varphi)\bigr)
 \]
-wird dort mithilfe der komplexen Exponentialfunktion in eine noch kompaktere
-Form überführt.
+wird dort mithilfe der komplexen Exponentialfunktion in eine noch kompaktere Form überführt.
+\end{itemize}
 
